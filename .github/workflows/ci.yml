@@ -18,3 +18,12 @@ jobs:
       - name: Clean, model, forecast and rebuild every output
         run: python run.py
       - run: pytest -q
+
+  power-query:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare Power Query with the Python totals
+        shell: powershell
+        run: ./tests/power_query_check.ps1

@@ -49,7 +49,7 @@ Read the [executive report](reports/executive_report.md) for the explanations an
 | Python and pandas | Imports weekly files, removes duplicates, repairs gaps, checks revenue, works out profit and flags unusual lines | [`pipeline.py`](src/wholesale/pipeline.py) |
 | SQL | Star schema and 23 result tables. Each metric is defined once and used everywhere | [`sql/`](sql) |
 | Excel | Weekly report with live formulas. Change the yellow week cell and every figure updates | [`reports/weekly/`](reports/weekly) |
-| Power Query | The same cleaning rules rebuilt in M, with a query that compares its totals with Python. Not yet run in Excel | [`power_query/`](power_query) |
+| Power Query | The same cleaning rules rebuilt in M, and checked against Python on Microsoft's own Power Query engine: 212,889 rows, revenue and gross profit all agree to the penny | [`power_query/`](power_query) |
 | Forecast | Five methods compared, then tested once on 12 weeks they had not seen | [`forecast.py`](src/wholesale/forecast.py) |
 | Tests | 24 checks, run on every push to main | [`tests/`](tests) |
 

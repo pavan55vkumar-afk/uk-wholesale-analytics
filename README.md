@@ -135,7 +135,6 @@ Then open:
 
 ---
 
-## How to Present on Your CV
 
 > **UK Wholesale Sales & Commercial Performance Analytics** *(Independent Portfolio Project)*  
 > *Python, Pandas, SQL, Tableau, Excel, Power Query*

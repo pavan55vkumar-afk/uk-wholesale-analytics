@@ -310,11 +310,11 @@ class Dashboard:
             x += w
 
     def advice(self, label: str, cards: list[tuple[str, str]], note: str = ""):
-        self.text(self.EDGE, 634, 1212, 20, [(label, 10, True, INK)] + ([("    " + note, 9, False, MUTED)] if note else []))
+        self.text(self.EDGE, 632, 1212, 18, [(label, 10, True, INK)] + ([("    " + note, 9, False, MUTED)] if note else []))
         w = (self.W - 2 * self.EDGE - 8 * (len(cards) - 1)) / len(cards)
         for i, (head, body) in enumerate(cards):
-            self.text(self.EDGE + i * (w + 8), 656, w, 66, [(head, 11, True, BOTTLE), BREAK, (body, 9, False, INK)], SAGE, pad=6)
-        self.text(self.EDGE, 726, 1212, 20, [
+            self.text(self.EDGE + i * (w + 8), 650, w, 75, [(head, 11, True, BOTTLE), BREAK, (body, 9, False, INK)], SAGE, pad=5)
+        self.text(self.EDGE, 728, 1212, 20, [
             ("Green", 9, True, GREEN), (" earns   ", 9, False, MUTED), ("Red", 9, True, CLARET), (" loses   ", 9, False, MUTED),
             ("Mustard", 9, True, "#a87415"), (" is the target or needs a look   ", 9, False, MUTED), ("Grey", 9, True, SLATE), (" is background", 9, False, MUTED),
             ("        Year to 20 December 2026 against the same dates in 2025. Independent portfolio project, fictional company, synthetic data.", 9, False, MUTED)])

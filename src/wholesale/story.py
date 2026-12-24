@@ -28,11 +28,11 @@ def recovery_plan(t: dict[str, pd.DataFrame]) -> pd.DataFrame:
     rows = [
         (f"Reprice {(sku.recommended_increase > 0).sum()} products", "Pricing, January", sku.gp_impact_base.sum(),
          f"{k(sku.gp_impact_cautious.sum())} to {k(sku.gp_impact_base.sum())}"),
-        ("Drop the deep drinks rebates", "Marketing, before summer", -drinks.incremental_gp.sum(),
+        ("Drop deep drinks rebates", "Marketing, before summer", -drinks.incremental_gp.sum(),
          f"{k(-drinks.incremental_gp_high.sum())} to {k(-drinks.incremental_gp_low.sum())}"),
-        ("Fill the obvious range gaps", "Account managers, by spring", cross, f"{k(cross)} if 1 in 5 say yes"),
-        ("Win back quiet customers", "Account managers, this week", winback, f"{k(winback)} if 1 in 5 return"),
-        ("Bring one rep's discounts into line", "Sales manager, now", excess, f"{k(excess)}"),
+        ("Fill the obvious range gaps", "Account managers, spring", cross, f"{k(cross)} if 1 in 5 say yes"),
+        ("Win back quiet customers", "Account managers, now", winback, f"{k(winback)} if 1 in 5 return"),
+        ("Limit one rep's discounts", "Sales manager, now", excess, f"{k(excess)}"),
     ]
     out = pd.DataFrame(rows, columns=["action", "owner", "yearly_profit", "worth"])
     return out.sort_values("yearly_profit", ascending=False, ignore_index=True)

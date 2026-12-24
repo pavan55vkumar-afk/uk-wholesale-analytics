@@ -4,17 +4,17 @@
 
 This project answers that question for Thames & Shire Wholesale, a fictional UK food and drinks wholesaler that supplies restaurants, hotels, pubs and shops.
 
-[![Dashboard page 1: sold £798K more, kept only £53K of it as profit](docs/images/1_the_problem.png)](docs/images/1_the_problem.png)
+[![Dashboard page 1: sold £798K more, kept only £53K of it as profit](docs/images/1_the_problem.png)](https://public.tableau.com/app/profile/pavan.kumar.vaikutherisal/viz/UK_Wholesale_Commercial_Performance/1Theproblem)
 
-The Tableau workbook tells it as one story in five pages:
+**[Open the live dashboards on Tableau Public](https://public.tableau.com/app/profile/pavan.kumar.vaikutherisal/viz/UK_Wholesale_Commercial_Performance/1Theproblem)**. They tell one story in five pages:
 
 | Page | Question it answers |
 |---|---|
-| [1 The problem](docs/images/1_the_problem.png) | Where did the money from £798k of extra sales go? |
-| [2 Customers](docs/images/2_customers.png) | Who should we ring, and whose terms should we look at again? |
-| [3 Sales pipeline](docs/images/3_sales_pipeline.png) | Why do we lose deals, and does discounting win them? |
-| [4 Pricing and promotions](docs/images/4_pricing_and_promotions.png) | Which prices and promotions are costing us profit? |
-| [5 The plan](docs/images/5_the_plan.png) | What is each fix worth, who owns it, and what do the next 12 weeks look like? |
+| [1 The problem](https://public.tableau.com/app/profile/pavan.kumar.vaikutherisal/viz/UK_Wholesale_Commercial_Performance/1Theproblem) ([picture](docs/images/1_the_problem.png)) | Where did the money from £798k of extra sales go? |
+| [2 Customers](https://public.tableau.com/app/profile/pavan.kumar.vaikutherisal/viz/UK_Wholesale_Commercial_Performance/2Customers) ([picture](docs/images/2_customers.png)) | Who should we ring, and whose terms should we look at again? |
+| [3 Sales pipeline](https://public.tableau.com/app/profile/pavan.kumar.vaikutherisal/viz/UK_Wholesale_Commercial_Performance/3Salespipeline) ([picture](docs/images/3_sales_pipeline.png)) | Why do we lose deals, and does discounting win them? |
+| [4 Pricing and promotions](https://public.tableau.com/app/profile/pavan.kumar.vaikutherisal/viz/UK_Wholesale_Commercial_Performance/4Pricingandpromotions) ([picture](docs/images/4_pricing_and_promotions.png)) | Which prices and promotions are costing us profit? |
+| [5 The plan](https://public.tableau.com/app/profile/pavan.kumar.vaikutherisal/viz/UK_Wholesale_Commercial_Performance/5Theplan) ([picture](docs/images/5_the_plan.png)) | What is each fix worth, who owns it, and what do the next 12 weeks look like? |
 
 ## Why the question matters now
 

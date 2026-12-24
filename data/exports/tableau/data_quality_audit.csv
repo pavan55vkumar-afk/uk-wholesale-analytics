@@ -1,0 +1,13 @@
+step,metric,count,notes,data_source
+1. Raw Ingestion,Total rows imported,32230,From 103 weekly CSV batches,SYNTHETIC_ETL_AUDIT
+2. Standardization,Casing/whitespace values normalised,126,Normalized region & customer_segment,SYNTHETIC_ETL_AUDIT
+3. Deduplication,Duplicate invoice lines removed,270,"Exact=259, invoice_line_id=11",SYNTHETIC_ETL_AUDIT
+4. Missing Values,Missing cells detected (pre-imputation),217,"region=58, sales_rep_id=37, unit_cost=51, discount_pct=71",SYNTHETIC_ETL_AUDIT
+4b. Imputation,Missing cells remaining post-fix,0,Backfilled from dim_customers & fact_price_history; null discount -> 0.0,SYNTHETIC_ETL_AUDIT
+5. Revenue Validation,Line revenue mismatches corrected,221,"Total raw over/understatement corrected: £6,543.21",SYNTHETIC_ETL_AUDIT
+6. Anomaly Detection,Credit notes / negative qty,48,quantity < 0,SYNTHETIC_ETL_AUDIT
+6. Anomaly Detection,Extreme discount (>25%),47,Unapproved discount override review,SYNTHETIC_ETL_AUDIT
+6. Anomaly Detection,Low/negative margin (<2%),1580,Positive qty sales below 2% GM,SYNTHETIC_ETL_AUDIT
+6. Anomaly Detection,Quantity IQR outliers,430,qty > Q3 + 3.5*IQR within category,SYNTHETIC_ETL_AUDIT
+6. Anomaly Detection,High-value spikes (>99.5th pct),160,"|line_revenue| > £1,377.13",SYNTHETIC_ETL_AUDIT
+7. Clean Output,Final validated invoice lines,31960,"Unique orders: 9,132",SYNTHETIC_ETL_AUDIT

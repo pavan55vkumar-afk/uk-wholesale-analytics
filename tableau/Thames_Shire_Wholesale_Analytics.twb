@@ -1,0 +1,1293 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.0000.0000)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <_.fcp.ObjectModelEncapsulationLegacy.true...ObjectModelEncapsulationLegacy />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption="fact_sales (Synthetic)" inline='true' name="federated.1a04fa2232185b398e77b30a52" version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="fact_sales (Synthetic)" name='textscan.398e77b30a52'>
+            <connection class='textscan' directory="/Users/pavanvaikathursiel/.gemini/antigravity/scratch/uk-wholesale-analytics/data/exports/tableau" filename="fact_sales.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.398e77b30a52' name="fact_sales.csv" table="[fact_sales.csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=',' />
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>invoice_line_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[invoice_line_id]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>invoice_line_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[order_id]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>order_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[order_date]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>order_date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_id]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>customer_id</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_segment</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_segment]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>customer_segment</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales_rep_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sales_rep_id]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>sales_rep_id</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sku</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sku]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>sku</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[category]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>category</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[quantity]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>quantity</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>list_price</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[list_price]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>list_price</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_price</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[unit_price]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>unit_price</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_cost</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[unit_cost]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>unit_cost</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>discount_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[discount_pct]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>discount_pct</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>promo_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[promo_code]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>promo_code</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>line_revenue</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[line_revenue]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>line_revenue</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>discount_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[discount_amount]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>discount_amount</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cogs</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[cogs]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>cogs</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gross_profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gross_profit]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>gross_profit</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gross_margin_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gross_margin_pct]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>gross_margin_pct</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_promo</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_promo]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>is_promo</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quarter</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[quarter]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>quarter</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year_month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[year_month]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>year_month</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month_start]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>month_start</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>week_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[week_start]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>week_start</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_unusual_transaction</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_unusual_transaction]</local-name>
+            <parent-name>[fact_sales.csv]</parent-name>
+            <remote-alias>is_unusual_transaction</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype="string" name="[invoice_line_id]" role="dimension" type="nominal" />
+      <column datatype="string" name="[order_id]" role="dimension" type="nominal" />
+      <column datatype="date" name="[order_date]" role="dimension" type="nominal" />
+      <column datatype="string" name="[customer_id]" role="dimension" type="nominal" />
+      <column datatype="string" name="[customer_segment]" role="dimension" type="nominal" />
+      <column datatype="string" name="[region]" role="dimension" type="nominal" />
+      <column datatype="string" name="[sales_rep_id]" role="dimension" type="nominal" />
+      <column datatype="string" name="[sku]" role="dimension" type="nominal" />
+      <column datatype="string" name="[category]" role="dimension" type="nominal" />
+      <column datatype="integer" name="[quantity]" role="measure" type="quantitative" />
+      <column datatype="real" name="[list_price]" role="measure" type="quantitative" />
+      <column datatype="real" name="[unit_price]" role="measure" type="quantitative" />
+      <column datatype="real" name="[unit_cost]" role="measure" type="quantitative" />
+      <column datatype="real" name="[discount_pct]" role="measure" type="quantitative" />
+      <column datatype="string" name="[promo_code]" role="dimension" type="nominal" />
+      <column datatype="real" name="[line_revenue]" role="measure" type="quantitative" />
+      <column datatype="real" name="[discount_amount]" role="measure" type="quantitative" />
+      <column datatype="real" name="[cogs]" role="measure" type="quantitative" />
+      <column datatype="real" name="[gross_profit]" role="measure" type="quantitative" />
+      <column datatype="real" name="[gross_margin_pct]" role="measure" type="quantitative" />
+      <column datatype="boolean" name="[is_promo]" role="dimension" type="nominal" />
+      <column datatype="integer" name="[year]" role="dimension" type="nominal" />
+      <column datatype="string" name="[quarter]" role="dimension" type="nominal" />
+      <column datatype="string" name="[year_month]" role="dimension" type="nominal" />
+      <column datatype="date" name="[month_start]" role="dimension" type="nominal" />
+      <column datatype="date" name="[week_start]" role="dimension" type="nominal" />
+      <column datatype="boolean" name="[is_unusual_transaction]" role="dimension" type="nominal" />
+      <column caption='Gross Margin %' datatype='real' default-format='p0.0%' name='[Calculation_GM]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([gross_profit]) / SUM([line_revenue])' />
+      </column>
+      <column caption='Average Order Value (£)' datatype='real' default-format='c&quot;£&quot;#,##0.00' name='[Calculation_AOV]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([line_revenue]) / COUNTD([order_id])' />
+      </column>
+      <column caption='Avg Discount %' datatype='real' default-format='p0.0%' name='[Calculation_AvgDisc]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='AVG([discount_pct])' />
+      </column>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+    <datasource caption="fact_pipeline (Synthetic)" inline='true' name="federated.5e1399675da859c78a1d54b136" version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="fact_pipeline (Synthetic)" name='textscan.c78a1d54b136'>
+            <connection class='textscan' directory="/Users/pavanvaikathursiel/.gemini/antigravity/scratch/uk-wholesale-analytics/data/exports/tableau" filename="fact_pipeline.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.c78a1d54b136' name="fact_pipeline.csv" table="[fact_pipeline.csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=',' />
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>opportunity_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[opportunity_id]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>opportunity_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prospect_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[prospect_name]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>prospect_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_segment</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_segment]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>customer_segment</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales_rep_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sales_rep_name]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>sales_rep_name</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stage</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[stage]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>stage</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>status</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>probability</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[probability]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>probability</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deal_value_gbp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[deal_value_gbp]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>deal_value_gbp</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weighted_value_gbp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[weighted_value_gbp]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>weighted_value_gbp</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales_cycle_days</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sales_cycle_days]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>sales_cycle_days</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>lost_reason</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[lost_reason]</local-name>
+            <parent-name>[fact_pipeline.csv]</parent-name>
+            <remote-alias>lost_reason</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype="string" name="[opportunity_id]" role="dimension" type="nominal" />
+      <column datatype="string" name="[prospect_name]" role="dimension" type="nominal" />
+      <column datatype="string" name="[customer_segment]" role="dimension" type="nominal" />
+      <column datatype="string" name="[region]" role="dimension" type="nominal" />
+      <column datatype="string" name="[sales_rep_name]" role="dimension" type="nominal" />
+      <column datatype="string" name="[stage]" role="dimension" type="nominal" />
+      <column datatype="string" name="[status]" role="dimension" type="nominal" />
+      <column datatype="real" name="[probability]" role="measure" type="quantitative" />
+      <column datatype="real" name="[deal_value_gbp]" role="measure" type="quantitative" />
+      <column datatype="real" name="[weighted_value_gbp]" role="measure" type="quantitative" />
+      <column datatype="integer" name="[sales_cycle_days]" role="measure" type="quantitative" />
+      <column datatype="string" name="[lost_reason]" role="dimension" type="nominal" />
+      <column caption='Win Conversion Rate' datatype='real' default-format='p0.0%' name='[Calculation_WinRate]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IIF([status]=&quot;Closed Won&quot;,1,0)) / SUM(IIF([status]=&quot;Closed Won&quot; OR [status]=&quot;Closed Lost&quot;,1,0))' />
+      </column>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+    <datasource caption="fact_pricing_recs (Synthetic)" inline='true' name="federated.ff656b9346c4577a8edde0631f" version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="fact_pricing_recs (Synthetic)" name='textscan.7a8edde0631f'>
+            <connection class='textscan' directory="/Users/pavanvaikathursiel/.gemini/antigravity/scratch/uk-wholesale-analytics/data/exports/tableau" filename="fact_pricing_recommendations.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.7a8edde0631f' name="fact_pricing_recommendations.csv" table="[fact_pricing_recommendations.csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=',' />
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>sku</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sku]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>sku</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_name]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>product_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[category]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>category</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rev_26</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rev_26]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>rev_26</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gm_25</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gm_25]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>gm_25</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gm_26</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gm_26]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>gm_26</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gm_bps_change</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[gm_bps_change]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>gm_bps_change</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cum_cost_inflation_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[cum_cost_inflation_pct]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>cum_cost_inflation_pct</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cum_price_increase_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[cum_price_increase_pct]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>cum_price_increase_pct</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>recommendation</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[recommendation]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>recommendation</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>est_annual_gp_uplift_gbp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[est_annual_gp_uplift_gbp]</local-name>
+            <parent-name>[fact_pricing_recommendations.csv]</parent-name>
+            <remote-alias>est_annual_gp_uplift_gbp</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype="string" name="[sku]" role="dimension" type="nominal" />
+      <column datatype="string" name="[product_name]" role="dimension" type="nominal" />
+      <column datatype="string" name="[category]" role="dimension" type="nominal" />
+      <column datatype="real" name="[rev_26]" role="measure" type="quantitative" />
+      <column datatype="real" name="[gm_25]" role="measure" type="quantitative" />
+      <column datatype="real" name="[gm_26]" role="measure" type="quantitative" />
+      <column datatype="real" name="[gm_bps_change]" role="measure" type="quantitative" />
+      <column datatype="real" name="[cum_cost_inflation_pct]" role="measure" type="quantitative" />
+      <column datatype="real" name="[cum_price_increase_pct]" role="measure" type="quantitative" />
+      <column datatype="string" name="[recommendation]" role="dimension" type="nominal" />
+      <column datatype="real" name="[est_annual_gp_uplift_gbp]" role="measure" type="quantitative" />
+
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+    <datasource caption="fact_forecast (Synthetic)" inline='true' name="federated.6182422544815e8d952c0ea8c5" version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="fact_forecast (Synthetic)" name='textscan.8d952c0ea8c5'>
+            <connection class='textscan' directory="/Users/pavanvaikathursiel/.gemini/antigravity/scratch/uk-wholesale-analytics/data/exports/tableau" filename="fact_forecast.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.8d952c0ea8c5' name="fact_forecast.csv" table="[fact_forecast.csv]" type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_GB' separator=',' />
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>week_start</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[week_start]</local-name>
+            <parent-name>[fact_forecast.csv]</parent-name>
+            <remote-alias>week_start</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>series_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[series_type]</local-name>
+            <parent-name>[fact_forecast.csv]</parent-name>
+            <remote-alias>series_type</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>actual_revenue_gbp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[actual_revenue_gbp]</local-name>
+            <parent-name>[fact_forecast.csv]</parent-name>
+            <remote-alias>actual_revenue_gbp</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>forecast_revenue_gbp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[forecast_revenue_gbp]</local-name>
+            <parent-name>[fact_forecast.csv]</parent-name>
+            <remote-alias>forecast_revenue_gbp</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>lower_80_gbp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[lower_80_gbp]</local-name>
+            <parent-name>[fact_forecast.csv]</parent-name>
+            <remote-alias>lower_80_gbp</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>upper_80_gbp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[upper_80_gbp]</local-name>
+            <parent-name>[fact_forecast.csv]</parent-name>
+            <remote-alias>upper_80_gbp</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>model</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[model]</local-name>
+            <parent-name>[fact_forecast.csv]</parent-name>
+            <remote-alias>model</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype="date" name="[week_start]" role="dimension" type="nominal" />
+      <column datatype="string" name="[series_type]" role="dimension" type="nominal" />
+      <column datatype="real" name="[actual_revenue_gbp]" role="measure" type="quantitative" />
+      <column datatype="real" name="[forecast_revenue_gbp]" role="measure" type="quantitative" />
+      <column datatype="real" name="[lower_80_gbp]" role="measure" type="quantitative" />
+      <column datatype="real" name="[upper_80_gbp]" role="measure" type="quantitative" />
+      <column datatype="string" name="[model]" role="dimension" type="nominal" />
+      <column caption='Revenue (Actual + Forecast)' datatype='real' default-format='c&quot;£&quot;#,##0' name='[Calculation_RevAF]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ZN([actual_revenue_gbp]) + ZN([forecast_revenue_gbp])' />
+      </column>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Monthly Revenue Trend">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Monthly Net Revenue (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_sales (Synthetic)" name="federated.1a04fa2232185b398e77b30a52" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1a04fa2232185b398e77b30a52">
+            <column datatype="real" name="[line_revenue]" role="measure" type="quantitative" />
+            <column datatype="string" name="[year_month]" role="dimension" type="nominal" />
+            <column datatype="integer" name="[year]" role="dimension" type="nominal" />
+            <column-instance column='[line_revenue]' derivation='Sum' name='[sum:line_revenue:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[year_month]' derivation='None' name='[none:year_month:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.1a04fa2232185b398e77b30a52].[none:year:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a04fa2232185b398e77b30a52].[sum:line_revenue:qk]</rows>
+        <cols>[federated.1a04fa2232185b398e77b30a52].[none:year_month:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Regional Revenue">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Revenue by UK Region (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_sales (Synthetic)" name="federated.1a04fa2232185b398e77b30a52" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1a04fa2232185b398e77b30a52">
+            <column datatype="real" name="[line_revenue]" role="measure" type="quantitative" />
+            <column datatype="string" name="[region]" role="dimension" type="nominal" />
+            <column datatype="integer" name="[year]" role="dimension" type="nominal" />
+            <column-instance column='[line_revenue]' derivation='Sum' name='[sum:line_revenue:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.1a04fa2232185b398e77b30a52].[none:year:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a04fa2232185b398e77b30a52].[none:region:nk]</rows>
+        <cols>[federated.1a04fa2232185b398e77b30a52].[sum:line_revenue:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Category Revenue &amp; GM">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Category Gross Profit (£) by Year</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_sales (Synthetic)" name="federated.1a04fa2232185b398e77b30a52" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1a04fa2232185b398e77b30a52">
+            <column datatype="real" name="[gross_profit]" role="measure" type="quantitative" />
+            <column datatype="string" name="[category]" role="dimension" type="nominal" />
+            <column-instance column='[gross_profit]' derivation='Sum' name='[sum:gross_profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.1a04fa2232185b398e77b30a52].[none:category:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a04fa2232185b398e77b30a52].[none:category:nk]</rows>
+        <cols>[federated.1a04fa2232185b398e77b30a52].[sum:gross_profit:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Segment Performance">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Revenue by Customer Segment (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_sales (Synthetic)" name="federated.1a04fa2232185b398e77b30a52" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1a04fa2232185b398e77b30a52">
+            <column datatype="real" name="[line_revenue]" role="measure" type="quantitative" />
+            <column datatype="string" name="[customer_segment]" role="dimension" type="nominal" />
+            <column-instance column='[line_revenue]' derivation='Sum' name='[sum:line_revenue:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.1a04fa2232185b398e77b30a52].[none:customer_segment:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a04fa2232185b398e77b30a52].[none:customer_segment:nk]</rows>
+        <cols>[federated.1a04fa2232185b398e77b30a52].[sum:line_revenue:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Customer Profit Scatter">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Customer Revenue vs Gross Profit (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_sales (Synthetic)" name="federated.1a04fa2232185b398e77b30a52" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1a04fa2232185b398e77b30a52">
+            <column datatype="real" name="[line_revenue]" role="measure" type="quantitative" />
+            <column datatype="real" name="[gross_profit]" role="measure" type="quantitative" />
+            <column datatype="string" name="[customer_id]" role="dimension" type="nominal" />
+            <column datatype="string" name="[customer_segment]" role="dimension" type="nominal" />
+            <column-instance column='[line_revenue]' derivation='Sum' name='[sum:line_revenue:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[gross_profit]' derivation='Sum' name='[sum:gross_profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Circle" />
+            <encodings>
+            <color column="[federated.1a04fa2232185b398e77b30a52].[none:customer_segment:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a04fa2232185b398e77b30a52].[sum:gross_profit:qk]</rows>
+        <cols>[federated.1a04fa2232185b398e77b30a52].[sum:line_revenue:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Customer Margin by Segment">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Gross Margin % by Category &amp; Segment</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_sales (Synthetic)" name="federated.1a04fa2232185b398e77b30a52" />
+          </datasources>
+          <datasource-dependencies datasource="federated.1a04fa2232185b398e77b30a52">
+            <column datatype="real" name="[line_revenue]" role="measure" type="quantitative" />
+            <column datatype="real" name="[gross_profit]" role="measure" type="quantitative" />
+            <column datatype="string" name="[category]" role="dimension" type="nominal" />
+            <column datatype="string" name="[customer_segment]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Calculation_GM]" role="measure" type="quantitative"><calculation class='tableau' formula='SUM([gross_profit]) / SUM([line_revenue])' /></column>
+            <column-instance column='[Calculation_GM]' derivation='User' name='[usr:Calculation_GM:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Square" />
+            <encodings>
+            <color column="[federated.1a04fa2232185b398e77b30a52].[usr:Calculation_GM:qk]" />
+            <text column="[federated.1a04fa2232185b398e77b30a52].[usr:Calculation_GM:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a04fa2232185b398e77b30a52].[none:category:nk]</rows>
+        <cols>[federated.1a04fa2232185b398e77b30a52].[none:customer_segment:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Pipeline by Stage">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Pipeline Value by Stage &amp; Status (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_pipeline (Synthetic)" name="federated.5e1399675da859c78a1d54b136" />
+          </datasources>
+          <datasource-dependencies datasource="federated.5e1399675da859c78a1d54b136">
+            <column datatype="real" name="[weighted_value_gbp]" role="measure" type="quantitative" />
+            <column datatype="string" name="[stage]" role="dimension" type="nominal" />
+            <column datatype="string" name="[status]" role="dimension" type="nominal" />
+            <column-instance column='[weighted_value_gbp]' derivation='Sum' name='[sum:weighted_value_gbp:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[stage]' derivation='None' name='[none:stage:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.5e1399675da859c78a1d54b136].[none:status:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.5e1399675da859c78a1d54b136].[sum:weighted_value_gbp:qk]</rows>
+        <cols>[federated.5e1399675da859c78a1d54b136].[none:stage:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Sales Rep Pipeline">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Sales Rep Performance — Weighted Value (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_pipeline (Synthetic)" name="federated.5e1399675da859c78a1d54b136" />
+          </datasources>
+          <datasource-dependencies datasource="federated.5e1399675da859c78a1d54b136">
+            <column datatype="real" name="[weighted_value_gbp]" role="measure" type="quantitative" />
+            <column datatype="string" name="[sales_rep_name]" role="dimension" type="nominal" />
+            <column datatype="string" name="[status]" role="dimension" type="nominal" />
+            <column-instance column='[weighted_value_gbp]' derivation='Sum' name='[sum:weighted_value_gbp:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sales_rep_name]' derivation='None' name='[none:sales_rep_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.5e1399675da859c78a1d54b136].[none:status:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.5e1399675da859c78a1d54b136].[none:sales_rep_name:nk]</rows>
+        <cols>[federated.5e1399675da859c78a1d54b136].[sum:weighted_value_gbp:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Pricing Recommendations">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Est. Annual GP Uplift by Pricing Action (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_pricing_recs (Synthetic)" name="federated.ff656b9346c4577a8edde0631f" />
+          </datasources>
+          <datasource-dependencies datasource="federated.ff656b9346c4577a8edde0631f">
+            <column datatype="real" name="[est_annual_gp_uplift_gbp]" role="measure" type="quantitative" />
+            <column datatype="string" name="[recommendation]" role="dimension" type="nominal" />
+            <column datatype="string" name="[category]" role="dimension" type="nominal" />
+            <column-instance column='[est_annual_gp_uplift_gbp]' derivation='Sum' name='[sum:est_annual_gp_uplift_gbp:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[recommendation]' derivation='None' name='[none:recommendation:nk]' pivot='key' type='nominal' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.ff656b9346c4577a8edde0631f].[none:category:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.ff656b9346c4577a8edde0631f].[none:recommendation:nk]</rows>
+        <cols>[federated.ff656b9346c4577a8edde0631f].[sum:est_annual_gp_uplift_gbp:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="SKU Margin Erosion">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>SKU-Level Margin Change (bps) by Category</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_pricing_recs (Synthetic)" name="federated.ff656b9346c4577a8edde0631f" />
+          </datasources>
+          <datasource-dependencies datasource="federated.ff656b9346c4577a8edde0631f">
+            <column datatype="real" name="[gm_bps_change]" role="measure" type="quantitative" />
+            <column datatype="string" name="[category]" role="dimension" type="nominal" />
+            <column-instance column='[gm_bps_change]' derivation='Avg' name='[avg:gm_bps_change:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Bar" />
+            <encodings>
+            <color column="[federated.ff656b9346c4577a8edde0631f].[none:category:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.ff656b9346c4577a8edde0631f].[avg:gm_bps_change:qk]</rows>
+        <cols>[federated.ff656b9346c4577a8edde0631f].[none:category:nk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name="Weekly Sales Forecast">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f2942' fontsize='12'>Weekly Revenue: Actual vs 12w Forecast (£)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="fact_forecast (Synthetic)" name="federated.6182422544815e8d952c0ea8c5" />
+          </datasources>
+          <datasource-dependencies datasource="federated.6182422544815e8d952c0ea8c5">
+            <column datatype="real" name="[actual_revenue_gbp]" role="measure" type="quantitative" />
+            <column datatype="real" name="[forecast_revenue_gbp]" role="measure" type="quantitative" />
+            <column datatype="date" name="[week_start]" role="dimension" type="nominal" />
+            <column datatype="string" name="[series_type]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Calculation_RevAF]" role="measure" type="quantitative"><calculation class='tableau' formula='ZN([actual_revenue_gbp]) + ZN([forecast_revenue_gbp])' /></column>
+            <column-instance column='[Calculation_RevAF]' derivation='User' name='[usr:Calculation_RevAF:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[week_start]' derivation='Week-Trunc' name='[twk:week_start:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[series_type]' derivation='None' name='[none:series_type:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class="Line" />
+            <encodings>
+            <color column="[federated.6182422544815e8d952c0ea8c5].[none:series_type:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.6182422544815e8d952c0ea8c5].[usr:Calculation_RevAF:qk]</rows>
+        <cols>[federated.6182422544815e8d952c0ea8c5].[twk:week_start:ok]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="1. Executive Sales Performance">
+      <size maxheight='800' maxwidth='1366' minheight='800' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='0' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='1' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text>
+              <run bold='true' fontcolor='#0f2942' fontsize='16'>1. Executive Sales Performance  </run>
+              <run fontcolor='#b45309' fontsize='10'>[SYNTHETIC DATA — Independent UK Wholesale Portfolio Project]</run>
+            </formatted-text>
+          </zone>
+          <zone h='46000' id='2' name="Monthly Revenue Trend" w='50000' x='0' y='8000' />
+          <zone h='46000' id='3' name="Regional Revenue" w='50000' x='50000' y='8000' />
+          <zone h='46000' id='4' name="Category Revenue &amp; GM" w='50000' x='0' y='54000' />
+          <zone h='46000' id='5' name="Segment Performance" w='50000' x='50000' y='54000' />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="2. Customer Profitability">
+      <size maxheight='800' maxwidth='1366' minheight='800' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='0' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='1' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text>
+              <run bold='true' fontcolor='#0f2942' fontsize='16'>2. Customer Profitability  </run>
+              <run fontcolor='#b45309' fontsize='10'>[SYNTHETIC DATA — Independent UK Wholesale Portfolio Project]</run>
+            </formatted-text>
+          </zone>
+          <zone h='92000' id='2' name="Customer Profit Scatter" w='50000' x='0' y='8000' />
+          <zone h='92000' id='3' name="Customer Margin by Segment" w='50000' x='50000' y='8000' />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="3. Sales Pipeline">
+      <size maxheight='800' maxwidth='1366' minheight='800' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='0' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='1' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text>
+              <run bold='true' fontcolor='#0f2942' fontsize='16'>3. Sales Pipeline  </run>
+              <run fontcolor='#b45309' fontsize='10'>[SYNTHETIC DATA — Independent UK Wholesale Portfolio Project]</run>
+            </formatted-text>
+          </zone>
+          <zone h='92000' id='2' name="Pipeline by Stage" w='50000' x='0' y='8000' />
+          <zone h='92000' id='3' name="Sales Rep Pipeline" w='50000' x='50000' y='8000' />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="4. Pricing &amp; Margin Analysis">
+      <size maxheight='800' maxwidth='1366' minheight='800' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='0' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='1' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text>
+              <run bold='true' fontcolor='#0f2942' fontsize='16'>4. Pricing &amp; Margin Analysis  </run>
+              <run fontcolor='#b45309' fontsize='10'>[SYNTHETIC DATA — Independent UK Wholesale Portfolio Project]</run>
+            </formatted-text>
+          </zone>
+          <zone h='92000' id='2' name="Pricing Recommendations" w='50000' x='0' y='8000' />
+          <zone h='92000' id='3' name="SKU Margin Erosion" w='50000' x='50000' y='8000' />
+        </zone>
+      </zones>
+    </dashboard>
+    <dashboard name="5. Sales Forecast">
+      <size maxheight='800' maxwidth='1366' minheight='800' minwidth='1366' />
+      <zones>
+        <zone h='100000' id='0' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='1' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text>
+              <run bold='true' fontcolor='#0f2942' fontsize='16'>5. Sales Forecast  </run>
+              <run fontcolor='#b45309' fontsize='10'>[SYNTHETIC DATA — Independent UK Wholesale Portfolio Project]</run>
+            </formatted-text>
+          </zone>
+          <zone h='92000' id='2' name="Weekly Sales Forecast" w='100000' x='0' y='8000' />
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name="Monthly Revenue Trend" />
+    <window class='worksheet' name="Regional Revenue" />
+    <window class='worksheet' name="Category Revenue &amp; GM" />
+    <window class='worksheet' name="Segment Performance" />
+    <window class='worksheet' name="Customer Profit Scatter" />
+    <window class='worksheet' name="Customer Margin by Segment" />
+    <window class='worksheet' name="Pipeline by Stage" />
+    <window class='worksheet' name="Sales Rep Pipeline" />
+    <window class='worksheet' name="Pricing Recommendations" />
+    <window class='worksheet' name="SKU Margin Erosion" />
+    <window class='worksheet' name="Weekly Sales Forecast" />
+    <window class='dashboard' maximized='true' name="1. Executive Sales Performance" />
+    <window class='dashboard' name="2. Customer Profitability" />
+    <window class='dashboard' name="3. Sales Pipeline" />
+    <window class='dashboard' name="4. Pricing &amp; Margin Analysis" />
+    <window class='dashboard' name="5. Sales Forecast" />
+  </windows>
+</workbook>

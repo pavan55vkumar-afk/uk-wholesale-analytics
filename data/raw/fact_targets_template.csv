@@ -1,0 +1,577 @@
+month_start,year,month,region,customer_segment,target_revenue_gbp,target_gross_margin_pct,data_source
+2025-01-01,2025,1,London & South East,Hotels,0.0,0.2369,SYNTHETIC
+2025-01-01,2025,1,London & South East,Pubs & Bars,0.0,0.224,SYNTHETIC
+2025-01-01,2025,1,London & South East,Restaurants,0.0,0.2245,SYNTHETIC
+2025-01-01,2025,1,London & South East,Retail Stores,0.0,0.2543,SYNTHETIC
+2025-01-01,2025,1,Midlands,Hotels,0.0,0.2355,SYNTHETIC
+2025-01-01,2025,1,Midlands,Pubs & Bars,0.0,0.2528,SYNTHETIC
+2025-01-01,2025,1,Midlands,Restaurants,0.0,0.2426,SYNTHETIC
+2025-01-01,2025,1,Midlands,Retail Stores,0.0,0.2188,SYNTHETIC
+2025-01-01,2025,1,North East & Yorkshire,Hotels,0.0,0.2303,SYNTHETIC
+2025-01-01,2025,1,North East & Yorkshire,Pubs & Bars,0.0,0.2391,SYNTHETIC
+2025-01-01,2025,1,North East & Yorkshire,Restaurants,0.0,0.2455,SYNTHETIC
+2025-01-01,2025,1,North East & Yorkshire,Retail Stores,0.0,0.2543,SYNTHETIC
+2025-01-01,2025,1,North West,Hotels,0.0,0.2457,SYNTHETIC
+2025-01-01,2025,1,North West,Pubs & Bars,0.0,0.247,SYNTHETIC
+2025-01-01,2025,1,North West,Restaurants,0.0,0.2199,SYNTHETIC
+2025-01-01,2025,1,North West,Retail Stores,0.0,0.2374,SYNTHETIC
+2025-01-01,2025,1,Scotland & Wales,Hotels,0.0,0.2384,SYNTHETIC
+2025-01-01,2025,1,Scotland & Wales,Pubs & Bars,0.0,0.2265,SYNTHETIC
+2025-01-01,2025,1,Scotland & Wales,Restaurants,0.0,0.2444,SYNTHETIC
+2025-01-01,2025,1,Scotland & Wales,Retail Stores,0.0,0.2533,SYNTHETIC
+2025-01-01,2025,1,South West,Hotels,0.0,0.2252,SYNTHETIC
+2025-01-01,2025,1,South West,Pubs & Bars,0.0,0.2251,SYNTHETIC
+2025-01-01,2025,1,South West,Restaurants,0.0,0.2447,SYNTHETIC
+2025-01-01,2025,1,South West,Retail Stores,0.0,0.2298,SYNTHETIC
+2025-02-01,2025,2,London & South East,Hotels,0.0,0.226,SYNTHETIC
+2025-02-01,2025,2,London & South East,Pubs & Bars,0.0,0.2212,SYNTHETIC
+2025-02-01,2025,2,London & South East,Restaurants,0.0,0.2186,SYNTHETIC
+2025-02-01,2025,2,London & South East,Retail Stores,0.0,0.2498,SYNTHETIC
+2025-02-01,2025,2,Midlands,Hotels,0.0,0.2424,SYNTHETIC
+2025-02-01,2025,2,Midlands,Pubs & Bars,0.0,0.2506,SYNTHETIC
+2025-02-01,2025,2,Midlands,Restaurants,0.0,0.2247,SYNTHETIC
+2025-02-01,2025,2,Midlands,Retail Stores,0.0,0.2294,SYNTHETIC
+2025-02-01,2025,2,North East & Yorkshire,Hotels,0.0,0.215,SYNTHETIC
+2025-02-01,2025,2,North East & Yorkshire,Pubs & Bars,0.0,0.2538,SYNTHETIC
+2025-02-01,2025,2,North East & Yorkshire,Restaurants,0.0,0.2215,SYNTHETIC
+2025-02-01,2025,2,North East & Yorkshire,Retail Stores,0.0,0.2174,SYNTHETIC
+2025-02-01,2025,2,North West,Hotels,0.0,0.2507,SYNTHETIC
+2025-02-01,2025,2,North West,Pubs & Bars,0.0,0.2283,SYNTHETIC
+2025-02-01,2025,2,North West,Restaurants,0.0,0.2222,SYNTHETIC
+2025-02-01,2025,2,North West,Retail Stores,0.0,0.2423,SYNTHETIC
+2025-02-01,2025,2,Scotland & Wales,Hotels,0.0,0.2478,SYNTHETIC
+2025-02-01,2025,2,Scotland & Wales,Pubs & Bars,0.0,0.2433,SYNTHETIC
+2025-02-01,2025,2,Scotland & Wales,Restaurants,0.0,0.2188,SYNTHETIC
+2025-02-01,2025,2,Scotland & Wales,Retail Stores,0.0,0.2277,SYNTHETIC
+2025-02-01,2025,2,South West,Hotels,0.0,0.2341,SYNTHETIC
+2025-02-01,2025,2,South West,Pubs & Bars,0.0,0.2263,SYNTHETIC
+2025-02-01,2025,2,South West,Restaurants,0.0,0.2538,SYNTHETIC
+2025-02-01,2025,2,South West,Retail Stores,0.0,0.242,SYNTHETIC
+2025-03-01,2025,3,London & South East,Hotels,0.0,0.2236,SYNTHETIC
+2025-03-01,2025,3,London & South East,Pubs & Bars,0.0,0.2528,SYNTHETIC
+2025-03-01,2025,3,London & South East,Restaurants,0.0,0.2518,SYNTHETIC
+2025-03-01,2025,3,London & South East,Retail Stores,0.0,0.2379,SYNTHETIC
+2025-03-01,2025,3,Midlands,Hotels,0.0,0.2169,SYNTHETIC
+2025-03-01,2025,3,Midlands,Pubs & Bars,0.0,0.239,SYNTHETIC
+2025-03-01,2025,3,Midlands,Restaurants,0.0,0.2288,SYNTHETIC
+2025-03-01,2025,3,Midlands,Retail Stores,0.0,0.2456,SYNTHETIC
+2025-03-01,2025,3,North East & Yorkshire,Hotels,0.0,0.2219,SYNTHETIC
+2025-03-01,2025,3,North East & Yorkshire,Pubs & Bars,0.0,0.2505,SYNTHETIC
+2025-03-01,2025,3,North East & Yorkshire,Restaurants,0.0,0.2504,SYNTHETIC
+2025-03-01,2025,3,North East & Yorkshire,Retail Stores,0.0,0.2425,SYNTHETIC
+2025-03-01,2025,3,North West,Hotels,0.0,0.2517,SYNTHETIC
+2025-03-01,2025,3,North West,Pubs & Bars,0.0,0.2193,SYNTHETIC
+2025-03-01,2025,3,North West,Restaurants,0.0,0.2424,SYNTHETIC
+2025-03-01,2025,3,North West,Retail Stores,0.0,0.2276,SYNTHETIC
+2025-03-01,2025,3,Scotland & Wales,Hotels,0.0,0.2177,SYNTHETIC
+2025-03-01,2025,3,Scotland & Wales,Pubs & Bars,0.0,0.2329,SYNTHETIC
+2025-03-01,2025,3,Scotland & Wales,Restaurants,0.0,0.2348,SYNTHETIC
+2025-03-01,2025,3,Scotland & Wales,Retail Stores,0.0,0.2503,SYNTHETIC
+2025-03-01,2025,3,South West,Hotels,0.0,0.2518,SYNTHETIC
+2025-03-01,2025,3,South West,Pubs & Bars,0.0,0.237,SYNTHETIC
+2025-03-01,2025,3,South West,Restaurants,0.0,0.2337,SYNTHETIC
+2025-03-01,2025,3,South West,Retail Stores,0.0,0.2212,SYNTHETIC
+2025-04-01,2025,4,London & South East,Hotels,0.0,0.2285,SYNTHETIC
+2025-04-01,2025,4,London & South East,Pubs & Bars,0.0,0.2374,SYNTHETIC
+2025-04-01,2025,4,London & South East,Restaurants,0.0,0.2422,SYNTHETIC
+2025-04-01,2025,4,London & South East,Retail Stores,0.0,0.249,SYNTHETIC
+2025-04-01,2025,4,Midlands,Hotels,0.0,0.2262,SYNTHETIC
+2025-04-01,2025,4,Midlands,Pubs & Bars,0.0,0.2339,SYNTHETIC
+2025-04-01,2025,4,Midlands,Restaurants,0.0,0.2491,SYNTHETIC
+2025-04-01,2025,4,Midlands,Retail Stores,0.0,0.2281,SYNTHETIC
+2025-04-01,2025,4,North East & Yorkshire,Hotels,0.0,0.2398,SYNTHETIC
+2025-04-01,2025,4,North East & Yorkshire,Pubs & Bars,0.0,0.2163,SYNTHETIC
+2025-04-01,2025,4,North East & Yorkshire,Restaurants,0.0,0.2377,SYNTHETIC
+2025-04-01,2025,4,North East & Yorkshire,Retail Stores,0.0,0.2362,SYNTHETIC
+2025-04-01,2025,4,North West,Hotels,0.0,0.2443,SYNTHETIC
+2025-04-01,2025,4,North West,Pubs & Bars,0.0,0.2217,SYNTHETIC
+2025-04-01,2025,4,North West,Restaurants,0.0,0.2347,SYNTHETIC
+2025-04-01,2025,4,North West,Retail Stores,0.0,0.2288,SYNTHETIC
+2025-04-01,2025,4,Scotland & Wales,Hotels,0.0,0.2238,SYNTHETIC
+2025-04-01,2025,4,Scotland & Wales,Pubs & Bars,0.0,0.2249,SYNTHETIC
+2025-04-01,2025,4,Scotland & Wales,Restaurants,0.0,0.2159,SYNTHETIC
+2025-04-01,2025,4,Scotland & Wales,Retail Stores,0.0,0.2321,SYNTHETIC
+2025-04-01,2025,4,South West,Hotels,0.0,0.2539,SYNTHETIC
+2025-04-01,2025,4,South West,Pubs & Bars,0.0,0.2263,SYNTHETIC
+2025-04-01,2025,4,South West,Restaurants,0.0,0.2484,SYNTHETIC
+2025-04-01,2025,4,South West,Retail Stores,0.0,0.2547,SYNTHETIC
+2025-05-01,2025,5,London & South East,Hotels,0.0,0.2544,SYNTHETIC
+2025-05-01,2025,5,London & South East,Pubs & Bars,0.0,0.247,SYNTHETIC
+2025-05-01,2025,5,London & South East,Restaurants,0.0,0.237,SYNTHETIC
+2025-05-01,2025,5,London & South East,Retail Stores,0.0,0.2313,SYNTHETIC
+2025-05-01,2025,5,Midlands,Hotels,0.0,0.2511,SYNTHETIC
+2025-05-01,2025,5,Midlands,Pubs & Bars,0.0,0.2396,SYNTHETIC
+2025-05-01,2025,5,Midlands,Restaurants,0.0,0.2277,SYNTHETIC
+2025-05-01,2025,5,Midlands,Retail Stores,0.0,0.2155,SYNTHETIC
+2025-05-01,2025,5,North East & Yorkshire,Hotels,0.0,0.2193,SYNTHETIC
+2025-05-01,2025,5,North East & Yorkshire,Pubs & Bars,0.0,0.254,SYNTHETIC
+2025-05-01,2025,5,North East & Yorkshire,Restaurants,0.0,0.2155,SYNTHETIC
+2025-05-01,2025,5,North East & Yorkshire,Retail Stores,0.0,0.2447,SYNTHETIC
+2025-05-01,2025,5,North West,Hotels,0.0,0.243,SYNTHETIC
+2025-05-01,2025,5,North West,Pubs & Bars,0.0,0.252,SYNTHETIC
+2025-05-01,2025,5,North West,Restaurants,0.0,0.2265,SYNTHETIC
+2025-05-01,2025,5,North West,Retail Stores,0.0,0.2442,SYNTHETIC
+2025-05-01,2025,5,Scotland & Wales,Hotels,0.0,0.2344,SYNTHETIC
+2025-05-01,2025,5,Scotland & Wales,Pubs & Bars,0.0,0.228,SYNTHETIC
+2025-05-01,2025,5,Scotland & Wales,Restaurants,0.0,0.24,SYNTHETIC
+2025-05-01,2025,5,Scotland & Wales,Retail Stores,0.0,0.2442,SYNTHETIC
+2025-05-01,2025,5,South West,Hotels,0.0,0.228,SYNTHETIC
+2025-05-01,2025,5,South West,Pubs & Bars,0.0,0.2415,SYNTHETIC
+2025-05-01,2025,5,South West,Restaurants,0.0,0.2486,SYNTHETIC
+2025-05-01,2025,5,South West,Retail Stores,0.0,0.2354,SYNTHETIC
+2025-06-01,2025,6,London & South East,Hotels,0.0,0.2398,SYNTHETIC
+2025-06-01,2025,6,London & South East,Pubs & Bars,0.0,0.2233,SYNTHETIC
+2025-06-01,2025,6,London & South East,Restaurants,0.0,0.2265,SYNTHETIC
+2025-06-01,2025,6,London & South East,Retail Stores,0.0,0.2544,SYNTHETIC
+2025-06-01,2025,6,Midlands,Hotels,0.0,0.224,SYNTHETIC
+2025-06-01,2025,6,Midlands,Pubs & Bars,0.0,0.2313,SYNTHETIC
+2025-06-01,2025,6,Midlands,Restaurants,0.0,0.2534,SYNTHETIC
+2025-06-01,2025,6,Midlands,Retail Stores,0.0,0.2288,SYNTHETIC
+2025-06-01,2025,6,North East & Yorkshire,Hotels,0.0,0.2441,SYNTHETIC
+2025-06-01,2025,6,North East & Yorkshire,Pubs & Bars,0.0,0.2285,SYNTHETIC
+2025-06-01,2025,6,North East & Yorkshire,Restaurants,0.0,0.2268,SYNTHETIC
+2025-06-01,2025,6,North East & Yorkshire,Retail Stores,0.0,0.2337,SYNTHETIC
+2025-06-01,2025,6,North West,Hotels,0.0,0.2445,SYNTHETIC
+2025-06-01,2025,6,North West,Pubs & Bars,0.0,0.2178,SYNTHETIC
+2025-06-01,2025,6,North West,Restaurants,0.0,0.255,SYNTHETIC
+2025-06-01,2025,6,North West,Retail Stores,0.0,0.24,SYNTHETIC
+2025-06-01,2025,6,Scotland & Wales,Hotels,0.0,0.2543,SYNTHETIC
+2025-06-01,2025,6,Scotland & Wales,Pubs & Bars,0.0,0.2443,SYNTHETIC
+2025-06-01,2025,6,Scotland & Wales,Restaurants,0.0,0.2534,SYNTHETIC
+2025-06-01,2025,6,Scotland & Wales,Retail Stores,0.0,0.2238,SYNTHETIC
+2025-06-01,2025,6,South West,Hotels,0.0,0.2512,SYNTHETIC
+2025-06-01,2025,6,South West,Pubs & Bars,0.0,0.2469,SYNTHETIC
+2025-06-01,2025,6,South West,Restaurants,0.0,0.2505,SYNTHETIC
+2025-06-01,2025,6,South West,Retail Stores,0.0,0.2185,SYNTHETIC
+2025-07-01,2025,7,London & South East,Hotels,0.0,0.2171,SYNTHETIC
+2025-07-01,2025,7,London & South East,Pubs & Bars,0.0,0.2212,SYNTHETIC
+2025-07-01,2025,7,London & South East,Restaurants,0.0,0.2224,SYNTHETIC
+2025-07-01,2025,7,London & South East,Retail Stores,0.0,0.252,SYNTHETIC
+2025-07-01,2025,7,Midlands,Hotels,0.0,0.255,SYNTHETIC
+2025-07-01,2025,7,Midlands,Pubs & Bars,0.0,0.2211,SYNTHETIC
+2025-07-01,2025,7,Midlands,Restaurants,0.0,0.2399,SYNTHETIC
+2025-07-01,2025,7,Midlands,Retail Stores,0.0,0.2544,SYNTHETIC
+2025-07-01,2025,7,North East & Yorkshire,Hotels,0.0,0.2367,SYNTHETIC
+2025-07-01,2025,7,North East & Yorkshire,Pubs & Bars,0.0,0.2333,SYNTHETIC
+2025-07-01,2025,7,North East & Yorkshire,Restaurants,0.0,0.2422,SYNTHETIC
+2025-07-01,2025,7,North East & Yorkshire,Retail Stores,0.0,0.2243,SYNTHETIC
+2025-07-01,2025,7,North West,Hotels,0.0,0.2255,SYNTHETIC
+2025-07-01,2025,7,North West,Pubs & Bars,0.0,0.2257,SYNTHETIC
+2025-07-01,2025,7,North West,Restaurants,0.0,0.2367,SYNTHETIC
+2025-07-01,2025,7,North West,Retail Stores,0.0,0.2524,SYNTHETIC
+2025-07-01,2025,7,Scotland & Wales,Hotels,0.0,0.2523,SYNTHETIC
+2025-07-01,2025,7,Scotland & Wales,Pubs & Bars,0.0,0.2152,SYNTHETIC
+2025-07-01,2025,7,Scotland & Wales,Restaurants,0.0,0.2353,SYNTHETIC
+2025-07-01,2025,7,Scotland & Wales,Retail Stores,0.0,0.2465,SYNTHETIC
+2025-07-01,2025,7,South West,Hotels,0.0,0.2475,SYNTHETIC
+2025-07-01,2025,7,South West,Pubs & Bars,0.0,0.2335,SYNTHETIC
+2025-07-01,2025,7,South West,Restaurants,0.0,0.2187,SYNTHETIC
+2025-07-01,2025,7,South West,Retail Stores,0.0,0.2254,SYNTHETIC
+2025-08-01,2025,8,London & South East,Hotels,0.0,0.2297,SYNTHETIC
+2025-08-01,2025,8,London & South East,Pubs & Bars,0.0,0.2197,SYNTHETIC
+2025-08-01,2025,8,London & South East,Restaurants,0.0,0.2287,SYNTHETIC
+2025-08-01,2025,8,London & South East,Retail Stores,0.0,0.2456,SYNTHETIC
+2025-08-01,2025,8,Midlands,Hotels,0.0,0.2497,SYNTHETIC
+2025-08-01,2025,8,Midlands,Pubs & Bars,0.0,0.2277,SYNTHETIC
+2025-08-01,2025,8,Midlands,Restaurants,0.0,0.224,SYNTHETIC
+2025-08-01,2025,8,Midlands,Retail Stores,0.0,0.2541,SYNTHETIC
+2025-08-01,2025,8,North East & Yorkshire,Hotels,0.0,0.2362,SYNTHETIC
+2025-08-01,2025,8,North East & Yorkshire,Pubs & Bars,0.0,0.2388,SYNTHETIC
+2025-08-01,2025,8,North East & Yorkshire,Restaurants,0.0,0.2488,SYNTHETIC
+2025-08-01,2025,8,North East & Yorkshire,Retail Stores,0.0,0.2316,SYNTHETIC
+2025-08-01,2025,8,North West,Hotels,0.0,0.2415,SYNTHETIC
+2025-08-01,2025,8,North West,Pubs & Bars,0.0,0.2211,SYNTHETIC
+2025-08-01,2025,8,North West,Restaurants,0.0,0.2184,SYNTHETIC
+2025-08-01,2025,8,North West,Retail Stores,0.0,0.2158,SYNTHETIC
+2025-08-01,2025,8,Scotland & Wales,Hotels,0.0,0.2533,SYNTHETIC
+2025-08-01,2025,8,Scotland & Wales,Pubs & Bars,0.0,0.2421,SYNTHETIC
+2025-08-01,2025,8,Scotland & Wales,Restaurants,0.0,0.2413,SYNTHETIC
+2025-08-01,2025,8,Scotland & Wales,Retail Stores,0.0,0.2392,SYNTHETIC
+2025-08-01,2025,8,South West,Hotels,0.0,0.245,SYNTHETIC
+2025-08-01,2025,8,South West,Pubs & Bars,0.0,0.2339,SYNTHETIC
+2025-08-01,2025,8,South West,Restaurants,0.0,0.2155,SYNTHETIC
+2025-08-01,2025,8,South West,Retail Stores,0.0,0.2296,SYNTHETIC
+2025-09-01,2025,9,London & South East,Hotels,0.0,0.2163,SYNTHETIC
+2025-09-01,2025,9,London & South East,Pubs & Bars,0.0,0.2425,SYNTHETIC
+2025-09-01,2025,9,London & South East,Restaurants,0.0,0.2513,SYNTHETIC
+2025-09-01,2025,9,London & South East,Retail Stores,0.0,0.2543,SYNTHETIC
+2025-09-01,2025,9,Midlands,Hotels,0.0,0.2359,SYNTHETIC
+2025-09-01,2025,9,Midlands,Pubs & Bars,0.0,0.2165,SYNTHETIC
+2025-09-01,2025,9,Midlands,Restaurants,0.0,0.2228,SYNTHETIC
+2025-09-01,2025,9,Midlands,Retail Stores,0.0,0.2363,SYNTHETIC
+2025-09-01,2025,9,North East & Yorkshire,Hotels,0.0,0.2273,SYNTHETIC
+2025-09-01,2025,9,North East & Yorkshire,Pubs & Bars,0.0,0.2365,SYNTHETIC
+2025-09-01,2025,9,North East & Yorkshire,Restaurants,0.0,0.2315,SYNTHETIC
+2025-09-01,2025,9,North East & Yorkshire,Retail Stores,0.0,0.234,SYNTHETIC
+2025-09-01,2025,9,North West,Hotels,0.0,0.2288,SYNTHETIC
+2025-09-01,2025,9,North West,Pubs & Bars,0.0,0.2398,SYNTHETIC
+2025-09-01,2025,9,North West,Restaurants,0.0,0.2176,SYNTHETIC
+2025-09-01,2025,9,North West,Retail Stores,0.0,0.2458,SYNTHETIC
+2025-09-01,2025,9,Scotland & Wales,Hotels,0.0,0.2409,SYNTHETIC
+2025-09-01,2025,9,Scotland & Wales,Pubs & Bars,0.0,0.2199,SYNTHETIC
+2025-09-01,2025,9,Scotland & Wales,Restaurants,0.0,0.2229,SYNTHETIC
+2025-09-01,2025,9,Scotland & Wales,Retail Stores,0.0,0.2263,SYNTHETIC
+2025-09-01,2025,9,South West,Hotels,0.0,0.2502,SYNTHETIC
+2025-09-01,2025,9,South West,Pubs & Bars,0.0,0.2347,SYNTHETIC
+2025-09-01,2025,9,South West,Restaurants,0.0,0.216,SYNTHETIC
+2025-09-01,2025,9,South West,Retail Stores,0.0,0.2452,SYNTHETIC
+2025-10-01,2025,10,London & South East,Hotels,0.0,0.2182,SYNTHETIC
+2025-10-01,2025,10,London & South East,Pubs & Bars,0.0,0.2295,SYNTHETIC
+2025-10-01,2025,10,London & South East,Restaurants,0.0,0.2515,SYNTHETIC
+2025-10-01,2025,10,London & South East,Retail Stores,0.0,0.2207,SYNTHETIC
+2025-10-01,2025,10,Midlands,Hotels,0.0,0.2154,SYNTHETIC
+2025-10-01,2025,10,Midlands,Pubs & Bars,0.0,0.2306,SYNTHETIC
+2025-10-01,2025,10,Midlands,Restaurants,0.0,0.216,SYNTHETIC
+2025-10-01,2025,10,Midlands,Retail Stores,0.0,0.2456,SYNTHETIC
+2025-10-01,2025,10,North East & Yorkshire,Hotels,0.0,0.2301,SYNTHETIC
+2025-10-01,2025,10,North East & Yorkshire,Pubs & Bars,0.0,0.2484,SYNTHETIC
+2025-10-01,2025,10,North East & Yorkshire,Restaurants,0.0,0.2263,SYNTHETIC
+2025-10-01,2025,10,North East & Yorkshire,Retail Stores,0.0,0.2297,SYNTHETIC
+2025-10-01,2025,10,North West,Hotels,0.0,0.2464,SYNTHETIC
+2025-10-01,2025,10,North West,Pubs & Bars,0.0,0.2407,SYNTHETIC
+2025-10-01,2025,10,North West,Restaurants,0.0,0.2302,SYNTHETIC
+2025-10-01,2025,10,North West,Retail Stores,0.0,0.222,SYNTHETIC
+2025-10-01,2025,10,Scotland & Wales,Hotels,0.0,0.239,SYNTHETIC
+2025-10-01,2025,10,Scotland & Wales,Pubs & Bars,0.0,0.2347,SYNTHETIC
+2025-10-01,2025,10,Scotland & Wales,Restaurants,0.0,0.2377,SYNTHETIC
+2025-10-01,2025,10,Scotland & Wales,Retail Stores,0.0,0.2257,SYNTHETIC
+2025-10-01,2025,10,South West,Hotels,0.0,0.2282,SYNTHETIC
+2025-10-01,2025,10,South West,Pubs & Bars,0.0,0.2547,SYNTHETIC
+2025-10-01,2025,10,South West,Restaurants,0.0,0.2421,SYNTHETIC
+2025-10-01,2025,10,South West,Retail Stores,0.0,0.2456,SYNTHETIC
+2025-11-01,2025,11,London & South East,Hotels,0.0,0.222,SYNTHETIC
+2025-11-01,2025,11,London & South East,Pubs & Bars,0.0,0.2281,SYNTHETIC
+2025-11-01,2025,11,London & South East,Restaurants,0.0,0.2501,SYNTHETIC
+2025-11-01,2025,11,London & South East,Retail Stores,0.0,0.2362,SYNTHETIC
+2025-11-01,2025,11,Midlands,Hotels,0.0,0.2256,SYNTHETIC
+2025-11-01,2025,11,Midlands,Pubs & Bars,0.0,0.2514,SYNTHETIC
+2025-11-01,2025,11,Midlands,Restaurants,0.0,0.2483,SYNTHETIC
+2025-11-01,2025,11,Midlands,Retail Stores,0.0,0.2307,SYNTHETIC
+2025-11-01,2025,11,North East & Yorkshire,Hotels,0.0,0.2267,SYNTHETIC
+2025-11-01,2025,11,North East & Yorkshire,Pubs & Bars,0.0,0.2341,SYNTHETIC
+2025-11-01,2025,11,North East & Yorkshire,Restaurants,0.0,0.2514,SYNTHETIC
+2025-11-01,2025,11,North East & Yorkshire,Retail Stores,0.0,0.2496,SYNTHETIC
+2025-11-01,2025,11,North West,Hotels,0.0,0.2536,SYNTHETIC
+2025-11-01,2025,11,North West,Pubs & Bars,0.0,0.2436,SYNTHETIC
+2025-11-01,2025,11,North West,Restaurants,0.0,0.2491,SYNTHETIC
+2025-11-01,2025,11,North West,Retail Stores,0.0,0.2163,SYNTHETIC
+2025-11-01,2025,11,Scotland & Wales,Hotels,0.0,0.2274,SYNTHETIC
+2025-11-01,2025,11,Scotland & Wales,Pubs & Bars,0.0,0.2168,SYNTHETIC
+2025-11-01,2025,11,Scotland & Wales,Restaurants,0.0,0.2545,SYNTHETIC
+2025-11-01,2025,11,Scotland & Wales,Retail Stores,0.0,0.2316,SYNTHETIC
+2025-11-01,2025,11,South West,Hotels,0.0,0.2522,SYNTHETIC
+2025-11-01,2025,11,South West,Pubs & Bars,0.0,0.2465,SYNTHETIC
+2025-11-01,2025,11,South West,Restaurants,0.0,0.2456,SYNTHETIC
+2025-11-01,2025,11,South West,Retail Stores,0.0,0.2168,SYNTHETIC
+2025-12-01,2025,12,London & South East,Hotels,0.0,0.2297,SYNTHETIC
+2025-12-01,2025,12,London & South East,Pubs & Bars,0.0,0.2286,SYNTHETIC
+2025-12-01,2025,12,London & South East,Restaurants,0.0,0.2434,SYNTHETIC
+2025-12-01,2025,12,London & South East,Retail Stores,0.0,0.2233,SYNTHETIC
+2025-12-01,2025,12,Midlands,Hotels,0.0,0.2545,SYNTHETIC
+2025-12-01,2025,12,Midlands,Pubs & Bars,0.0,0.2438,SYNTHETIC
+2025-12-01,2025,12,Midlands,Restaurants,0.0,0.2389,SYNTHETIC
+2025-12-01,2025,12,Midlands,Retail Stores,0.0,0.242,SYNTHETIC
+2025-12-01,2025,12,North East & Yorkshire,Hotels,0.0,0.2423,SYNTHETIC
+2025-12-01,2025,12,North East & Yorkshire,Pubs & Bars,0.0,0.2355,SYNTHETIC
+2025-12-01,2025,12,North East & Yorkshire,Restaurants,0.0,0.2495,SYNTHETIC
+2025-12-01,2025,12,North East & Yorkshire,Retail Stores,0.0,0.2447,SYNTHETIC
+2025-12-01,2025,12,North West,Hotels,0.0,0.2368,SYNTHETIC
+2025-12-01,2025,12,North West,Pubs & Bars,0.0,0.2445,SYNTHETIC
+2025-12-01,2025,12,North West,Restaurants,0.0,0.2153,SYNTHETIC
+2025-12-01,2025,12,North West,Retail Stores,0.0,0.234,SYNTHETIC
+2025-12-01,2025,12,Scotland & Wales,Hotels,0.0,0.2541,SYNTHETIC
+2025-12-01,2025,12,Scotland & Wales,Pubs & Bars,0.0,0.244,SYNTHETIC
+2025-12-01,2025,12,Scotland & Wales,Restaurants,0.0,0.2504,SYNTHETIC
+2025-12-01,2025,12,Scotland & Wales,Retail Stores,0.0,0.2215,SYNTHETIC
+2025-12-01,2025,12,South West,Hotels,0.0,0.24,SYNTHETIC
+2025-12-01,2025,12,South West,Pubs & Bars,0.0,0.2431,SYNTHETIC
+2025-12-01,2025,12,South West,Restaurants,0.0,0.2377,SYNTHETIC
+2025-12-01,2025,12,South West,Retail Stores,0.0,0.2309,SYNTHETIC
+2026-01-01,2026,1,London & South East,Hotels,0.0,0.2502,SYNTHETIC
+2026-01-01,2026,1,London & South East,Pubs & Bars,0.0,0.2524,SYNTHETIC
+2026-01-01,2026,1,London & South East,Restaurants,0.0,0.2538,SYNTHETIC
+2026-01-01,2026,1,London & South East,Retail Stores,0.0,0.2259,SYNTHETIC
+2026-01-01,2026,1,Midlands,Hotels,0.0,0.2359,SYNTHETIC
+2026-01-01,2026,1,Midlands,Pubs & Bars,0.0,0.2504,SYNTHETIC
+2026-01-01,2026,1,Midlands,Restaurants,0.0,0.2251,SYNTHETIC
+2026-01-01,2026,1,Midlands,Retail Stores,0.0,0.2237,SYNTHETIC
+2026-01-01,2026,1,North East & Yorkshire,Hotels,0.0,0.2457,SYNTHETIC
+2026-01-01,2026,1,North East & Yorkshire,Pubs & Bars,0.0,0.2503,SYNTHETIC
+2026-01-01,2026,1,North East & Yorkshire,Restaurants,0.0,0.2503,SYNTHETIC
+2026-01-01,2026,1,North East & Yorkshire,Retail Stores,0.0,0.2295,SYNTHETIC
+2026-01-01,2026,1,North West,Hotels,0.0,0.232,SYNTHETIC
+2026-01-01,2026,1,North West,Pubs & Bars,0.0,0.2365,SYNTHETIC
+2026-01-01,2026,1,North West,Restaurants,0.0,0.2325,SYNTHETIC
+2026-01-01,2026,1,North West,Retail Stores,0.0,0.2531,SYNTHETIC
+2026-01-01,2026,1,Scotland & Wales,Hotels,0.0,0.2253,SYNTHETIC
+2026-01-01,2026,1,Scotland & Wales,Pubs & Bars,0.0,0.2534,SYNTHETIC
+2026-01-01,2026,1,Scotland & Wales,Restaurants,0.0,0.2355,SYNTHETIC
+2026-01-01,2026,1,Scotland & Wales,Retail Stores,0.0,0.2296,SYNTHETIC
+2026-01-01,2026,1,South West,Hotels,0.0,0.2369,SYNTHETIC
+2026-01-01,2026,1,South West,Pubs & Bars,0.0,0.2272,SYNTHETIC
+2026-01-01,2026,1,South West,Restaurants,0.0,0.2486,SYNTHETIC
+2026-01-01,2026,1,South West,Retail Stores,0.0,0.249,SYNTHETIC
+2026-02-01,2026,2,London & South East,Hotels,0.0,0.2388,SYNTHETIC
+2026-02-01,2026,2,London & South East,Pubs & Bars,0.0,0.2158,SYNTHETIC
+2026-02-01,2026,2,London & South East,Restaurants,0.0,0.2237,SYNTHETIC
+2026-02-01,2026,2,London & South East,Retail Stores,0.0,0.2305,SYNTHETIC
+2026-02-01,2026,2,Midlands,Hotels,0.0,0.2365,SYNTHETIC
+2026-02-01,2026,2,Midlands,Pubs & Bars,0.0,0.2186,SYNTHETIC
+2026-02-01,2026,2,Midlands,Restaurants,0.0,0.2474,SYNTHETIC
+2026-02-01,2026,2,Midlands,Retail Stores,0.0,0.2542,SYNTHETIC
+2026-02-01,2026,2,North East & Yorkshire,Hotels,0.0,0.2275,SYNTHETIC
+2026-02-01,2026,2,North East & Yorkshire,Pubs & Bars,0.0,0.2475,SYNTHETIC
+2026-02-01,2026,2,North East & Yorkshire,Restaurants,0.0,0.2501,SYNTHETIC
+2026-02-01,2026,2,North East & Yorkshire,Retail Stores,0.0,0.2499,SYNTHETIC
+2026-02-01,2026,2,North West,Hotels,0.0,0.2478,SYNTHETIC
+2026-02-01,2026,2,North West,Pubs & Bars,0.0,0.238,SYNTHETIC
+2026-02-01,2026,2,North West,Restaurants,0.0,0.2166,SYNTHETIC
+2026-02-01,2026,2,North West,Retail Stores,0.0,0.2503,SYNTHETIC
+2026-02-01,2026,2,Scotland & Wales,Hotels,0.0,0.2208,SYNTHETIC
+2026-02-01,2026,2,Scotland & Wales,Pubs & Bars,0.0,0.2353,SYNTHETIC
+2026-02-01,2026,2,Scotland & Wales,Restaurants,0.0,0.2405,SYNTHETIC
+2026-02-01,2026,2,Scotland & Wales,Retail Stores,0.0,0.2398,SYNTHETIC
+2026-02-01,2026,2,South West,Hotels,0.0,0.2408,SYNTHETIC
+2026-02-01,2026,2,South West,Pubs & Bars,0.0,0.2408,SYNTHETIC
+2026-02-01,2026,2,South West,Restaurants,0.0,0.2416,SYNTHETIC
+2026-02-01,2026,2,South West,Retail Stores,0.0,0.2393,SYNTHETIC
+2026-03-01,2026,3,London & South East,Hotels,0.0,0.2474,SYNTHETIC
+2026-03-01,2026,3,London & South East,Pubs & Bars,0.0,0.2213,SYNTHETIC
+2026-03-01,2026,3,London & South East,Restaurants,0.0,0.2526,SYNTHETIC
+2026-03-01,2026,3,London & South East,Retail Stores,0.0,0.2444,SYNTHETIC
+2026-03-01,2026,3,Midlands,Hotels,0.0,0.2276,SYNTHETIC
+2026-03-01,2026,3,Midlands,Pubs & Bars,0.0,0.2289,SYNTHETIC
+2026-03-01,2026,3,Midlands,Restaurants,0.0,0.2491,SYNTHETIC
+2026-03-01,2026,3,Midlands,Retail Stores,0.0,0.2157,SYNTHETIC
+2026-03-01,2026,3,North East & Yorkshire,Hotels,0.0,0.2344,SYNTHETIC
+2026-03-01,2026,3,North East & Yorkshire,Pubs & Bars,0.0,0.2502,SYNTHETIC
+2026-03-01,2026,3,North East & Yorkshire,Restaurants,0.0,0.2344,SYNTHETIC
+2026-03-01,2026,3,North East & Yorkshire,Retail Stores,0.0,0.252,SYNTHETIC
+2026-03-01,2026,3,North West,Hotels,0.0,0.2236,SYNTHETIC
+2026-03-01,2026,3,North West,Pubs & Bars,0.0,0.2351,SYNTHETIC
+2026-03-01,2026,3,North West,Restaurants,0.0,0.2418,SYNTHETIC
+2026-03-01,2026,3,North West,Retail Stores,0.0,0.2352,SYNTHETIC
+2026-03-01,2026,3,Scotland & Wales,Hotels,0.0,0.2424,SYNTHETIC
+2026-03-01,2026,3,Scotland & Wales,Pubs & Bars,0.0,0.2168,SYNTHETIC
+2026-03-01,2026,3,Scotland & Wales,Restaurants,0.0,0.2314,SYNTHETIC
+2026-03-01,2026,3,Scotland & Wales,Retail Stores,0.0,0.2233,SYNTHETIC
+2026-03-01,2026,3,South West,Hotels,0.0,0.2214,SYNTHETIC
+2026-03-01,2026,3,South West,Pubs & Bars,0.0,0.2456,SYNTHETIC
+2026-03-01,2026,3,South West,Restaurants,0.0,0.2394,SYNTHETIC
+2026-03-01,2026,3,South West,Retail Stores,0.0,0.2213,SYNTHETIC
+2026-04-01,2026,4,London & South East,Hotels,0.0,0.2346,SYNTHETIC
+2026-04-01,2026,4,London & South East,Pubs & Bars,0.0,0.2252,SYNTHETIC
+2026-04-01,2026,4,London & South East,Restaurants,0.0,0.2184,SYNTHETIC
+2026-04-01,2026,4,London & South East,Retail Stores,0.0,0.2351,SYNTHETIC
+2026-04-01,2026,4,Midlands,Hotels,0.0,0.2219,SYNTHETIC
+2026-04-01,2026,4,Midlands,Pubs & Bars,0.0,0.2509,SYNTHETIC
+2026-04-01,2026,4,Midlands,Restaurants,0.0,0.2189,SYNTHETIC
+2026-04-01,2026,4,Midlands,Retail Stores,0.0,0.2491,SYNTHETIC
+2026-04-01,2026,4,North East & Yorkshire,Hotels,0.0,0.2189,SYNTHETIC
+2026-04-01,2026,4,North East & Yorkshire,Pubs & Bars,0.0,0.2539,SYNTHETIC
+2026-04-01,2026,4,North East & Yorkshire,Restaurants,0.0,0.2227,SYNTHETIC
+2026-04-01,2026,4,North East & Yorkshire,Retail Stores,0.0,0.2236,SYNTHETIC
+2026-04-01,2026,4,North West,Hotels,0.0,0.241,SYNTHETIC
+2026-04-01,2026,4,North West,Pubs & Bars,0.0,0.243,SYNTHETIC
+2026-04-01,2026,4,North West,Restaurants,0.0,0.2169,SYNTHETIC
+2026-04-01,2026,4,North West,Retail Stores,0.0,0.25,SYNTHETIC
+2026-04-01,2026,4,Scotland & Wales,Hotels,0.0,0.2479,SYNTHETIC
+2026-04-01,2026,4,Scotland & Wales,Pubs & Bars,0.0,0.2343,SYNTHETIC
+2026-04-01,2026,4,Scotland & Wales,Restaurants,0.0,0.2362,SYNTHETIC
+2026-04-01,2026,4,Scotland & Wales,Retail Stores,0.0,0.2486,SYNTHETIC
+2026-04-01,2026,4,South West,Hotels,0.0,0.235,SYNTHETIC
+2026-04-01,2026,4,South West,Pubs & Bars,0.0,0.2281,SYNTHETIC
+2026-04-01,2026,4,South West,Restaurants,0.0,0.2332,SYNTHETIC
+2026-04-01,2026,4,South West,Retail Stores,0.0,0.2492,SYNTHETIC
+2026-05-01,2026,5,London & South East,Hotels,0.0,0.2284,SYNTHETIC
+2026-05-01,2026,5,London & South East,Pubs & Bars,0.0,0.2529,SYNTHETIC
+2026-05-01,2026,5,London & South East,Restaurants,0.0,0.233,SYNTHETIC
+2026-05-01,2026,5,London & South East,Retail Stores,0.0,0.2393,SYNTHETIC
+2026-05-01,2026,5,Midlands,Hotels,0.0,0.2347,SYNTHETIC
+2026-05-01,2026,5,Midlands,Pubs & Bars,0.0,0.231,SYNTHETIC
+2026-05-01,2026,5,Midlands,Restaurants,0.0,0.2527,SYNTHETIC
+2026-05-01,2026,5,Midlands,Retail Stores,0.0,0.2261,SYNTHETIC
+2026-05-01,2026,5,North East & Yorkshire,Hotels,0.0,0.2245,SYNTHETIC
+2026-05-01,2026,5,North East & Yorkshire,Pubs & Bars,0.0,0.2155,SYNTHETIC
+2026-05-01,2026,5,North East & Yorkshire,Restaurants,0.0,0.244,SYNTHETIC
+2026-05-01,2026,5,North East & Yorkshire,Retail Stores,0.0,0.2467,SYNTHETIC
+2026-05-01,2026,5,North West,Hotels,0.0,0.2199,SYNTHETIC
+2026-05-01,2026,5,North West,Pubs & Bars,0.0,0.2157,SYNTHETIC
+2026-05-01,2026,5,North West,Restaurants,0.0,0.2273,SYNTHETIC
+2026-05-01,2026,5,North West,Retail Stores,0.0,0.2362,SYNTHETIC
+2026-05-01,2026,5,Scotland & Wales,Hotels,0.0,0.2202,SYNTHETIC
+2026-05-01,2026,5,Scotland & Wales,Pubs & Bars,0.0,0.255,SYNTHETIC
+2026-05-01,2026,5,Scotland & Wales,Restaurants,0.0,0.2214,SYNTHETIC
+2026-05-01,2026,5,Scotland & Wales,Retail Stores,0.0,0.2401,SYNTHETIC
+2026-05-01,2026,5,South West,Hotels,0.0,0.2547,SYNTHETIC
+2026-05-01,2026,5,South West,Pubs & Bars,0.0,0.2339,SYNTHETIC
+2026-05-01,2026,5,South West,Restaurants,0.0,0.2462,SYNTHETIC
+2026-05-01,2026,5,South West,Retail Stores,0.0,0.2244,SYNTHETIC
+2026-06-01,2026,6,London & South East,Hotels,0.0,0.2517,SYNTHETIC
+2026-06-01,2026,6,London & South East,Pubs & Bars,0.0,0.2258,SYNTHETIC
+2026-06-01,2026,6,London & South East,Restaurants,0.0,0.2206,SYNTHETIC
+2026-06-01,2026,6,London & South East,Retail Stores,0.0,0.2159,SYNTHETIC
+2026-06-01,2026,6,Midlands,Hotels,0.0,0.2302,SYNTHETIC
+2026-06-01,2026,6,Midlands,Pubs & Bars,0.0,0.246,SYNTHETIC
+2026-06-01,2026,6,Midlands,Restaurants,0.0,0.2399,SYNTHETIC
+2026-06-01,2026,6,Midlands,Retail Stores,0.0,0.2281,SYNTHETIC
+2026-06-01,2026,6,North East & Yorkshire,Hotels,0.0,0.2463,SYNTHETIC
+2026-06-01,2026,6,North East & Yorkshire,Pubs & Bars,0.0,0.2513,SYNTHETIC
+2026-06-01,2026,6,North East & Yorkshire,Restaurants,0.0,0.2439,SYNTHETIC
+2026-06-01,2026,6,North East & Yorkshire,Retail Stores,0.0,0.2309,SYNTHETIC
+2026-06-01,2026,6,North West,Hotels,0.0,0.2396,SYNTHETIC
+2026-06-01,2026,6,North West,Pubs & Bars,0.0,0.2518,SYNTHETIC
+2026-06-01,2026,6,North West,Restaurants,0.0,0.2155,SYNTHETIC
+2026-06-01,2026,6,North West,Retail Stores,0.0,0.227,SYNTHETIC
+2026-06-01,2026,6,Scotland & Wales,Hotels,0.0,0.2186,SYNTHETIC
+2026-06-01,2026,6,Scotland & Wales,Pubs & Bars,0.0,0.2499,SYNTHETIC
+2026-06-01,2026,6,Scotland & Wales,Restaurants,0.0,0.2336,SYNTHETIC
+2026-06-01,2026,6,Scotland & Wales,Retail Stores,0.0,0.2468,SYNTHETIC
+2026-06-01,2026,6,South West,Hotels,0.0,0.2197,SYNTHETIC
+2026-06-01,2026,6,South West,Pubs & Bars,0.0,0.2259,SYNTHETIC
+2026-06-01,2026,6,South West,Restaurants,0.0,0.2496,SYNTHETIC
+2026-06-01,2026,6,South West,Retail Stores,0.0,0.2357,SYNTHETIC
+2026-07-01,2026,7,London & South East,Hotels,0.0,0.2544,SYNTHETIC
+2026-07-01,2026,7,London & South East,Pubs & Bars,0.0,0.2504,SYNTHETIC
+2026-07-01,2026,7,London & South East,Restaurants,0.0,0.2214,SYNTHETIC
+2026-07-01,2026,7,London & South East,Retail Stores,0.0,0.2156,SYNTHETIC
+2026-07-01,2026,7,Midlands,Hotels,0.0,0.23,SYNTHETIC
+2026-07-01,2026,7,Midlands,Pubs & Bars,0.0,0.245,SYNTHETIC
+2026-07-01,2026,7,Midlands,Restaurants,0.0,0.2328,SYNTHETIC
+2026-07-01,2026,7,Midlands,Retail Stores,0.0,0.2274,SYNTHETIC
+2026-07-01,2026,7,North East & Yorkshire,Hotels,0.0,0.2426,SYNTHETIC
+2026-07-01,2026,7,North East & Yorkshire,Pubs & Bars,0.0,0.2449,SYNTHETIC
+2026-07-01,2026,7,North East & Yorkshire,Restaurants,0.0,0.2431,SYNTHETIC
+2026-07-01,2026,7,North East & Yorkshire,Retail Stores,0.0,0.2275,SYNTHETIC
+2026-07-01,2026,7,North West,Hotels,0.0,0.2308,SYNTHETIC
+2026-07-01,2026,7,North West,Pubs & Bars,0.0,0.2214,SYNTHETIC
+2026-07-01,2026,7,North West,Restaurants,0.0,0.2472,SYNTHETIC
+2026-07-01,2026,7,North West,Retail Stores,0.0,0.2515,SYNTHETIC
+2026-07-01,2026,7,Scotland & Wales,Hotels,0.0,0.2297,SYNTHETIC
+2026-07-01,2026,7,Scotland & Wales,Pubs & Bars,0.0,0.226,SYNTHETIC
+2026-07-01,2026,7,Scotland & Wales,Restaurants,0.0,0.2328,SYNTHETIC
+2026-07-01,2026,7,Scotland & Wales,Retail Stores,0.0,0.2271,SYNTHETIC
+2026-07-01,2026,7,South West,Hotels,0.0,0.2352,SYNTHETIC
+2026-07-01,2026,7,South West,Pubs & Bars,0.0,0.246,SYNTHETIC
+2026-07-01,2026,7,South West,Restaurants,0.0,0.2258,SYNTHETIC
+2026-07-01,2026,7,South West,Retail Stores,0.0,0.2244,SYNTHETIC
+2026-08-01,2026,8,London & South East,Hotels,0.0,0.2157,SYNTHETIC
+2026-08-01,2026,8,London & South East,Pubs & Bars,0.0,0.2426,SYNTHETIC
+2026-08-01,2026,8,London & South East,Restaurants,0.0,0.2298,SYNTHETIC
+2026-08-01,2026,8,London & South East,Retail Stores,0.0,0.2276,SYNTHETIC
+2026-08-01,2026,8,Midlands,Hotels,0.0,0.2535,SYNTHETIC
+2026-08-01,2026,8,Midlands,Pubs & Bars,0.0,0.2156,SYNTHETIC
+2026-08-01,2026,8,Midlands,Restaurants,0.0,0.2368,SYNTHETIC
+2026-08-01,2026,8,Midlands,Retail Stores,0.0,0.2384,SYNTHETIC
+2026-08-01,2026,8,North East & Yorkshire,Hotels,0.0,0.2227,SYNTHETIC
+2026-08-01,2026,8,North East & Yorkshire,Pubs & Bars,0.0,0.2159,SYNTHETIC
+2026-08-01,2026,8,North East & Yorkshire,Restaurants,0.0,0.2524,SYNTHETIC
+2026-08-01,2026,8,North East & Yorkshire,Retail Stores,0.0,0.2392,SYNTHETIC
+2026-08-01,2026,8,North West,Hotels,0.0,0.2476,SYNTHETIC
+2026-08-01,2026,8,North West,Pubs & Bars,0.0,0.2303,SYNTHETIC
+2026-08-01,2026,8,North West,Restaurants,0.0,0.2459,SYNTHETIC
+2026-08-01,2026,8,North West,Retail Stores,0.0,0.2472,SYNTHETIC
+2026-08-01,2026,8,Scotland & Wales,Hotels,0.0,0.2331,SYNTHETIC
+2026-08-01,2026,8,Scotland & Wales,Pubs & Bars,0.0,0.2444,SYNTHETIC
+2026-08-01,2026,8,Scotland & Wales,Restaurants,0.0,0.2396,SYNTHETIC
+2026-08-01,2026,8,Scotland & Wales,Retail Stores,0.0,0.2378,SYNTHETIC
+2026-08-01,2026,8,South West,Hotels,0.0,0.2465,SYNTHETIC
+2026-08-01,2026,8,South West,Pubs & Bars,0.0,0.2311,SYNTHETIC
+2026-08-01,2026,8,South West,Restaurants,0.0,0.238,SYNTHETIC
+2026-08-01,2026,8,South West,Retail Stores,0.0,0.2492,SYNTHETIC
+2026-09-01,2026,9,London & South East,Hotels,0.0,0.2406,SYNTHETIC
+2026-09-01,2026,9,London & South East,Pubs & Bars,0.0,0.222,SYNTHETIC
+2026-09-01,2026,9,London & South East,Restaurants,0.0,0.2378,SYNTHETIC
+2026-09-01,2026,9,London & South East,Retail Stores,0.0,0.243,SYNTHETIC
+2026-09-01,2026,9,Midlands,Hotels,0.0,0.2383,SYNTHETIC
+2026-09-01,2026,9,Midlands,Pubs & Bars,0.0,0.2444,SYNTHETIC
+2026-09-01,2026,9,Midlands,Restaurants,0.0,0.2201,SYNTHETIC
+2026-09-01,2026,9,Midlands,Retail Stores,0.0,0.255,SYNTHETIC
+2026-09-01,2026,9,North East & Yorkshire,Hotels,0.0,0.2403,SYNTHETIC
+2026-09-01,2026,9,North East & Yorkshire,Pubs & Bars,0.0,0.2519,SYNTHETIC
+2026-09-01,2026,9,North East & Yorkshire,Restaurants,0.0,0.2446,SYNTHETIC
+2026-09-01,2026,9,North East & Yorkshire,Retail Stores,0.0,0.2176,SYNTHETIC
+2026-09-01,2026,9,North West,Hotels,0.0,0.2415,SYNTHETIC
+2026-09-01,2026,9,North West,Pubs & Bars,0.0,0.2426,SYNTHETIC
+2026-09-01,2026,9,North West,Restaurants,0.0,0.2381,SYNTHETIC
+2026-09-01,2026,9,North West,Retail Stores,0.0,0.2365,SYNTHETIC
+2026-09-01,2026,9,Scotland & Wales,Hotels,0.0,0.2298,SYNTHETIC
+2026-09-01,2026,9,Scotland & Wales,Pubs & Bars,0.0,0.2522,SYNTHETIC
+2026-09-01,2026,9,Scotland & Wales,Restaurants,0.0,0.2405,SYNTHETIC
+2026-09-01,2026,9,Scotland & Wales,Retail Stores,0.0,0.227,SYNTHETIC
+2026-09-01,2026,9,South West,Hotels,0.0,0.2368,SYNTHETIC
+2026-09-01,2026,9,South West,Pubs & Bars,0.0,0.2223,SYNTHETIC
+2026-09-01,2026,9,South West,Restaurants,0.0,0.2318,SYNTHETIC
+2026-09-01,2026,9,South West,Retail Stores,0.0,0.229,SYNTHETIC
+2026-10-01,2026,10,London & South East,Hotels,0.0,0.2259,SYNTHETIC
+2026-10-01,2026,10,London & South East,Pubs & Bars,0.0,0.2418,SYNTHETIC
+2026-10-01,2026,10,London & South East,Restaurants,0.0,0.2401,SYNTHETIC
+2026-10-01,2026,10,London & South East,Retail Stores,0.0,0.23,SYNTHETIC
+2026-10-01,2026,10,Midlands,Hotels,0.0,0.235,SYNTHETIC
+2026-10-01,2026,10,Midlands,Pubs & Bars,0.0,0.2216,SYNTHETIC
+2026-10-01,2026,10,Midlands,Restaurants,0.0,0.225,SYNTHETIC
+2026-10-01,2026,10,Midlands,Retail Stores,0.0,0.2417,SYNTHETIC
+2026-10-01,2026,10,North East & Yorkshire,Hotels,0.0,0.2401,SYNTHETIC
+2026-10-01,2026,10,North East & Yorkshire,Pubs & Bars,0.0,0.2353,SYNTHETIC
+2026-10-01,2026,10,North East & Yorkshire,Restaurants,0.0,0.2497,SYNTHETIC
+2026-10-01,2026,10,North East & Yorkshire,Retail Stores,0.0,0.2327,SYNTHETIC
+2026-10-01,2026,10,North West,Hotels,0.0,0.2489,SYNTHETIC
+2026-10-01,2026,10,North West,Pubs & Bars,0.0,0.2451,SYNTHETIC
+2026-10-01,2026,10,North West,Restaurants,0.0,0.2494,SYNTHETIC
+2026-10-01,2026,10,North West,Retail Stores,0.0,0.2503,SYNTHETIC
+2026-10-01,2026,10,Scotland & Wales,Hotels,0.0,0.2453,SYNTHETIC
+2026-10-01,2026,10,Scotland & Wales,Pubs & Bars,0.0,0.2218,SYNTHETIC
+2026-10-01,2026,10,Scotland & Wales,Restaurants,0.0,0.2214,SYNTHETIC
+2026-10-01,2026,10,Scotland & Wales,Retail Stores,0.0,0.2474,SYNTHETIC
+2026-10-01,2026,10,South West,Hotels,0.0,0.2338,SYNTHETIC
+2026-10-01,2026,10,South West,Pubs & Bars,0.0,0.2433,SYNTHETIC
+2026-10-01,2026,10,South West,Restaurants,0.0,0.2521,SYNTHETIC
+2026-10-01,2026,10,South West,Retail Stores,0.0,0.2378,SYNTHETIC
+2026-11-01,2026,11,London & South East,Hotels,0.0,0.217,SYNTHETIC
+2026-11-01,2026,11,London & South East,Pubs & Bars,0.0,0.2485,SYNTHETIC
+2026-11-01,2026,11,London & South East,Restaurants,0.0,0.2446,SYNTHETIC
+2026-11-01,2026,11,London & South East,Retail Stores,0.0,0.2351,SYNTHETIC
+2026-11-01,2026,11,Midlands,Hotels,0.0,0.2375,SYNTHETIC
+2026-11-01,2026,11,Midlands,Pubs & Bars,0.0,0.224,SYNTHETIC
+2026-11-01,2026,11,Midlands,Restaurants,0.0,0.223,SYNTHETIC
+2026-11-01,2026,11,Midlands,Retail Stores,0.0,0.2162,SYNTHETIC
+2026-11-01,2026,11,North East & Yorkshire,Hotels,0.0,0.2339,SYNTHETIC
+2026-11-01,2026,11,North East & Yorkshire,Pubs & Bars,0.0,0.2414,SYNTHETIC
+2026-11-01,2026,11,North East & Yorkshire,Restaurants,0.0,0.2549,SYNTHETIC
+2026-11-01,2026,11,North East & Yorkshire,Retail Stores,0.0,0.2246,SYNTHETIC
+2026-11-01,2026,11,North West,Hotels,0.0,0.2498,SYNTHETIC
+2026-11-01,2026,11,North West,Pubs & Bars,0.0,0.2399,SYNTHETIC
+2026-11-01,2026,11,North West,Restaurants,0.0,0.2336,SYNTHETIC
+2026-11-01,2026,11,North West,Retail Stores,0.0,0.2484,SYNTHETIC
+2026-11-01,2026,11,Scotland & Wales,Hotels,0.0,0.2521,SYNTHETIC
+2026-11-01,2026,11,Scotland & Wales,Pubs & Bars,0.0,0.2192,SYNTHETIC
+2026-11-01,2026,11,Scotland & Wales,Restaurants,0.0,0.2368,SYNTHETIC
+2026-11-01,2026,11,Scotland & Wales,Retail Stores,0.0,0.2335,SYNTHETIC
+2026-11-01,2026,11,South West,Hotels,0.0,0.2206,SYNTHETIC
+2026-11-01,2026,11,South West,Pubs & Bars,0.0,0.2341,SYNTHETIC
+2026-11-01,2026,11,South West,Restaurants,0.0,0.2191,SYNTHETIC
+2026-11-01,2026,11,South West,Retail Stores,0.0,0.2428,SYNTHETIC
+2026-12-01,2026,12,London & South East,Hotels,0.0,0.2535,SYNTHETIC
+2026-12-01,2026,12,London & South East,Pubs & Bars,0.0,0.2386,SYNTHETIC
+2026-12-01,2026,12,London & South East,Restaurants,0.0,0.2437,SYNTHETIC
+2026-12-01,2026,12,London & South East,Retail Stores,0.0,0.2412,SYNTHETIC
+2026-12-01,2026,12,Midlands,Hotels,0.0,0.221,SYNTHETIC
+2026-12-01,2026,12,Midlands,Pubs & Bars,0.0,0.2338,SYNTHETIC
+2026-12-01,2026,12,Midlands,Restaurants,0.0,0.2359,SYNTHETIC
+2026-12-01,2026,12,Midlands,Retail Stores,0.0,0.2395,SYNTHETIC
+2026-12-01,2026,12,North East & Yorkshire,Hotels,0.0,0.2425,SYNTHETIC
+2026-12-01,2026,12,North East & Yorkshire,Pubs & Bars,0.0,0.2248,SYNTHETIC
+2026-12-01,2026,12,North East & Yorkshire,Restaurants,0.0,0.2509,SYNTHETIC
+2026-12-01,2026,12,North East & Yorkshire,Retail Stores,0.0,0.2412,SYNTHETIC
+2026-12-01,2026,12,North West,Hotels,0.0,0.2519,SYNTHETIC
+2026-12-01,2026,12,North West,Pubs & Bars,0.0,0.2173,SYNTHETIC
+2026-12-01,2026,12,North West,Restaurants,0.0,0.2363,SYNTHETIC
+2026-12-01,2026,12,North West,Retail Stores,0.0,0.2447,SYNTHETIC
+2026-12-01,2026,12,Scotland & Wales,Hotels,0.0,0.2441,SYNTHETIC
+2026-12-01,2026,12,Scotland & Wales,Pubs & Bars,0.0,0.2411,SYNTHETIC
+2026-12-01,2026,12,Scotland & Wales,Restaurants,0.0,0.2252,SYNTHETIC
+2026-12-01,2026,12,Scotland & Wales,Retail Stores,0.0,0.2405,SYNTHETIC
+2026-12-01,2026,12,South West,Hotels,0.0,0.2151,SYNTHETIC
+2026-12-01,2026,12,South West,Pubs & Bars,0.0,0.2435,SYNTHETIC
+2026-12-01,2026,12,South West,Restaurants,0.0,0.2406,SYNTHETIC
+2026-12-01,2026,12,South West,Retail Stores,0.0,0.2539,SYNTHETIC

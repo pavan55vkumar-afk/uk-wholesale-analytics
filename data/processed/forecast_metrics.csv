@@ -1,0 +1,4 @@
+model,backtest_weeks,MAE_gbp,RMSE_gbp,MAPE_pct,WAPE_pct,Bias_pct,is_selected
+Ridge Harmonic Regression,12,10689.02,14420.0,0.1039,0.1129,-0.1039,True
+Damped Trend + Seasonal Decomp,12,12358.98,14239.65,0.1252,0.1305,-0.1147,False
+Seasonal Naive (YoY Scaled),12,14139.04,16271.36,0.152,0.1493,-0.0181,False

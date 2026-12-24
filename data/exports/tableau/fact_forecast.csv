@@ -1,0 +1,128 @@
+week_start,series_type,actual_revenue_gbp,forecast_revenue_gbp,lower_80_gbp,upper_80_gbp,lower_95_gbp,upper_95_gbp,model,data_source
+2024-12-30,Actual,42556.06,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-01-06,Actual,32233.36,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-01-13,Actual,37821.84,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-01-20,Actual,31947.93,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-01-27,Actual,29477.07,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-02-03,Actual,38480.15,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-02-10,Actual,45875.38,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-02-17,Actual,47947.63,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-02-24,Actual,48215.45,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-03-03,Actual,40881.43,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-03-10,Actual,54122.6,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-03-17,Actual,44736.67,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-03-24,Actual,42880.26,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-03-31,Actual,55300.01,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-04-07,Actual,58477.14,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-04-14,Actual,52193.01,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-04-21,Actual,57105.3,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-04-28,Actual,65163.51,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-05-05,Actual,52141.49,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-05-12,Actual,52122.74,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-05-19,Actual,54987.57,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-05-26,Actual,48932.33,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-06-02,Actual,70266.6,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-06-09,Actual,68092.17,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-06-16,Actual,55145.07,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-06-23,Actual,57850.82,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-06-30,Actual,70905.09,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-07-07,Actual,62532.54,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-07-14,Actual,61305.23,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-07-21,Actual,66779.49,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-07-28,Actual,74275.05,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-08-04,Actual,61724.1,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-08-11,Actual,58456.98,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-08-18,Actual,64320.41,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-08-25,Actual,55380.51,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-09-01,Actual,46621.63,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-09-08,Actual,61868.01,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-09-15,Actual,50109.35,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-09-22,Actual,56760.29,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-09-29,Actual,49093.1,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-10-06,Actual,50291.68,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-10-13,Actual,42807.35,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-10-20,Actual,56483.83,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-10-27,Actual,50574.31,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-11-03,Actual,62326.01,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-11-10,Actual,72620.34,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-11-17,Actual,57019.43,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-11-24,Actual,67155.37,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-12-01,Actual,93333.92,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-12-08,Actual,84426.75,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-12-15,Actual,88931.8,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-12-22,Actual,76826.92,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2025-12-29,Actual,53457.3,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-01-05,Actual,41168.46,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-01-12,Actual,54648.37,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-01-19,Actual,56646.17,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-01-26,Actual,45452.92,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-02-02,Actual,48304.13,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-02-09,Actual,61426.48,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-02-16,Actual,55901.15,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-02-23,Actual,58396.08,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-03-02,Actual,63225.67,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-03-09,Actual,63717.01,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-03-16,Actual,65151.75,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-03-23,Actual,62988.81,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-03-30,Actual,70716.43,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-04-06,Actual,84054.39,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-04-13,Actual,66598.46,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-04-20,Actual,69076.84,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-04-27,Actual,80695.26,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-05-04,Actual,88733.11,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-05-11,Actual,78688.6,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-05-18,Actual,88465.17,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-05-25,Actual,75204.77,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-06-01,Actual,86917.34,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-06-08,Actual,85283.74,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-06-15,Actual,90496.98,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-06-22,Actual,93335.15,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-06-29,Actual,104974.81,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-07-06,Actual,101186.06,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-07-13,Actual,103995.18,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-07-20,Actual,85109.34,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-07-27,Actual,87945.37,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-08-03,Actual,79097.56,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-08-10,Actual,83203.83,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-08-17,Actual,101094.5,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-08-24,Actual,85712.63,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-08-31,Actual,72454.05,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-09-07,Actual,79661.71,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-09-14,Actual,77843.98,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-09-21,Actual,79535.53,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-09-28,Actual,93588.03,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-10-05,Actual,87906.26,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-10-12,Actual,83466.75,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-10-19,Actual,75861.0,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-10-26,Actual,83008.64,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-11-02,Actual,84824.18,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-11-09,Actual,81810.28,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-11-16,Actual,96243.24,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-11-23,Actual,97753.96,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-11-30,Actual,106219.82,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-12-07,Actual,131018.13,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-12-14,Actual,114759.28,,,,,,Ridge Harmonic Regression,SYNTHETIC
+2026-09-28,Backtest Prediction,,72723.39,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-10-05,Backtest Prediction,,73566.16,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-10-12,Backtest Prediction,,75200.67,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-10-19,Backtest Prediction,,77449.15,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-10-26,Backtest Prediction,,80069.86,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-11-02,Backtest Prediction,,82784.59,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-11-09,Backtest Prediction,,85310.31,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-11-16,Backtest Prediction,,87391.4,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-11-23,Backtest Prediction,,95741.15,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-11-30,Backtest Prediction,,96412.78,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-12-07,Backtest Prediction,,96288.4,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-12-14,Backtest Prediction,,95429.8,,,,,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-12-21,Forward Forecast (12w),,101323.46,82865.86,119781.06,73060.26,129586.66,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2026-12-28,Forward Forecast (12w),,99528.21,80524.95,118531.47,70429.47,128626.96,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-01-04,Forward Forecast (12w),,80777.68,61243.99,100311.37,50866.72,110688.64,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-01-11,Forward Forecast (12w),,78941.22,58891.13,98991.31,48239.53,109642.91,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-01-18,Forward Forecast (12w),,77445.33,56891.82,97998.85,45972.76,108917.9,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-01-25,Forward Forecast (12w),,76476.47,55431.57,97521.37,44251.46,108701.48,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-02-01,Forward Forecast (12w),,82899.91,61374.84,104424.99,49939.64,115860.19,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-02-08,Forward Forecast (12w),,83278.08,61283.31,105272.84,49598.59,116957.57,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-02-15,Forward Forecast (12w),,84325.58,61870.94,106780.22,49941.92,118709.25,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-02-22,Forward Forecast (12w),,85946.44,63041.16,108851.72,50872.73,121020.15,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-03-01,Forward Forecast (12w),,87992.85,64645.62,111340.07,52242.41,123743.28,Ridge Harmonic Regression,SYNTHETIC_FORECAST
+2027-03-08,Forward Forecast (12w),,90286.99,66506.04,114067.95,53872.41,126701.58,Ridge Harmonic Regression,SYNTHETIC_FORECAST

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Local SQLite database (rebuilt cleanly via src/build_db_and_verify_sql.py)
+data/processed/uk_wholesale.db

@@ -1,0 +1,81 @@
+sku,product_name,category,sub_category,pack_size,base_unit_cost,base_list_price,unit_type,supplier,base_margin_pct,is_active,data_source
+AMB-001,Italian Arborio Risotto Rice 5kg,Ambient & Dry Goods,Rice & Grains,1 x 5kg,8.9,12.6,Bag,SUP-01,0.2937,True,SYNTHETIC
+AMB-002,Basmati Long Grain Rice 20kg,Ambient & Dry Goods,Rice & Grains,1 x 20kg,22.4,30.8,Sack,SUP-02,0.2727,True,SYNTHETIC
+AMB-003,Bronze-Die Penne Pasta 3kg,Ambient & Dry Goods,Pasta,4 x 3kg,15.6,22.4,Case,SUP-03,0.3036,True,SYNTHETIC
+AMB-004,Spaghetti No.5 Catering Pack 3kg,Ambient & Dry Goods,Pasta,4 x 3kg,14.8,21.1,Case,SUP-04,0.2986,True,SYNTHETIC
+AMB-005,San Marzano Chopped Tomatoes 2.55kg,Ambient & Dry Goods,Canned Goods,6 x 2.55kg,18.2,25.9,Case,SUP-05,0.2973,True,SYNTHETIC
+AMB-006,Extra Virgin Olive Oil 5L,Ambient & Dry Goods,Oils & Fats,1 x 5L,28.5,36.4,Tin,SUP-06,0.217,True,SYNTHETIC
+AMB-007,Rapeseed Catering Oil 20L,Ambient & Dry Goods,Oils & Fats,1 x 20L,25.8,32.2,Drum,SUP-07,0.1988,True,SYNTHETIC
+AMB-008,Strong White Bread Flour 16kg,Ambient & Dry Goods,Baking,1 x 16kg,10.9,15.2,Sack,SUP-08,0.2829,True,SYNTHETIC
+AMB-009,Caster Sugar Catering Bag 25kg,Ambient & Dry Goods,Baking,1 x 25kg,19.6,25.4,Sack,SUP-09,0.2283,True,SYNTHETIC
+AMB-010,Sea Salt Flakes Tub 1.5kg,Ambient & Dry Goods,Seasoning,1 x 1.5kg,9.2,14.5,Tub,SUP-10,0.3655,True,SYNTHETIC
+AMB-011,Chicken Bouillon Paste 1kg,Ambient & Dry Goods,Sauces & Stocks,2 x 1kg,16.4,24.1,Case,SUP-11,0.3195,True,SYNTHETIC
+AMB-012,Classic Mayonnaise Tub 10L,Ambient & Dry Goods,Sauces & Stocks,1 x 10L,16.8,23.6,Tub,SUP-12,0.2881,True,SYNTHETIC
+AMB-013,Tomato Ketchup Squeezy 910g,Ambient & Dry Goods,Sauces & Stocks,10 x 910g,18.5,25.8,Case,SUP-13,0.2829,True,SYNTHETIC
+AMB-014,Baked Beans in Sauce 2.62kg,Ambient & Dry Goods,Canned Goods,6 x 2.62kg,14.2,19.8,Case,SUP-14,0.2828,True,SYNTHETIC
+AMB-015,Fairtrade Espresso Beans 1kg,Ambient & Dry Goods,Hot Beverages,6 x 1kg,54.0,74.5,Case,SUP-01,0.2752,True,SYNTHETIC
+AMB-016,English Breakfast Tea Bags 1100s,Ambient & Dry Goods,Hot Beverages,1 x 1100,14.6,21.8,Bag,SUP-02,0.3303,True,SYNTHETIC
+CHD-001,British Whole Milk 2L,Chilled & Dairy,Milk,6 x 2L,9.4,11.4,Case,SUP-03,0.1754,True,SYNTHETIC
+CHD-002,Semi-Skimmed Milk Pergal 13.6L,Chilled & Dairy,Milk,1 x 13.6L,13.8,16.9,Box,SUP-04,0.1834,True,SYNTHETIC
+CHD-003,Salted Butter Blocks 250g,Chilled & Dairy,Butter,40 x 250g,44.5,52.8,Case,SUP-05,0.1572,True,SYNTHETIC
+CHD-004,Unsalted Pastry Butter 2kg,Chilled & Dairy,Butter,5 x 2kg,46.2,55.4,Case,SUP-06,0.1661,True,SYNTHETIC
+CHD-005,Mature Cheddar Block 5kg,Chilled & Dairy,Cheese,1 x 5kg,28.9,35.6,Block,SUP-07,0.1882,True,SYNTHETIC
+CHD-006,Grated Mozzarella 2kg,Chilled & Dairy,Cheese,6 x 2kg,56.4,69.2,Case,SUP-08,0.185,True,SYNTHETIC
+CHD-007,Parmigiano Reggiano Wedge 1kg,Chilled & Dairy,Cheese,1 x 1kg,18.6,25.4,Wedge,SUP-09,0.2677,True,SYNTHETIC
+CHD-008,Double Cream 2.27L,Chilled & Dairy,Cream,6 x 2.27L,31.8,38.6,Case,SUP-10,0.1762,True,SYNTHETIC
+CHD-009,Free-Range Medium Eggs,Chilled & Dairy,Eggs,15 Dozen,24.6,29.8,Box,SUP-11,0.1745,True,SYNTHETIC
+CHD-010,Greek Style Natural Yoghurt 1kg,Chilled & Dairy,Yoghurt,6 x 1kg,14.9,20.6,Case,SUP-12,0.2767,True,SYNTHETIC
+CHD-011,Clotted Cream Portion 40g,Chilled & Dairy,Cream,48 x 40g,18.4,26.2,Case,SUP-13,0.2977,True,SYNTHETIC
+FMP-001,British Beef Ribeye Primal 3kg,Fresh Meat & Poultry,Beef,1 x 3kg,54.0,67.5,Pack,SUP-14,0.2,True,SYNTHETIC
+FMP-002,Prime Beef Steak Mince 5kg,Fresh Meat & Poultry,Beef,2 x 5kg,62.5,77.9,Case,SUP-01,0.1977,True,SYNTHETIC
+FMP-003,Aged Sirloin Steak 227g,Fresh Meat & Poultry,Beef,12 x 227g,58.2,74.8,Case,SUP-02,0.2219,True,SYNTHETIC
+FMP-004,Beef Burger Patties 170g,Fresh Meat & Poultry,Beef,48 x 170g,44.0,56.8,Case,SUP-03,0.2254,True,SYNTHETIC
+FMP-005,Red Tractor Chicken Breast 5kg,Fresh Meat & Poultry,Poultry,1 x 5kg,26.4,33.9,Tray,SUP-04,0.2212,True,SYNTHETIC
+FMP-006,Whole Roasting Chickens 1.6kg,Fresh Meat & Poultry,Poultry,6 x 1.6kg,24.8,32.1,Case,SUP-05,0.2274,True,SYNTHETIC
+FMP-007,Chicken Wings Uncooked 5kg,Fresh Meat & Poultry,Poultry,1 x 5kg,14.2,19.6,Tray,SUP-06,0.2755,True,SYNTHETIC
+FMP-008,Dry-Cured Back Bacon 2.27kg,Fresh Meat & Poultry,Pork,4 x 2.27kg,48.0,61.5,Case,SUP-07,0.2195,True,SYNTHETIC
+FMP-009,Cumberland Pork Sausages 4.54kg,Fresh Meat & Poultry,Pork,1 x 4.54kg,21.6,29.4,Box,SUP-08,0.2653,True,SYNTHETIC
+FMP-010,Welsh Lamb Leg Boneless 2.5kg,Fresh Meat & Poultry,Lamb,1 x 2.5kg,38.8,49.9,Pack,SUP-09,0.2224,True,SYNTHETIC
+BWS-001,Premium Lager 50L Keg,"Beers, Wines & Spirits",Draught Beer,1 x 50L,128.0,152.0,Keg,SUP-10,0.1579,True,SYNTHETIC
+BWS-002,British Session IPA 50L Keg,"Beers, Wines & Spirits",Draught Beer,1 x 50L,136.0,165.0,Keg,SUP-11,0.1758,True,SYNTHETIC
+BWS-003,Traditional Cask Ale 9 Gal,"Beers, Wines & Spirits",Draught Beer,1 x 40.9L,86.0,108.0,Firkin,SUP-12,0.2037,True,SYNTHETIC
+BWS-004,Lager Bottles 330ml Case,"Beers, Wines & Spirits",Packaged Beer,24 x 330ml,21.5,27.9,Case,SUP-13,0.2294,True,SYNTHETIC
+BWS-005,Orchard Apple Cider 500ml,"Beers, Wines & Spirits",Cider,12 x 500ml,18.4,24.2,Case,SUP-14,0.2397,True,SYNTHETIC
+BWS-006,Marlborough Sauvignon Blanc 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,37.8,52.5,Case,SUP-01,0.28,True,SYNTHETIC
+BWS-007,Pinot Grigio Delle Venezie 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,29.4,41.9,Case,SUP-02,0.2983,True,SYNTHETIC
+BWS-008,Rioja Crianza Red Wine 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,39.2,54.8,Case,SUP-03,0.2847,True,SYNTHETIC
+BWS-009,House Malbec Mendoza 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,34.5,48.9,Case,SUP-04,0.2945,True,SYNTHETIC
+BWS-010,Prosecco DOC Extra Dry 75cl,"Beers, Wines & Spirits",Sparkling,6 x 75cl,38.0,54.2,Case,SUP-05,0.2989,True,SYNTHETIC
+BWS-011,London Dry Gin 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,84.0,114.0,Case,SUP-06,0.2632,True,SYNTHETIC
+BWS-012,Triple-Distilled Vodka 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,72.0,96.5,Case,SUP-07,0.2539,True,SYNTHETIC
+BWS-013,Single Malt Scotch Whisky 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,148.0,198.0,Case,SUP-08,0.2525,True,SYNTHETIC
+BWS-014,Spiced Rum 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,78.5,105.0,Case,SUP-09,0.2524,True,SYNTHETIC
+BWS-015,Alcohol-Free Lager 330ml,"Beers, Wines & Spirits",Low & No,24 x 330ml,19.2,26.8,Case,SUP-10,0.2836,True,SYNTHETIC
+SFT-001,Classic Cola Cans 330ml,Soft Drinks & Mixers,Carbonates,24 x 330ml,10.2,14.8,Case,SUP-11,0.3108,True,SYNTHETIC
+SFT-002,Zero Sugar Cola Glass 330ml,Soft Drinks & Mixers,Carbonates,24 x 330ml,13.8,19.9,Case,SUP-12,0.3065,True,SYNTHETIC
+SFT-003,Cloudy Lemonade Glass 275ml,Soft Drinks & Mixers,Carbonates,24 x 275ml,14.4,21.2,Case,SUP-13,0.3208,True,SYNTHETIC
+SFT-004,Botanical Tonic Water 200ml,Soft Drinks & Mixers,Mixers,24 x 200ml,12.1,18.6,Case,SUP-14,0.3495,True,SYNTHETIC
+SFT-005,Light Ginger Beer 200ml,Soft Drinks & Mixers,Mixers,24 x 200ml,12.6,19.1,Case,SUP-01,0.3403,True,SYNTHETIC
+SFT-006,Fresh Orange Juice 1L,Soft Drinks & Mixers,Juices,12 x 1L,16.5,23.4,Case,SUP-02,0.2949,True,SYNTHETIC
+SFT-007,Apple & Elderflower Pressé 275ml,Soft Drinks & Mixers,Juices,12 x 275ml,10.4,15.8,Case,SUP-03,0.3418,True,SYNTHETIC
+SFT-008,Still Spring Water 500ml,Soft Drinks & Mixers,Water,24 x 500ml,5.8,9.6,Case,SUP-04,0.3958,True,SYNTHETIC
+SFT-009,Sparkling Mineral Water 750ml,Soft Drinks & Mixers,Water,12 x 750ml,8.9,14.4,Case,SUP-05,0.3819,True,SYNTHETIC
+SFT-010,Energy Drink Cans 250ml,Soft Drinks & Mixers,Energy,24 x 250ml,18.4,25.9,Case,SUP-06,0.2896,True,SYNTHETIC
+FRZ-001,Skin-On Steak Cut Chips 2.5kg,Frozen Foods,Chips & Potato,4 x 2.5kg,14.8,21.4,Case,SUP-07,0.3084,True,SYNTHETIC
+FRZ-002,Crispy Coated Fries 9mm 2.5kg,Frozen Foods,Chips & Potato,4 x 2.5kg,13.9,20.1,Case,SUP-08,0.3085,True,SYNTHETIC
+FRZ-003,Sweet Potato Fries 2.5kg,Frozen Foods,Chips & Potato,4 x 2.5kg,22.8,32.5,Case,SUP-09,0.2985,True,SYNTHETIC
+FRZ-004,Battered Cod Fillets 140-170g,Frozen Foods,Seafood,24 x fillet,38.4,52.8,Case,SUP-10,0.2727,True,SYNTHETIC
+FRZ-005,King Prawns Raw Peeled 1kg,Frozen Foods,Seafood,5 x 1kg,48.0,66.5,Case,SUP-11,0.2782,True,SYNTHETIC
+FRZ-006,All-Butter Croissants Unbaked,Frozen Foods,Bakery,70 x 70g,21.2,31.4,Case,SUP-12,0.3248,True,SYNTHETIC
+FRZ-007,Vegan Chocolate Fudge Cake 14ptn,Frozen Foods,Desserts,1 x 14ptn,11.4,17.8,Cake,SUP-13,0.3596,True,SYNTHETIC
+FRZ-008,Sticky Toffee Pudding Portions,Frozen Foods,Desserts,12 x 160g,15.6,24.2,Case,SUP-14,0.3554,True,SYNTHETIC
+FRZ-009,Vanilla Pod Dairy Ice Cream 4.5L,Frozen Foods,Ice Cream,1 x 4.5L,11.8,18.6,Nap,SUP-01,0.3656,True,SYNTHETIC
+FRZ-010,Garden Peas Catering Bag 2.5kg,Frozen Foods,Vegetables,4 x 2.5kg,11.2,16.8,Case,SUP-02,0.3333,True,SYNTHETIC
+CAT-001,Compostable Kraft Takeaway Box,Catering Supplies,Packaging,250 x Box,24.0,39.5,Case,SUP-03,0.3924,True,SYNTHETIC
+CAT-002,12oz Double-Wall Coffee Cups,Catering Supplies,Packaging,500 x Cup,29.5,48.9,Case,SUP-04,0.3967,True,SYNTHETIC
+CAT-003,2-Ply White Cocktail Napkins,Catering Supplies,Tableware,2000 x Napkin,12.8,22.5,Case,SUP-05,0.4311,True,SYNTHETIC
+CAT-004,Heavy-Duty Catering Foil 450mm,Catering Supplies,Kitchen Wrap,1 x 75m,9.6,16.9,Roll,SUP-06,0.432,True,SYNTHETIC
+CAT-005,Commercial Clingfilm 450mm,Catering Supplies,Kitchen Wrap,1 x 300m,10.4,18.2,Roll,SUP-07,0.4286,True,SYNTHETIC
+CAT-006,Food-Safe Sanitiser Spray 750ml,Catering Supplies,Hygiene,6 x 750ml,11.2,20.4,Case,SUP-08,0.451,True,SYNTHETIC
+CAT-007,Commercial Dishwasher Detergent 5L,Catering Supplies,Hygiene,2 x 5L,16.5,28.8,Case,SUP-09,0.4271,True,SYNTHETIC
+CAT-008,Blue Nitrile Powder-Free Gloves,Catering Supplies,Hygiene,10 x 100,26.8,45.6,Case,SUP-10,0.4123,True,SYNTHETIC

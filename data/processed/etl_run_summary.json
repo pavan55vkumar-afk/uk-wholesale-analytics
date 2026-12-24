@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-23T15:10:17.904601+00:00",
+  "files_processed": 103,
+  "raw_rows": 32230,
+  "clean_rows": 31960,
+  "unique_orders": 9132,
+  "flagged_rows": 2310,
+  "date_min": "2025-01-01",
+  "date_max": "2026-12-20",
+  "total_revenue_gbp": 6994907.74,
+  "total_gp_gbp": 1147528.9,
+  "overall_gm_pct": 0.1641
+}

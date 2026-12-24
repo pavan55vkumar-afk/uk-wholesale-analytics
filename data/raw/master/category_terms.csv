@@ -1,0 +1,8 @@
+category,contract_discount_share,data_source
+Ambient & Dry Goods,1.0,SYNTHETIC
+Chilled & Dairy,0.45,SYNTHETIC
+Fresh Meat & Poultry,0.5,SYNTHETIC
+"Beers, Wines & Spirits",0.9,SYNTHETIC
+Soft Drinks & Mixers,1.0,SYNTHETIC
+Frozen Foods,1.0,SYNTHETIC
+Catering Supplies,1.0,SYNTHETIC

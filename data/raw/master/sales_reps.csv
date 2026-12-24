@@ -1,0 +1,11 @@
+sales_rep_id,sales_rep_name,region,role,data_source
+REP-01,Oliver Bennett,London & South East,Senior Account Manager,SYNTHETIC
+REP-02,Priya Shah,London & South East,Key Account Manager,SYNTHETIC
+REP-03,James Gallagher,Midlands,Senior Account Manager,SYNTHETIC
+REP-04,Hannah Brooks,Midlands,Territory Manager,SYNTHETIC
+REP-05,Callum Davies,North West,Senior Account Manager,SYNTHETIC
+REP-06,Sophie Turner,North West,Territory Manager,SYNTHETIC
+REP-07,Liam Hughes,North East & Yorkshire,Territory Manager,SYNTHETIC
+REP-08,Ewan MacLeod,Scotland & Wales,Senior Account Manager,SYNTHETIC
+REP-09,Charlotte Green,South West,Territory Manager,SYNTHETIC
+REP-10,Noah Richardson,South West,New Business Executive,SYNTHETIC

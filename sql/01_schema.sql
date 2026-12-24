@@ -1,167 +1,81 @@
--- ============================================================================
--- Thames & Shire Wholesale Ltd — Analytical Data Warehouse Star Schema (SQLite)
--- SYNTHETIC DATA — Independent UK Wholesale Portfolio Project
--- ============================================================================
+-- Star schema for the wholesale warehouse (SQLite). All data is synthetic.
+PRAGMA foreign_keys = ON;
 
-DROP TABLE IF EXISTS fact_sales;
-DROP TABLE IF EXISTS fact_targets;
-DROP TABLE IF EXISTS fact_pipeline;
-DROP TABLE IF EXISTS fact_price_history;
-DROP TABLE IF EXISTS fact_pricing_recommendations;
-DROP TABLE IF EXISTS flagged_transactions;
-DROP TABLE IF EXISTS data_quality_audit;
-DROP TABLE IF EXISTS dim_customers;
-DROP TABLE IF EXISTS dim_products;
-DROP TABLE IF EXISTS dim_sales_reps;
-DROP TABLE IF EXISTS dim_promotions;
+CREATE TABLE report_date (as_of TEXT NOT NULL);
 
-CREATE TABLE dim_sales_reps (
-    sales_rep_id      TEXT PRIMARY KEY,
-    sales_rep_name    TEXT NOT NULL,
-    region            TEXT NOT NULL,
-    role              TEXT NOT NULL,
-    annual_quota_gbp  REAL NOT NULL,
-    hire_date         TEXT NOT NULL,
-    data_source       TEXT NOT NULL
+CREATE TABLE dim_date (
+    date TEXT PRIMARY KEY, month_start TEXT NOT NULL, week_start TEXT NOT NULL,
+    year INTEGER NOT NULL, is_trading_day INTEGER NOT NULL
 );
-
-CREATE TABLE dim_products (
-    sku               TEXT PRIMARY KEY,
-    product_name      TEXT NOT NULL,
-    category          TEXT NOT NULL,
-    sub_category      TEXT NOT NULL,
-    pack_size         TEXT NOT NULL,
-    base_unit_cost    REAL NOT NULL,
-    base_list_price   REAL NOT NULL,
-    unit_type         TEXT NOT NULL,
-    supplier          TEXT NOT NULL,
-    base_margin_pct   REAL NOT NULL,
-    is_active         INTEGER NOT NULL,
-    data_source       TEXT NOT NULL
+CREATE TABLE dim_product (
+    sku TEXT PRIMARY KEY, product_name TEXT NOT NULL, category TEXT NOT NULL,
+    sub_category TEXT NOT NULL, pack_size TEXT NOT NULL, supplier TEXT NOT NULL
 );
-
-CREATE TABLE dim_customers (
-    customer_id           TEXT PRIMARY KEY,
-    customer_name         TEXT NOT NULL,
-    customer_segment      TEXT NOT NULL,
-    sub_segment           TEXT NOT NULL,
-    account_tier          TEXT NOT NULL,
-    region                TEXT NOT NULL,
-    city                  TEXT NOT NULL,
-    sales_rep_id          TEXT REFERENCES dim_sales_reps(sales_rep_id),
-    onboarded_date        TEXT NOT NULL,
-    contract_discount_pct REAL NOT NULL,
-    payment_terms_days    INTEGER NOT NULL,
-    data_source           TEXT NOT NULL
+CREATE TABLE dim_sales_rep (
+    sales_rep_id TEXT PRIMARY KEY, sales_rep_name TEXT NOT NULL, region TEXT NOT NULL, role TEXT NOT NULL
 );
-
-CREATE TABLE dim_promotions (
-    promo_code          TEXT PRIMARY KEY,
-    promo_name          TEXT NOT NULL,
-    start_date          TEXT NOT NULL,
-    end_date            TEXT NOT NULL,
-    target_category     TEXT NOT NULL,
-    promo_discount_pct  REAL NOT NULL,
-    mechanic            TEXT NOT NULL,
-    data_source         TEXT NOT NULL
+CREATE TABLE dim_customer (
+    customer_id TEXT PRIMARY KEY, customer_name TEXT NOT NULL UNIQUE, segment TEXT NOT NULL,
+    sub_segment TEXT NOT NULL, region TEXT NOT NULL, town TEXT NOT NULL,
+    sales_rep_id TEXT NOT NULL REFERENCES dim_sales_rep, account_tier TEXT NOT NULL,
+    onboarded_date TEXT NOT NULL, contract_discount_pct REAL NOT NULL, origin TEXT NOT NULL
 );
-
+CREATE TABLE dim_promotion (
+    promo_code TEXT PRIMARY KEY, promo_name TEXT NOT NULL, start_date TEXT NOT NULL, end_date TEXT NOT NULL,
+    category TEXT NOT NULL, promo_discount_pct REAL NOT NULL, mechanic TEXT NOT NULL
+);
 CREATE TABLE fact_sales (
-    invoice_line_id         TEXT PRIMARY KEY,
-    order_id                TEXT NOT NULL,
-    order_date              TEXT NOT NULL,
-    customer_id             TEXT NOT NULL REFERENCES dim_customers(customer_id),
-    customer_segment        TEXT NOT NULL,
-    region                  TEXT NOT NULL,
-    sales_rep_id            TEXT NOT NULL REFERENCES dim_sales_reps(sales_rep_id),
-    sku                     TEXT NOT NULL REFERENCES dim_products(sku),
-    category                TEXT NOT NULL,
-    quantity                INTEGER NOT NULL,
-    list_price              REAL NOT NULL,
-    unit_price              REAL NOT NULL,
-    unit_cost               REAL NOT NULL,
-    discount_pct            REAL NOT NULL,
-    promo_code              TEXT,
-    line_revenue            REAL NOT NULL,
-    raw_line_revenue        REAL NOT NULL,
-    expected_line_revenue   REAL NOT NULL,
-    revenue_variance_gbp    REAL NOT NULL,
-    revenue_validation_flag INTEGER NOT NULL,
-    list_revenue            REAL NOT NULL,
-    gross_before_discount   REAL NOT NULL,
-    discount_amount         REAL NOT NULL,
-    price_vs_list_variance  REAL NOT NULL,
-    cogs                    REAL NOT NULL,
-    gross_profit            REAL NOT NULL,
-    gross_margin_pct        REAL NOT NULL,
-    is_promo                INTEGER NOT NULL,
-    year                    INTEGER NOT NULL,
-    quarter                 TEXT NOT NULL,
-    year_quarter            TEXT NOT NULL,
-    month                   INTEGER NOT NULL,
-    year_month              TEXT NOT NULL,
-    month_start             TEXT NOT NULL,
-    iso_year                INTEGER NOT NULL,
-    iso_week                INTEGER NOT NULL,
-    year_week               TEXT NOT NULL,
-    week_start              TEXT NOT NULL,
-    anomaly_reasons         TEXT,
-    is_unusual_transaction  INTEGER NOT NULL,
-    payment_terms_days      INTEGER NOT NULL,
-    source_file             TEXT,
-    data_source             TEXT NOT NULL
+    invoice_line_id TEXT PRIMARY KEY, order_id TEXT NOT NULL, order_date TEXT NOT NULL REFERENCES dim_date(date),
+    customer_id TEXT NOT NULL REFERENCES dim_customer, region TEXT NOT NULL,
+    sales_rep_id TEXT NOT NULL REFERENCES dim_sales_rep, sku TEXT NOT NULL REFERENCES dim_product,
+    category TEXT NOT NULL, quantity INTEGER NOT NULL, list_price REAL NOT NULL, unit_cost REAL NOT NULL,
+    discount_pct REAL NOT NULL, contract_disc_pct REAL NOT NULL, promo_disc_pct REAL NOT NULL,
+    discretionary_disc_pct REAL NOT NULL, promo_code TEXT NOT NULL,
+    gross_value REAL NOT NULL, discount_value REAL NOT NULL, line_revenue REAL NOT NULL,
+    cost_value REAL NOT NULL, gross_profit REAL NOT NULL, gross_margin_pct REAL,
+    revenue_corrected INTEGER NOT NULL, is_flagged INTEGER NOT NULL, is_suspect INTEGER NOT NULL
 );
-
-CREATE TABLE fact_targets (
-    month_start             TEXT NOT NULL,
-    year                    INTEGER NOT NULL,
-    month                   INTEGER NOT NULL,
-    region                  TEXT NOT NULL,
-    customer_segment        TEXT NOT NULL,
-    target_revenue_gbp      REAL NOT NULL,
-    target_gross_margin_pct REAL NOT NULL,
-    data_source             TEXT NOT NULL,
-    PRIMARY KEY (month_start, region, customer_segment)
+CREATE TABLE fact_target (
+    month_start TEXT NOT NULL, region TEXT NOT NULL, category TEXT NOT NULL,
+    target_revenue_gbp REAL NOT NULL, target_margin_pct REAL NOT NULL,
+    PRIMARY KEY (month_start, region, category)
 );
-
-CREATE TABLE fact_pipeline (
-    opportunity_id       TEXT PRIMARY KEY,
-    prospect_name        TEXT NOT NULL,
-    customer_segment     TEXT NOT NULL,
-    region               TEXT NOT NULL,
-    sales_rep_id         TEXT NOT NULL REFERENCES dim_sales_reps(sales_rep_id),
-    sales_rep_name       TEXT NOT NULL,
-    lead_source          TEXT NOT NULL,
-    stage                TEXT NOT NULL,
-    status               TEXT NOT NULL,
-    probability          REAL NOT NULL,
-    deal_value_gbp       REAL NOT NULL,
-    weighted_value_gbp   REAL NOT NULL,
-    created_date         TEXT NOT NULL,
-    expected_close_date  TEXT NOT NULL,
-    sales_cycle_days     INTEGER NOT NULL,
-    lost_reason          TEXT,
-    data_source          TEXT NOT NULL
-);
-
 CREATE TABLE fact_price_history (
-    effective_date    TEXT NOT NULL,
-    event_name        TEXT NOT NULL,
-    sku               TEXT NOT NULL REFERENCES dim_products(sku),
-    category          TEXT NOT NULL,
-    prev_unit_cost    REAL NOT NULL,
-    unit_cost         REAL NOT NULL,
-    cost_change_pct   REAL NOT NULL,
-    prev_list_price   REAL NOT NULL,
-    list_price        REAL NOT NULL,
-    price_change_pct  REAL NOT NULL,
-    list_margin_pct   REAL NOT NULL,
-    data_source       TEXT NOT NULL,
+    effective_date TEXT NOT NULL, reason TEXT NOT NULL, sku TEXT NOT NULL REFERENCES dim_product,
+    prev_unit_cost REAL NOT NULL, unit_cost REAL NOT NULL, prev_list_price REAL NOT NULL, list_price REAL NOT NULL,
     PRIMARY KEY (effective_date, sku)
 );
+CREATE TABLE fact_opportunity (
+    opportunity_id TEXT PRIMARY KEY, prospect_name TEXT NOT NULL, segment TEXT NOT NULL, region TEXT NOT NULL,
+    sales_rep_id TEXT NOT NULL REFERENCES dim_sales_rep, lead_source TEXT NOT NULL, created_date TEXT NOT NULL,
+    stage TEXT NOT NULL, status TEXT NOT NULL CHECK (status IN ('Open', 'Won', 'Lost')),
+    annual_value_gbp REAL NOT NULL, crm_probability REAL NOT NULL, expected_close_date TEXT NOT NULL,
+    closed_date TEXT, lost_reason TEXT, customer_id TEXT REFERENCES dim_customer
+);
+CREATE TABLE fact_opportunity_stage (
+    opportunity_id TEXT NOT NULL REFERENCES fact_opportunity, stage TEXT NOT NULL, entered_date TEXT NOT NULL,
+    PRIMARY KEY (opportunity_id, stage)
+);
+CREATE INDEX ix_sales_date ON fact_sales(order_date);
+CREATE INDEX ix_sales_customer ON fact_sales(customer_id, order_date);
+CREATE INDEX ix_sales_sku ON fact_sales(sku, order_date);
 
-CREATE INDEX idx_sales_order_date ON fact_sales(order_date);
-CREATE INDEX idx_sales_customer   ON fact_sales(customer_id);
-CREATE INDEX idx_sales_sku        ON fact_sales(sku);
-CREATE INDEX idx_sales_region     ON fact_sales(region);
-CREATE INDEX idx_sales_ym         ON fact_sales(year_month);
+-- Like-for-like periods: this year to date, and the same dates last year
+CREATE VIEW v_period AS
+SELECT as_of,
+       strftime('%Y-01-01', as_of)          AS cy_start,
+       date(as_of, '-1 year')               AS py_end,
+       strftime('%Y-01-01', as_of, '-1 year') AS py_start,
+       date(as_of, '-364 days')             AS r12_start,      -- rolling 52 weeks
+       date(as_of, '-728 days')             AS prev_r12_start
+FROM report_date;
+
+CREATE VIEW v_sales AS
+SELECT s.*, CASE WHEN s.quantity > 0 THEN s.order_id END AS sale_order_id,  -- credit notes are not orders
+       c.segment, c.account_tier, d.month_start, d.week_start, d.year,
+       CASE WHEN s.order_date BETWEEN p.cy_start AND p.as_of THEN 'CY'
+            WHEN s.order_date BETWEEN p.py_start AND p.py_end THEN 'PY' END AS ytd
+FROM fact_sales s
+JOIN dim_customer c USING (customer_id)
+JOIN dim_date d ON d.date = s.order_date
+CROSS JOIN v_period p;

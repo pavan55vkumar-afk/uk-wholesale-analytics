@@ -1,0 +1,1009 @@
+month_start,region,category,target_revenue_gbp,target_margin_pct,data_source
+2025-01-01,London & South East,Ambient & Dry Goods,28180.0,0.215,SYNTHETIC
+2025-02-01,London & South East,Ambient & Dry Goods,29760.0,0.215,SYNTHETIC
+2025-03-01,London & South East,Ambient & Dry Goods,35490.0,0.215,SYNTHETIC
+2025-04-01,London & South East,Ambient & Dry Goods,41190.0,0.215,SYNTHETIC
+2025-05-01,London & South East,Ambient & Dry Goods,39030.0,0.215,SYNTHETIC
+2025-06-01,London & South East,Ambient & Dry Goods,37000.0,0.215,SYNTHETIC
+2025-07-01,London & South East,Ambient & Dry Goods,42240.0,0.215,SYNTHETIC
+2025-08-01,London & South East,Ambient & Dry Goods,44010.0,0.215,SYNTHETIC
+2025-09-01,London & South East,Ambient & Dry Goods,36250.0,0.215,SYNTHETIC
+2025-10-01,London & South East,Ambient & Dry Goods,38400.0,0.215,SYNTHETIC
+2025-11-01,London & South East,Ambient & Dry Goods,38310.0,0.215,SYNTHETIC
+2025-12-01,London & South East,Ambient & Dry Goods,41430.0,0.215,SYNTHETIC
+2025-01-01,London & South East,"Beers, Wines & Spirits",37700.0,0.175,SYNTHETIC
+2025-02-01,London & South East,"Beers, Wines & Spirits",39820.0,0.175,SYNTHETIC
+2025-03-01,London & South East,"Beers, Wines & Spirits",47480.0,0.175,SYNTHETIC
+2025-04-01,London & South East,"Beers, Wines & Spirits",55110.0,0.175,SYNTHETIC
+2025-05-01,London & South East,"Beers, Wines & Spirits",52210.0,0.175,SYNTHETIC
+2025-06-01,London & South East,"Beers, Wines & Spirits",49500.0,0.175,SYNTHETIC
+2025-07-01,London & South East,"Beers, Wines & Spirits",56510.0,0.175,SYNTHETIC
+2025-08-01,London & South East,"Beers, Wines & Spirits",58880.0,0.175,SYNTHETIC
+2025-09-01,London & South East,"Beers, Wines & Spirits",48500.0,0.175,SYNTHETIC
+2025-10-01,London & South East,"Beers, Wines & Spirits",51370.0,0.175,SYNTHETIC
+2025-11-01,London & South East,"Beers, Wines & Spirits",51260.0,0.175,SYNTHETIC
+2025-12-01,London & South East,"Beers, Wines & Spirits",55430.0,0.175,SYNTHETIC
+2025-01-01,London & South East,Catering Supplies,2720.0,0.38,SYNTHETIC
+2025-02-01,London & South East,Catering Supplies,2870.0,0.38,SYNTHETIC
+2025-03-01,London & South East,Catering Supplies,3420.0,0.38,SYNTHETIC
+2025-04-01,London & South East,Catering Supplies,3970.0,0.38,SYNTHETIC
+2025-05-01,London & South East,Catering Supplies,3760.0,0.38,SYNTHETIC
+2025-06-01,London & South East,Catering Supplies,3570.0,0.38,SYNTHETIC
+2025-07-01,London & South East,Catering Supplies,4070.0,0.38,SYNTHETIC
+2025-08-01,London & South East,Catering Supplies,4250.0,0.38,SYNTHETIC
+2025-09-01,London & South East,Catering Supplies,3500.0,0.38,SYNTHETIC
+2025-10-01,London & South East,Catering Supplies,3700.0,0.38,SYNTHETIC
+2025-11-01,London & South East,Catering Supplies,3700.0,0.38,SYNTHETIC
+2025-12-01,London & South East,Catering Supplies,4000.0,0.38,SYNTHETIC
+2025-01-01,London & South East,Chilled & Dairy,25680.0,0.14,SYNTHETIC
+2025-02-01,London & South East,Chilled & Dairy,27130.0,0.14,SYNTHETIC
+2025-03-01,London & South East,Chilled & Dairy,32350.0,0.14,SYNTHETIC
+2025-04-01,London & South East,Chilled & Dairy,37550.0,0.14,SYNTHETIC
+2025-05-01,London & South East,Chilled & Dairy,35580.0,0.14,SYNTHETIC
+2025-06-01,London & South East,Chilled & Dairy,33730.0,0.14,SYNTHETIC
+2025-07-01,London & South East,Chilled & Dairy,38500.0,0.14,SYNTHETIC
+2025-08-01,London & South East,Chilled & Dairy,40120.0,0.14,SYNTHETIC
+2025-09-01,London & South East,Chilled & Dairy,33040.0,0.14,SYNTHETIC
+2025-10-01,London & South East,Chilled & Dairy,35000.0,0.14,SYNTHETIC
+2025-11-01,London & South East,Chilled & Dairy,34920.0,0.14,SYNTHETIC
+2025-12-01,London & South East,Chilled & Dairy,37760.0,0.14,SYNTHETIC
+2025-01-01,London & South East,Fresh Meat & Poultry,19990.0,0.165,SYNTHETIC
+2025-02-01,London & South East,Fresh Meat & Poultry,21120.0,0.165,SYNTHETIC
+2025-03-01,London & South East,Fresh Meat & Poultry,25180.0,0.165,SYNTHETIC
+2025-04-01,London & South East,Fresh Meat & Poultry,29230.0,0.165,SYNTHETIC
+2025-05-01,London & South East,Fresh Meat & Poultry,27690.0,0.165,SYNTHETIC
+2025-06-01,London & South East,Fresh Meat & Poultry,26250.0,0.165,SYNTHETIC
+2025-07-01,London & South East,Fresh Meat & Poultry,29970.0,0.165,SYNTHETIC
+2025-08-01,London & South East,Fresh Meat & Poultry,31230.0,0.165,SYNTHETIC
+2025-09-01,London & South East,Fresh Meat & Poultry,25720.0,0.165,SYNTHETIC
+2025-10-01,London & South East,Fresh Meat & Poultry,27240.0,0.165,SYNTHETIC
+2025-11-01,London & South East,Fresh Meat & Poultry,27180.0,0.165,SYNTHETIC
+2025-12-01,London & South East,Fresh Meat & Poultry,29390.0,0.165,SYNTHETIC
+2025-01-01,London & South East,Frozen Foods,17490.0,0.255,SYNTHETIC
+2025-02-01,London & South East,Frozen Foods,18470.0,0.255,SYNTHETIC
+2025-03-01,London & South East,Frozen Foods,22020.0,0.255,SYNTHETIC
+2025-04-01,London & South East,Frozen Foods,25570.0,0.255,SYNTHETIC
+2025-05-01,London & South East,Frozen Foods,24220.0,0.255,SYNTHETIC
+2025-06-01,London & South East,Frozen Foods,22960.0,0.255,SYNTHETIC
+2025-07-01,London & South East,Frozen Foods,26210.0,0.255,SYNTHETIC
+2025-08-01,London & South East,Frozen Foods,27320.0,0.255,SYNTHETIC
+2025-09-01,London & South East,Frozen Foods,22500.0,0.255,SYNTHETIC
+2025-10-01,London & South East,Frozen Foods,23830.0,0.255,SYNTHETIC
+2025-11-01,London & South East,Frozen Foods,23780.0,0.255,SYNTHETIC
+2025-12-01,London & South East,Frozen Foods,25710.0,0.255,SYNTHETIC
+2025-01-01,London & South East,Soft Drinks & Mixers,21660.0,0.26,SYNTHETIC
+2025-02-01,London & South East,Soft Drinks & Mixers,22880.0,0.26,SYNTHETIC
+2025-03-01,London & South East,Soft Drinks & Mixers,27280.0,0.26,SYNTHETIC
+2025-04-01,London & South East,Soft Drinks & Mixers,31670.0,0.26,SYNTHETIC
+2025-05-01,London & South East,Soft Drinks & Mixers,30010.0,0.26,SYNTHETIC
+2025-06-01,London & South East,Soft Drinks & Mixers,28450.0,0.26,SYNTHETIC
+2025-07-01,London & South East,Soft Drinks & Mixers,32470.0,0.26,SYNTHETIC
+2025-08-01,London & South East,Soft Drinks & Mixers,33840.0,0.26,SYNTHETIC
+2025-09-01,London & South East,Soft Drinks & Mixers,27870.0,0.26,SYNTHETIC
+2025-10-01,London & South East,Soft Drinks & Mixers,29520.0,0.26,SYNTHETIC
+2025-11-01,London & South East,Soft Drinks & Mixers,29460.0,0.26,SYNTHETIC
+2025-12-01,London & South East,Soft Drinks & Mixers,31850.0,0.26,SYNTHETIC
+2025-01-01,Midlands,Ambient & Dry Goods,15330.0,0.215,SYNTHETIC
+2025-02-01,Midlands,Ambient & Dry Goods,16200.0,0.215,SYNTHETIC
+2025-03-01,Midlands,Ambient & Dry Goods,19310.0,0.215,SYNTHETIC
+2025-04-01,Midlands,Ambient & Dry Goods,22420.0,0.215,SYNTHETIC
+2025-05-01,Midlands,Ambient & Dry Goods,21240.0,0.215,SYNTHETIC
+2025-06-01,Midlands,Ambient & Dry Goods,20130.0,0.215,SYNTHETIC
+2025-07-01,Midlands,Ambient & Dry Goods,22990.0,0.215,SYNTHETIC
+2025-08-01,Midlands,Ambient & Dry Goods,23950.0,0.215,SYNTHETIC
+2025-09-01,Midlands,Ambient & Dry Goods,19730.0,0.215,SYNTHETIC
+2025-10-01,Midlands,Ambient & Dry Goods,20900.0,0.215,SYNTHETIC
+2025-11-01,Midlands,Ambient & Dry Goods,20850.0,0.215,SYNTHETIC
+2025-12-01,Midlands,Ambient & Dry Goods,22550.0,0.215,SYNTHETIC
+2025-01-01,Midlands,"Beers, Wines & Spirits",22910.0,0.175,SYNTHETIC
+2025-02-01,Midlands,"Beers, Wines & Spirits",24200.0,0.175,SYNTHETIC
+2025-03-01,Midlands,"Beers, Wines & Spirits",28850.0,0.175,SYNTHETIC
+2025-04-01,Midlands,"Beers, Wines & Spirits",33490.0,0.175,SYNTHETIC
+2025-05-01,Midlands,"Beers, Wines & Spirits",31730.0,0.175,SYNTHETIC
+2025-06-01,Midlands,"Beers, Wines & Spirits",30080.0,0.175,SYNTHETIC
+2025-07-01,Midlands,"Beers, Wines & Spirits",34340.0,0.175,SYNTHETIC
+2025-08-01,Midlands,"Beers, Wines & Spirits",35780.0,0.175,SYNTHETIC
+2025-09-01,Midlands,"Beers, Wines & Spirits",29470.0,0.175,SYNTHETIC
+2025-10-01,Midlands,"Beers, Wines & Spirits",31220.0,0.175,SYNTHETIC
+2025-11-01,Midlands,"Beers, Wines & Spirits",31150.0,0.175,SYNTHETIC
+2025-12-01,Midlands,"Beers, Wines & Spirits",33680.0,0.175,SYNTHETIC
+2025-01-01,Midlands,Catering Supplies,2770.0,0.38,SYNTHETIC
+2025-02-01,Midlands,Catering Supplies,2920.0,0.38,SYNTHETIC
+2025-03-01,Midlands,Catering Supplies,3490.0,0.38,SYNTHETIC
+2025-04-01,Midlands,Catering Supplies,4050.0,0.38,SYNTHETIC
+2025-05-01,Midlands,Catering Supplies,3840.0,0.38,SYNTHETIC
+2025-06-01,Midlands,Catering Supplies,3640.0,0.38,SYNTHETIC
+2025-07-01,Midlands,Catering Supplies,4150.0,0.38,SYNTHETIC
+2025-08-01,Midlands,Catering Supplies,4330.0,0.38,SYNTHETIC
+2025-09-01,Midlands,Catering Supplies,3560.0,0.38,SYNTHETIC
+2025-10-01,Midlands,Catering Supplies,3770.0,0.38,SYNTHETIC
+2025-11-01,Midlands,Catering Supplies,3770.0,0.38,SYNTHETIC
+2025-12-01,Midlands,Catering Supplies,4070.0,0.38,SYNTHETIC
+2025-01-01,Midlands,Chilled & Dairy,13480.0,0.14,SYNTHETIC
+2025-02-01,Midlands,Chilled & Dairy,14240.0,0.14,SYNTHETIC
+2025-03-01,Midlands,Chilled & Dairy,16980.0,0.14,SYNTHETIC
+2025-04-01,Midlands,Chilled & Dairy,19710.0,0.14,SYNTHETIC
+2025-05-01,Midlands,Chilled & Dairy,18680.0,0.14,SYNTHETIC
+2025-06-01,Midlands,Chilled & Dairy,17710.0,0.14,SYNTHETIC
+2025-07-01,Midlands,Chilled & Dairy,20210.0,0.14,SYNTHETIC
+2025-08-01,Midlands,Chilled & Dairy,21060.0,0.14,SYNTHETIC
+2025-09-01,Midlands,Chilled & Dairy,17350.0,0.14,SYNTHETIC
+2025-10-01,Midlands,Chilled & Dairy,18370.0,0.14,SYNTHETIC
+2025-11-01,Midlands,Chilled & Dairy,18330.0,0.14,SYNTHETIC
+2025-12-01,Midlands,Chilled & Dairy,19830.0,0.14,SYNTHETIC
+2025-01-01,Midlands,Fresh Meat & Poultry,12690.0,0.165,SYNTHETIC
+2025-02-01,Midlands,Fresh Meat & Poultry,13400.0,0.165,SYNTHETIC
+2025-03-01,Midlands,Fresh Meat & Poultry,15980.0,0.165,SYNTHETIC
+2025-04-01,Midlands,Fresh Meat & Poultry,18550.0,0.165,SYNTHETIC
+2025-05-01,Midlands,Fresh Meat & Poultry,17570.0,0.165,SYNTHETIC
+2025-06-01,Midlands,Fresh Meat & Poultry,16660.0,0.165,SYNTHETIC
+2025-07-01,Midlands,Fresh Meat & Poultry,19020.0,0.165,SYNTHETIC
+2025-08-01,Midlands,Fresh Meat & Poultry,19820.0,0.165,SYNTHETIC
+2025-09-01,Midlands,Fresh Meat & Poultry,16320.0,0.165,SYNTHETIC
+2025-10-01,Midlands,Fresh Meat & Poultry,17290.0,0.165,SYNTHETIC
+2025-11-01,Midlands,Fresh Meat & Poultry,17250.0,0.165,SYNTHETIC
+2025-12-01,Midlands,Fresh Meat & Poultry,18660.0,0.165,SYNTHETIC
+2025-01-01,Midlands,Frozen Foods,11050.0,0.255,SYNTHETIC
+2025-02-01,Midlands,Frozen Foods,11680.0,0.255,SYNTHETIC
+2025-03-01,Midlands,Frozen Foods,13920.0,0.255,SYNTHETIC
+2025-04-01,Midlands,Frozen Foods,16160.0,0.255,SYNTHETIC
+2025-05-01,Midlands,Frozen Foods,15310.0,0.255,SYNTHETIC
+2025-06-01,Midlands,Frozen Foods,14510.0,0.255,SYNTHETIC
+2025-07-01,Midlands,Frozen Foods,16570.0,0.255,SYNTHETIC
+2025-08-01,Midlands,Frozen Foods,17270.0,0.255,SYNTHETIC
+2025-09-01,Midlands,Frozen Foods,14220.0,0.255,SYNTHETIC
+2025-10-01,Midlands,Frozen Foods,15060.0,0.255,SYNTHETIC
+2025-11-01,Midlands,Frozen Foods,15030.0,0.255,SYNTHETIC
+2025-12-01,Midlands,Frozen Foods,16250.0,0.255,SYNTHETIC
+2025-01-01,Midlands,Soft Drinks & Mixers,12880.0,0.26,SYNTHETIC
+2025-02-01,Midlands,Soft Drinks & Mixers,13600.0,0.26,SYNTHETIC
+2025-03-01,Midlands,Soft Drinks & Mixers,16220.0,0.26,SYNTHETIC
+2025-04-01,Midlands,Soft Drinks & Mixers,18830.0,0.26,SYNTHETIC
+2025-05-01,Midlands,Soft Drinks & Mixers,17840.0,0.26,SYNTHETIC
+2025-06-01,Midlands,Soft Drinks & Mixers,16910.0,0.26,SYNTHETIC
+2025-07-01,Midlands,Soft Drinks & Mixers,19310.0,0.26,SYNTHETIC
+2025-08-01,Midlands,Soft Drinks & Mixers,20120.0,0.26,SYNTHETIC
+2025-09-01,Midlands,Soft Drinks & Mixers,16570.0,0.26,SYNTHETIC
+2025-10-01,Midlands,Soft Drinks & Mixers,17550.0,0.26,SYNTHETIC
+2025-11-01,Midlands,Soft Drinks & Mixers,17510.0,0.26,SYNTHETIC
+2025-12-01,Midlands,Soft Drinks & Mixers,18940.0,0.26,SYNTHETIC
+2025-01-01,North East & Yorkshire,Ambient & Dry Goods,10030.0,0.215,SYNTHETIC
+2025-02-01,North East & Yorkshire,Ambient & Dry Goods,10590.0,0.215,SYNTHETIC
+2025-03-01,North East & Yorkshire,Ambient & Dry Goods,12630.0,0.215,SYNTHETIC
+2025-04-01,North East & Yorkshire,Ambient & Dry Goods,14660.0,0.215,SYNTHETIC
+2025-05-01,North East & Yorkshire,Ambient & Dry Goods,13890.0,0.215,SYNTHETIC
+2025-06-01,North East & Yorkshire,Ambient & Dry Goods,13170.0,0.215,SYNTHETIC
+2025-07-01,North East & Yorkshire,Ambient & Dry Goods,15040.0,0.215,SYNTHETIC
+2025-08-01,North East & Yorkshire,Ambient & Dry Goods,15670.0,0.215,SYNTHETIC
+2025-09-01,North East & Yorkshire,Ambient & Dry Goods,12900.0,0.215,SYNTHETIC
+2025-10-01,North East & Yorkshire,Ambient & Dry Goods,13670.0,0.215,SYNTHETIC
+2025-11-01,North East & Yorkshire,Ambient & Dry Goods,13640.0,0.215,SYNTHETIC
+2025-12-01,North East & Yorkshire,Ambient & Dry Goods,14750.0,0.215,SYNTHETIC
+2025-01-01,North East & Yorkshire,"Beers, Wines & Spirits",18850.0,0.175,SYNTHETIC
+2025-02-01,North East & Yorkshire,"Beers, Wines & Spirits",19910.0,0.175,SYNTHETIC
+2025-03-01,North East & Yorkshire,"Beers, Wines & Spirits",23740.0,0.175,SYNTHETIC
+2025-04-01,North East & Yorkshire,"Beers, Wines & Spirits",27560.0,0.175,SYNTHETIC
+2025-05-01,North East & Yorkshire,"Beers, Wines & Spirits",26110.0,0.175,SYNTHETIC
+2025-06-01,North East & Yorkshire,"Beers, Wines & Spirits",24760.0,0.175,SYNTHETIC
+2025-07-01,North East & Yorkshire,"Beers, Wines & Spirits",28260.0,0.175,SYNTHETIC
+2025-08-01,North East & Yorkshire,"Beers, Wines & Spirits",29450.0,0.175,SYNTHETIC
+2025-09-01,North East & Yorkshire,"Beers, Wines & Spirits",24260.0,0.175,SYNTHETIC
+2025-10-01,North East & Yorkshire,"Beers, Wines & Spirits",25690.0,0.175,SYNTHETIC
+2025-11-01,North East & Yorkshire,"Beers, Wines & Spirits",25640.0,0.175,SYNTHETIC
+2025-12-01,North East & Yorkshire,"Beers, Wines & Spirits",27720.0,0.175,SYNTHETIC
+2025-01-01,North East & Yorkshire,Catering Supplies,1580.0,0.38,SYNTHETIC
+2025-02-01,North East & Yorkshire,Catering Supplies,1660.0,0.38,SYNTHETIC
+2025-03-01,North East & Yorkshire,Catering Supplies,1980.0,0.38,SYNTHETIC
+2025-04-01,North East & Yorkshire,Catering Supplies,2300.0,0.38,SYNTHETIC
+2025-05-01,North East & Yorkshire,Catering Supplies,2180.0,0.38,SYNTHETIC
+2025-06-01,North East & Yorkshire,Catering Supplies,2070.0,0.38,SYNTHETIC
+2025-07-01,North East & Yorkshire,Catering Supplies,2360.0,0.38,SYNTHETIC
+2025-08-01,North East & Yorkshire,Catering Supplies,2460.0,0.38,SYNTHETIC
+2025-09-01,North East & Yorkshire,Catering Supplies,2030.0,0.38,SYNTHETIC
+2025-10-01,North East & Yorkshire,Catering Supplies,2150.0,0.38,SYNTHETIC
+2025-11-01,North East & Yorkshire,Catering Supplies,2140.0,0.38,SYNTHETIC
+2025-12-01,North East & Yorkshire,Catering Supplies,2320.0,0.38,SYNTHETIC
+2025-01-01,North East & Yorkshire,Chilled & Dairy,8750.0,0.14,SYNTHETIC
+2025-02-01,North East & Yorkshire,Chilled & Dairy,9240.0,0.14,SYNTHETIC
+2025-03-01,North East & Yorkshire,Chilled & Dairy,11020.0,0.14,SYNTHETIC
+2025-04-01,North East & Yorkshire,Chilled & Dairy,12790.0,0.14,SYNTHETIC
+2025-05-01,North East & Yorkshire,Chilled & Dairy,12110.0,0.14,SYNTHETIC
+2025-06-01,North East & Yorkshire,Chilled & Dairy,11480.0,0.14,SYNTHETIC
+2025-07-01,North East & Yorkshire,Chilled & Dairy,13110.0,0.14,SYNTHETIC
+2025-08-01,North East & Yorkshire,Chilled & Dairy,13660.0,0.14,SYNTHETIC
+2025-09-01,North East & Yorkshire,Chilled & Dairy,11250.0,0.14,SYNTHETIC
+2025-10-01,North East & Yorkshire,Chilled & Dairy,11920.0,0.14,SYNTHETIC
+2025-11-01,North East & Yorkshire,Chilled & Dairy,11890.0,0.14,SYNTHETIC
+2025-12-01,North East & Yorkshire,Chilled & Dairy,12860.0,0.14,SYNTHETIC
+2025-01-01,North East & Yorkshire,Fresh Meat & Poultry,6990.0,0.165,SYNTHETIC
+2025-02-01,North East & Yorkshire,Fresh Meat & Poultry,7380.0,0.165,SYNTHETIC
+2025-03-01,North East & Yorkshire,Fresh Meat & Poultry,8800.0,0.165,SYNTHETIC
+2025-04-01,North East & Yorkshire,Fresh Meat & Poultry,10220.0,0.165,SYNTHETIC
+2025-05-01,North East & Yorkshire,Fresh Meat & Poultry,9680.0,0.165,SYNTHETIC
+2025-06-01,North East & Yorkshire,Fresh Meat & Poultry,9180.0,0.165,SYNTHETIC
+2025-07-01,North East & Yorkshire,Fresh Meat & Poultry,10480.0,0.165,SYNTHETIC
+2025-08-01,North East & Yorkshire,Fresh Meat & Poultry,10920.0,0.165,SYNTHETIC
+2025-09-01,North East & Yorkshire,Fresh Meat & Poultry,8990.0,0.165,SYNTHETIC
+2025-10-01,North East & Yorkshire,Fresh Meat & Poultry,9530.0,0.165,SYNTHETIC
+2025-11-01,North East & Yorkshire,Fresh Meat & Poultry,9500.0,0.165,SYNTHETIC
+2025-12-01,North East & Yorkshire,Fresh Meat & Poultry,10280.0,0.165,SYNTHETIC
+2025-01-01,North East & Yorkshire,Frozen Foods,6070.0,0.255,SYNTHETIC
+2025-02-01,North East & Yorkshire,Frozen Foods,6420.0,0.255,SYNTHETIC
+2025-03-01,North East & Yorkshire,Frozen Foods,7650.0,0.255,SYNTHETIC
+2025-04-01,North East & Yorkshire,Frozen Foods,8880.0,0.255,SYNTHETIC
+2025-05-01,North East & Yorkshire,Frozen Foods,8410.0,0.255,SYNTHETIC
+2025-06-01,North East & Yorkshire,Frozen Foods,7980.0,0.255,SYNTHETIC
+2025-07-01,North East & Yorkshire,Frozen Foods,9100.0,0.255,SYNTHETIC
+2025-08-01,North East & Yorkshire,Frozen Foods,9490.0,0.255,SYNTHETIC
+2025-09-01,North East & Yorkshire,Frozen Foods,7810.0,0.255,SYNTHETIC
+2025-10-01,North East & Yorkshire,Frozen Foods,8280.0,0.255,SYNTHETIC
+2025-11-01,North East & Yorkshire,Frozen Foods,8260.0,0.255,SYNTHETIC
+2025-12-01,North East & Yorkshire,Frozen Foods,8930.0,0.255,SYNTHETIC
+2025-01-01,North East & Yorkshire,Soft Drinks & Mixers,9780.0,0.26,SYNTHETIC
+2025-02-01,North East & Yorkshire,Soft Drinks & Mixers,10330.0,0.26,SYNTHETIC
+2025-03-01,North East & Yorkshire,Soft Drinks & Mixers,12320.0,0.26,SYNTHETIC
+2025-04-01,North East & Yorkshire,Soft Drinks & Mixers,14300.0,0.26,SYNTHETIC
+2025-05-01,North East & Yorkshire,Soft Drinks & Mixers,13550.0,0.26,SYNTHETIC
+2025-06-01,North East & Yorkshire,Soft Drinks & Mixers,12840.0,0.26,SYNTHETIC
+2025-07-01,North East & Yorkshire,Soft Drinks & Mixers,14660.0,0.26,SYNTHETIC
+2025-08-01,North East & Yorkshire,Soft Drinks & Mixers,15280.0,0.26,SYNTHETIC
+2025-09-01,North East & Yorkshire,Soft Drinks & Mixers,12580.0,0.26,SYNTHETIC
+2025-10-01,North East & Yorkshire,Soft Drinks & Mixers,13330.0,0.26,SYNTHETIC
+2025-11-01,North East & Yorkshire,Soft Drinks & Mixers,13300.0,0.26,SYNTHETIC
+2025-12-01,North East & Yorkshire,Soft Drinks & Mixers,14380.0,0.26,SYNTHETIC
+2025-01-01,North West,Ambient & Dry Goods,12660.0,0.215,SYNTHETIC
+2025-02-01,North West,Ambient & Dry Goods,13380.0,0.215,SYNTHETIC
+2025-03-01,North West,Ambient & Dry Goods,15950.0,0.215,SYNTHETIC
+2025-04-01,North West,Ambient & Dry Goods,18510.0,0.215,SYNTHETIC
+2025-05-01,North West,Ambient & Dry Goods,17540.0,0.215,SYNTHETIC
+2025-06-01,North West,Ambient & Dry Goods,16630.0,0.215,SYNTHETIC
+2025-07-01,North West,Ambient & Dry Goods,18980.0,0.215,SYNTHETIC
+2025-08-01,North West,Ambient & Dry Goods,19780.0,0.215,SYNTHETIC
+2025-09-01,North West,Ambient & Dry Goods,16290.0,0.215,SYNTHETIC
+2025-10-01,North West,Ambient & Dry Goods,17250.0,0.215,SYNTHETIC
+2025-11-01,North West,Ambient & Dry Goods,17220.0,0.215,SYNTHETIC
+2025-12-01,North West,Ambient & Dry Goods,18620.0,0.215,SYNTHETIC
+2025-01-01,North West,"Beers, Wines & Spirits",20460.0,0.175,SYNTHETIC
+2025-02-01,North West,"Beers, Wines & Spirits",21610.0,0.175,SYNTHETIC
+2025-03-01,North West,"Beers, Wines & Spirits",25760.0,0.175,SYNTHETIC
+2025-04-01,North West,"Beers, Wines & Spirits",29910.0,0.175,SYNTHETIC
+2025-05-01,North West,"Beers, Wines & Spirits",28340.0,0.175,SYNTHETIC
+2025-06-01,North West,"Beers, Wines & Spirits",26860.0,0.175,SYNTHETIC
+2025-07-01,North West,"Beers, Wines & Spirits",30670.0,0.175,SYNTHETIC
+2025-08-01,North West,"Beers, Wines & Spirits",31950.0,0.175,SYNTHETIC
+2025-09-01,North West,"Beers, Wines & Spirits",26320.0,0.175,SYNTHETIC
+2025-10-01,North West,"Beers, Wines & Spirits",27880.0,0.175,SYNTHETIC
+2025-11-01,North West,"Beers, Wines & Spirits",27820.0,0.175,SYNTHETIC
+2025-12-01,North West,"Beers, Wines & Spirits",30080.0,0.175,SYNTHETIC
+2025-01-01,North West,Catering Supplies,3160.0,0.38,SYNTHETIC
+2025-02-01,North West,Catering Supplies,3340.0,0.38,SYNTHETIC
+2025-03-01,North West,Catering Supplies,3980.0,0.38,SYNTHETIC
+2025-04-01,North West,Catering Supplies,4620.0,0.38,SYNTHETIC
+2025-05-01,North West,Catering Supplies,4380.0,0.38,SYNTHETIC
+2025-06-01,North West,Catering Supplies,4150.0,0.38,SYNTHETIC
+2025-07-01,North West,Catering Supplies,4740.0,0.38,SYNTHETIC
+2025-08-01,North West,Catering Supplies,4940.0,0.38,SYNTHETIC
+2025-09-01,North West,Catering Supplies,4070.0,0.38,SYNTHETIC
+2025-10-01,North West,Catering Supplies,4310.0,0.38,SYNTHETIC
+2025-11-01,North West,Catering Supplies,4300.0,0.38,SYNTHETIC
+2025-12-01,North West,Catering Supplies,4650.0,0.38,SYNTHETIC
+2025-01-01,North West,Chilled & Dairy,11170.0,0.14,SYNTHETIC
+2025-02-01,North West,Chilled & Dairy,11800.0,0.14,SYNTHETIC
+2025-03-01,North West,Chilled & Dairy,14070.0,0.14,SYNTHETIC
+2025-04-01,North West,Chilled & Dairy,16330.0,0.14,SYNTHETIC
+2025-05-01,North West,Chilled & Dairy,15470.0,0.14,SYNTHETIC
+2025-06-01,North West,Chilled & Dairy,14670.0,0.14,SYNTHETIC
+2025-07-01,North West,Chilled & Dairy,16740.0,0.14,SYNTHETIC
+2025-08-01,North West,Chilled & Dairy,17450.0,0.14,SYNTHETIC
+2025-09-01,North West,Chilled & Dairy,14370.0,0.14,SYNTHETIC
+2025-10-01,North West,Chilled & Dairy,15220.0,0.14,SYNTHETIC
+2025-11-01,North West,Chilled & Dairy,15190.0,0.14,SYNTHETIC
+2025-12-01,North West,Chilled & Dairy,16420.0,0.14,SYNTHETIC
+2025-01-01,North West,Fresh Meat & Poultry,10060.0,0.165,SYNTHETIC
+2025-02-01,North West,Fresh Meat & Poultry,10620.0,0.165,SYNTHETIC
+2025-03-01,North West,Fresh Meat & Poultry,12660.0,0.165,SYNTHETIC
+2025-04-01,North West,Fresh Meat & Poultry,14700.0,0.165,SYNTHETIC
+2025-05-01,North West,Fresh Meat & Poultry,13930.0,0.165,SYNTHETIC
+2025-06-01,North West,Fresh Meat & Poultry,13200.0,0.165,SYNTHETIC
+2025-07-01,North West,Fresh Meat & Poultry,15070.0,0.165,SYNTHETIC
+2025-08-01,North West,Fresh Meat & Poultry,15710.0,0.165,SYNTHETIC
+2025-09-01,North West,Fresh Meat & Poultry,12940.0,0.165,SYNTHETIC
+2025-10-01,North West,Fresh Meat & Poultry,13700.0,0.165,SYNTHETIC
+2025-11-01,North West,Fresh Meat & Poultry,13670.0,0.165,SYNTHETIC
+2025-12-01,North West,Fresh Meat & Poultry,14790.0,0.165,SYNTHETIC
+2025-01-01,North West,Frozen Foods,7820.0,0.255,SYNTHETIC
+2025-02-01,North West,Frozen Foods,8260.0,0.255,SYNTHETIC
+2025-03-01,North West,Frozen Foods,9850.0,0.255,SYNTHETIC
+2025-04-01,North West,Frozen Foods,11440.0,0.255,SYNTHETIC
+2025-05-01,North West,Frozen Foods,10830.0,0.255,SYNTHETIC
+2025-06-01,North West,Frozen Foods,10270.0,0.255,SYNTHETIC
+2025-07-01,North West,Frozen Foods,11730.0,0.255,SYNTHETIC
+2025-08-01,North West,Frozen Foods,12220.0,0.255,SYNTHETIC
+2025-09-01,North West,Frozen Foods,10060.0,0.255,SYNTHETIC
+2025-10-01,North West,Frozen Foods,10660.0,0.255,SYNTHETIC
+2025-11-01,North West,Frozen Foods,10640.0,0.255,SYNTHETIC
+2025-12-01,North West,Frozen Foods,11500.0,0.255,SYNTHETIC
+2025-01-01,North West,Soft Drinks & Mixers,10430.0,0.26,SYNTHETIC
+2025-02-01,North West,Soft Drinks & Mixers,11020.0,0.26,SYNTHETIC
+2025-03-01,North West,Soft Drinks & Mixers,13140.0,0.26,SYNTHETIC
+2025-04-01,North West,Soft Drinks & Mixers,15250.0,0.26,SYNTHETIC
+2025-05-01,North West,Soft Drinks & Mixers,14450.0,0.26,SYNTHETIC
+2025-06-01,North West,Soft Drinks & Mixers,13700.0,0.26,SYNTHETIC
+2025-07-01,North West,Soft Drinks & Mixers,15640.0,0.26,SYNTHETIC
+2025-08-01,North West,Soft Drinks & Mixers,16290.0,0.26,SYNTHETIC
+2025-09-01,North West,Soft Drinks & Mixers,13420.0,0.26,SYNTHETIC
+2025-10-01,North West,Soft Drinks & Mixers,14210.0,0.26,SYNTHETIC
+2025-11-01,North West,Soft Drinks & Mixers,14180.0,0.26,SYNTHETIC
+2025-12-01,North West,Soft Drinks & Mixers,15340.0,0.26,SYNTHETIC
+2025-01-01,Scotland & Wales,Ambient & Dry Goods,11710.0,0.215,SYNTHETIC
+2025-02-01,Scotland & Wales,Ambient & Dry Goods,12370.0,0.215,SYNTHETIC
+2025-03-01,Scotland & Wales,Ambient & Dry Goods,14750.0,0.215,SYNTHETIC
+2025-04-01,Scotland & Wales,Ambient & Dry Goods,17120.0,0.215,SYNTHETIC
+2025-05-01,Scotland & Wales,Ambient & Dry Goods,16220.0,0.215,SYNTHETIC
+2025-06-01,Scotland & Wales,Ambient & Dry Goods,15380.0,0.215,SYNTHETIC
+2025-07-01,Scotland & Wales,Ambient & Dry Goods,17560.0,0.215,SYNTHETIC
+2025-08-01,Scotland & Wales,Ambient & Dry Goods,18290.0,0.215,SYNTHETIC
+2025-09-01,Scotland & Wales,Ambient & Dry Goods,15070.0,0.215,SYNTHETIC
+2025-10-01,Scotland & Wales,Ambient & Dry Goods,15960.0,0.215,SYNTHETIC
+2025-11-01,Scotland & Wales,Ambient & Dry Goods,15920.0,0.215,SYNTHETIC
+2025-12-01,Scotland & Wales,Ambient & Dry Goods,17220.0,0.215,SYNTHETIC
+2025-01-01,Scotland & Wales,"Beers, Wines & Spirits",15920.0,0.175,SYNTHETIC
+2025-02-01,Scotland & Wales,"Beers, Wines & Spirits",16810.0,0.175,SYNTHETIC
+2025-03-01,Scotland & Wales,"Beers, Wines & Spirits",20050.0,0.175,SYNTHETIC
+2025-04-01,Scotland & Wales,"Beers, Wines & Spirits",23270.0,0.175,SYNTHETIC
+2025-05-01,Scotland & Wales,"Beers, Wines & Spirits",22050.0,0.175,SYNTHETIC
+2025-06-01,Scotland & Wales,"Beers, Wines & Spirits",20900.0,0.175,SYNTHETIC
+2025-07-01,Scotland & Wales,"Beers, Wines & Spirits",23860.0,0.175,SYNTHETIC
+2025-08-01,Scotland & Wales,"Beers, Wines & Spirits",24860.0,0.175,SYNTHETIC
+2025-09-01,Scotland & Wales,"Beers, Wines & Spirits",20480.0,0.175,SYNTHETIC
+2025-10-01,Scotland & Wales,"Beers, Wines & Spirits",21690.0,0.175,SYNTHETIC
+2025-11-01,Scotland & Wales,"Beers, Wines & Spirits",21640.0,0.175,SYNTHETIC
+2025-12-01,Scotland & Wales,"Beers, Wines & Spirits",23400.0,0.175,SYNTHETIC
+2025-01-01,Scotland & Wales,Catering Supplies,2280.0,0.38,SYNTHETIC
+2025-02-01,Scotland & Wales,Catering Supplies,2410.0,0.38,SYNTHETIC
+2025-03-01,Scotland & Wales,Catering Supplies,2870.0,0.38,SYNTHETIC
+2025-04-01,Scotland & Wales,Catering Supplies,3330.0,0.38,SYNTHETIC
+2025-05-01,Scotland & Wales,Catering Supplies,3150.0,0.38,SYNTHETIC
+2025-06-01,Scotland & Wales,Catering Supplies,2990.0,0.38,SYNTHETIC
+2025-07-01,Scotland & Wales,Catering Supplies,3410.0,0.38,SYNTHETIC
+2025-08-01,Scotland & Wales,Catering Supplies,3560.0,0.38,SYNTHETIC
+2025-09-01,Scotland & Wales,Catering Supplies,2930.0,0.38,SYNTHETIC
+2025-10-01,Scotland & Wales,Catering Supplies,3100.0,0.38,SYNTHETIC
+2025-11-01,Scotland & Wales,Catering Supplies,3100.0,0.38,SYNTHETIC
+2025-12-01,Scotland & Wales,Catering Supplies,3350.0,0.38,SYNTHETIC
+2025-01-01,Scotland & Wales,Chilled & Dairy,8250.0,0.14,SYNTHETIC
+2025-02-01,Scotland & Wales,Chilled & Dairy,8720.0,0.14,SYNTHETIC
+2025-03-01,Scotland & Wales,Chilled & Dairy,10390.0,0.14,SYNTHETIC
+2025-04-01,Scotland & Wales,Chilled & Dairy,12060.0,0.14,SYNTHETIC
+2025-05-01,Scotland & Wales,Chilled & Dairy,11430.0,0.14,SYNTHETIC
+2025-06-01,Scotland & Wales,Chilled & Dairy,10830.0,0.14,SYNTHETIC
+2025-07-01,Scotland & Wales,Chilled & Dairy,12370.0,0.14,SYNTHETIC
+2025-08-01,Scotland & Wales,Chilled & Dairy,12890.0,0.14,SYNTHETIC
+2025-09-01,Scotland & Wales,Chilled & Dairy,10620.0,0.14,SYNTHETIC
+2025-10-01,Scotland & Wales,Chilled & Dairy,11240.0,0.14,SYNTHETIC
+2025-11-01,Scotland & Wales,Chilled & Dairy,11220.0,0.14,SYNTHETIC
+2025-12-01,Scotland & Wales,Chilled & Dairy,12130.0,0.14,SYNTHETIC
+2025-01-01,Scotland & Wales,Fresh Meat & Poultry,7270.0,0.165,SYNTHETIC
+2025-02-01,Scotland & Wales,Fresh Meat & Poultry,7680.0,0.165,SYNTHETIC
+2025-03-01,Scotland & Wales,Fresh Meat & Poultry,9160.0,0.165,SYNTHETIC
+2025-04-01,Scotland & Wales,Fresh Meat & Poultry,10630.0,0.165,SYNTHETIC
+2025-05-01,Scotland & Wales,Fresh Meat & Poultry,10070.0,0.165,SYNTHETIC
+2025-06-01,Scotland & Wales,Fresh Meat & Poultry,9550.0,0.165,SYNTHETIC
+2025-07-01,Scotland & Wales,Fresh Meat & Poultry,10900.0,0.165,SYNTHETIC
+2025-08-01,Scotland & Wales,Fresh Meat & Poultry,11360.0,0.165,SYNTHETIC
+2025-09-01,Scotland & Wales,Fresh Meat & Poultry,9360.0,0.165,SYNTHETIC
+2025-10-01,Scotland & Wales,Fresh Meat & Poultry,9910.0,0.165,SYNTHETIC
+2025-11-01,Scotland & Wales,Fresh Meat & Poultry,9890.0,0.165,SYNTHETIC
+2025-12-01,Scotland & Wales,Fresh Meat & Poultry,10690.0,0.165,SYNTHETIC
+2025-01-01,Scotland & Wales,Frozen Foods,5460.0,0.255,SYNTHETIC
+2025-02-01,Scotland & Wales,Frozen Foods,5770.0,0.255,SYNTHETIC
+2025-03-01,Scotland & Wales,Frozen Foods,6880.0,0.255,SYNTHETIC
+2025-04-01,Scotland & Wales,Frozen Foods,7990.0,0.255,SYNTHETIC
+2025-05-01,Scotland & Wales,Frozen Foods,7570.0,0.255,SYNTHETIC
+2025-06-01,Scotland & Wales,Frozen Foods,7170.0,0.255,SYNTHETIC
+2025-07-01,Scotland & Wales,Frozen Foods,8190.0,0.255,SYNTHETIC
+2025-08-01,Scotland & Wales,Frozen Foods,8530.0,0.255,SYNTHETIC
+2025-09-01,Scotland & Wales,Frozen Foods,7030.0,0.255,SYNTHETIC
+2025-10-01,Scotland & Wales,Frozen Foods,7440.0,0.255,SYNTHETIC
+2025-11-01,Scotland & Wales,Frozen Foods,7430.0,0.255,SYNTHETIC
+2025-12-01,Scotland & Wales,Frozen Foods,8030.0,0.255,SYNTHETIC
+2025-01-01,Scotland & Wales,Soft Drinks & Mixers,8430.0,0.26,SYNTHETIC
+2025-02-01,Scotland & Wales,Soft Drinks & Mixers,8910.0,0.26,SYNTHETIC
+2025-03-01,Scotland & Wales,Soft Drinks & Mixers,10620.0,0.26,SYNTHETIC
+2025-04-01,Scotland & Wales,Soft Drinks & Mixers,12330.0,0.26,SYNTHETIC
+2025-05-01,Scotland & Wales,Soft Drinks & Mixers,11680.0,0.26,SYNTHETIC
+2025-06-01,Scotland & Wales,Soft Drinks & Mixers,11070.0,0.26,SYNTHETIC
+2025-07-01,Scotland & Wales,Soft Drinks & Mixers,12640.0,0.26,SYNTHETIC
+2025-08-01,Scotland & Wales,Soft Drinks & Mixers,13170.0,0.26,SYNTHETIC
+2025-09-01,Scotland & Wales,Soft Drinks & Mixers,10850.0,0.26,SYNTHETIC
+2025-10-01,Scotland & Wales,Soft Drinks & Mixers,11490.0,0.26,SYNTHETIC
+2025-11-01,Scotland & Wales,Soft Drinks & Mixers,11470.0,0.26,SYNTHETIC
+2025-12-01,Scotland & Wales,Soft Drinks & Mixers,12400.0,0.26,SYNTHETIC
+2025-01-01,South West,Ambient & Dry Goods,16770.0,0.215,SYNTHETIC
+2025-02-01,South West,Ambient & Dry Goods,17720.0,0.215,SYNTHETIC
+2025-03-01,South West,Ambient & Dry Goods,21130.0,0.215,SYNTHETIC
+2025-04-01,South West,Ambient & Dry Goods,24520.0,0.215,SYNTHETIC
+2025-05-01,South West,Ambient & Dry Goods,23240.0,0.215,SYNTHETIC
+2025-06-01,South West,Ambient & Dry Goods,22030.0,0.215,SYNTHETIC
+2025-07-01,South West,Ambient & Dry Goods,25150.0,0.215,SYNTHETIC
+2025-08-01,South West,Ambient & Dry Goods,26200.0,0.215,SYNTHETIC
+2025-09-01,South West,Ambient & Dry Goods,21580.0,0.215,SYNTHETIC
+2025-10-01,South West,Ambient & Dry Goods,22860.0,0.215,SYNTHETIC
+2025-11-01,South West,Ambient & Dry Goods,22810.0,0.215,SYNTHETIC
+2025-12-01,South West,Ambient & Dry Goods,24670.0,0.215,SYNTHETIC
+2025-01-01,South West,"Beers, Wines & Spirits",20100.0,0.175,SYNTHETIC
+2025-02-01,South West,"Beers, Wines & Spirits",21230.0,0.175,SYNTHETIC
+2025-03-01,South West,"Beers, Wines & Spirits",25310.0,0.175,SYNTHETIC
+2025-04-01,South West,"Beers, Wines & Spirits",29380.0,0.175,SYNTHETIC
+2025-05-01,South West,"Beers, Wines & Spirits",27840.0,0.175,SYNTHETIC
+2025-06-01,South West,"Beers, Wines & Spirits",26390.0,0.175,SYNTHETIC
+2025-07-01,South West,"Beers, Wines & Spirits",30130.0,0.175,SYNTHETIC
+2025-08-01,South West,"Beers, Wines & Spirits",31400.0,0.175,SYNTHETIC
+2025-09-01,South West,"Beers, Wines & Spirits",25860.0,0.175,SYNTHETIC
+2025-10-01,South West,"Beers, Wines & Spirits",27390.0,0.175,SYNTHETIC
+2025-11-01,South West,"Beers, Wines & Spirits",27330.0,0.175,SYNTHETIC
+2025-12-01,South West,"Beers, Wines & Spirits",29550.0,0.175,SYNTHETIC
+2025-01-01,South West,Catering Supplies,1970.0,0.38,SYNTHETIC
+2025-02-01,South West,Catering Supplies,2090.0,0.38,SYNTHETIC
+2025-03-01,South West,Catering Supplies,2490.0,0.38,SYNTHETIC
+2025-04-01,South West,Catering Supplies,2890.0,0.38,SYNTHETIC
+2025-05-01,South West,Catering Supplies,2730.0,0.38,SYNTHETIC
+2025-06-01,South West,Catering Supplies,2590.0,0.38,SYNTHETIC
+2025-07-01,South West,Catering Supplies,2960.0,0.38,SYNTHETIC
+2025-08-01,South West,Catering Supplies,3080.0,0.38,SYNTHETIC
+2025-09-01,South West,Catering Supplies,2540.0,0.38,SYNTHETIC
+2025-10-01,South West,Catering Supplies,2690.0,0.38,SYNTHETIC
+2025-11-01,South West,Catering Supplies,2680.0,0.38,SYNTHETIC
+2025-12-01,South West,Catering Supplies,2900.0,0.38,SYNTHETIC
+2025-01-01,South West,Chilled & Dairy,11800.0,0.14,SYNTHETIC
+2025-02-01,South West,Chilled & Dairy,12470.0,0.14,SYNTHETIC
+2025-03-01,South West,Chilled & Dairy,14870.0,0.14,SYNTHETIC
+2025-04-01,South West,Chilled & Dairy,17260.0,0.14,SYNTHETIC
+2025-05-01,South West,Chilled & Dairy,16350.0,0.14,SYNTHETIC
+2025-06-01,South West,Chilled & Dairy,15500.0,0.14,SYNTHETIC
+2025-07-01,South West,Chilled & Dairy,17690.0,0.14,SYNTHETIC
+2025-08-01,South West,Chilled & Dairy,18440.0,0.14,SYNTHETIC
+2025-09-01,South West,Chilled & Dairy,15190.0,0.14,SYNTHETIC
+2025-10-01,South West,Chilled & Dairy,16080.0,0.14,SYNTHETIC
+2025-11-01,South West,Chilled & Dairy,16050.0,0.14,SYNTHETIC
+2025-12-01,South West,Chilled & Dairy,17360.0,0.14,SYNTHETIC
+2025-01-01,South West,Fresh Meat & Poultry,9940.0,0.165,SYNTHETIC
+2025-02-01,South West,Fresh Meat & Poultry,10500.0,0.165,SYNTHETIC
+2025-03-01,South West,Fresh Meat & Poultry,12530.0,0.165,SYNTHETIC
+2025-04-01,South West,Fresh Meat & Poultry,14540.0,0.165,SYNTHETIC
+2025-05-01,South West,Fresh Meat & Poultry,13780.0,0.165,SYNTHETIC
+2025-06-01,South West,Fresh Meat & Poultry,13060.0,0.165,SYNTHETIC
+2025-07-01,South West,Fresh Meat & Poultry,14910.0,0.165,SYNTHETIC
+2025-08-01,South West,Fresh Meat & Poultry,15530.0,0.165,SYNTHETIC
+2025-09-01,South West,Fresh Meat & Poultry,12800.0,0.165,SYNTHETIC
+2025-10-01,South West,Fresh Meat & Poultry,13550.0,0.165,SYNTHETIC
+2025-11-01,South West,Fresh Meat & Poultry,13520.0,0.165,SYNTHETIC
+2025-12-01,South West,Fresh Meat & Poultry,14620.0,0.165,SYNTHETIC
+2025-01-01,South West,Frozen Foods,5620.0,0.255,SYNTHETIC
+2025-02-01,South West,Frozen Foods,5930.0,0.255,SYNTHETIC
+2025-03-01,South West,Frozen Foods,7070.0,0.255,SYNTHETIC
+2025-04-01,South West,Frozen Foods,8210.0,0.255,SYNTHETIC
+2025-05-01,South West,Frozen Foods,7780.0,0.255,SYNTHETIC
+2025-06-01,South West,Frozen Foods,7370.0,0.255,SYNTHETIC
+2025-07-01,South West,Frozen Foods,8420.0,0.255,SYNTHETIC
+2025-08-01,South West,Frozen Foods,8770.0,0.255,SYNTHETIC
+2025-09-01,South West,Frozen Foods,7220.0,0.255,SYNTHETIC
+2025-10-01,South West,Frozen Foods,7650.0,0.255,SYNTHETIC
+2025-11-01,South West,Frozen Foods,7640.0,0.255,SYNTHETIC
+2025-12-01,South West,Frozen Foods,8260.0,0.255,SYNTHETIC
+2025-01-01,South West,Soft Drinks & Mixers,12490.0,0.26,SYNTHETIC
+2025-02-01,South West,Soft Drinks & Mixers,13190.0,0.26,SYNTHETIC
+2025-03-01,South West,Soft Drinks & Mixers,15730.0,0.26,SYNTHETIC
+2025-04-01,South West,Soft Drinks & Mixers,18260.0,0.26,SYNTHETIC
+2025-05-01,South West,Soft Drinks & Mixers,17300.0,0.26,SYNTHETIC
+2025-06-01,South West,Soft Drinks & Mixers,16400.0,0.26,SYNTHETIC
+2025-07-01,South West,Soft Drinks & Mixers,18720.0,0.26,SYNTHETIC
+2025-08-01,South West,Soft Drinks & Mixers,19510.0,0.26,SYNTHETIC
+2025-09-01,South West,Soft Drinks & Mixers,16070.0,0.26,SYNTHETIC
+2025-10-01,South West,Soft Drinks & Mixers,17020.0,0.26,SYNTHETIC
+2025-11-01,South West,Soft Drinks & Mixers,16980.0,0.26,SYNTHETIC
+2025-12-01,South West,Soft Drinks & Mixers,18360.0,0.26,SYNTHETIC
+2026-01-01,London & South East,Ambient & Dry Goods,35750.0,0.215,SYNTHETIC
+2026-02-01,London & South East,Ambient & Dry Goods,35840.0,0.215,SYNTHETIC
+2026-03-01,London & South East,Ambient & Dry Goods,37900.0,0.215,SYNTHETIC
+2026-04-01,London & South East,Ambient & Dry Goods,41170.0,0.215,SYNTHETIC
+2026-05-01,London & South East,Ambient & Dry Goods,41710.0,0.215,SYNTHETIC
+2026-06-01,London & South East,Ambient & Dry Goods,42760.0,0.215,SYNTHETIC
+2026-07-01,London & South East,Ambient & Dry Goods,47170.0,0.215,SYNTHETIC
+2026-08-01,London & South East,Ambient & Dry Goods,42620.0,0.215,SYNTHETIC
+2026-09-01,London & South East,Ambient & Dry Goods,42200.0,0.215,SYNTHETIC
+2026-10-01,London & South East,Ambient & Dry Goods,45710.0,0.215,SYNTHETIC
+2026-11-01,London & South East,Ambient & Dry Goods,42950.0,0.215,SYNTHETIC
+2026-12-01,London & South East,Ambient & Dry Goods,43570.0,0.215,SYNTHETIC
+2026-01-01,London & South East,"Beers, Wines & Spirits",46060.0,0.175,SYNTHETIC
+2026-02-01,London & South East,"Beers, Wines & Spirits",46160.0,0.175,SYNTHETIC
+2026-03-01,London & South East,"Beers, Wines & Spirits",48820.0,0.175,SYNTHETIC
+2026-04-01,London & South East,"Beers, Wines & Spirits",53040.0,0.175,SYNTHETIC
+2026-05-01,London & South East,"Beers, Wines & Spirits",53730.0,0.175,SYNTHETIC
+2026-06-01,London & South East,"Beers, Wines & Spirits",55080.0,0.175,SYNTHETIC
+2026-07-01,London & South East,"Beers, Wines & Spirits",60760.0,0.175,SYNTHETIC
+2026-08-01,London & South East,"Beers, Wines & Spirits",54910.0,0.175,SYNTHETIC
+2026-09-01,London & South East,"Beers, Wines & Spirits",54360.0,0.175,SYNTHETIC
+2026-10-01,London & South East,"Beers, Wines & Spirits",58890.0,0.175,SYNTHETIC
+2026-11-01,London & South East,"Beers, Wines & Spirits",55320.0,0.175,SYNTHETIC
+2026-12-01,London & South East,"Beers, Wines & Spirits",56130.0,0.175,SYNTHETIC
+2026-01-01,London & South East,Catering Supplies,4570.0,0.38,SYNTHETIC
+2026-02-01,London & South East,Catering Supplies,4580.0,0.38,SYNTHETIC
+2026-03-01,London & South East,Catering Supplies,4840.0,0.38,SYNTHETIC
+2026-04-01,London & South East,Catering Supplies,5260.0,0.38,SYNTHETIC
+2026-05-01,London & South East,Catering Supplies,5330.0,0.38,SYNTHETIC
+2026-06-01,London & South East,Catering Supplies,5460.0,0.38,SYNTHETIC
+2026-07-01,London & South East,Catering Supplies,6020.0,0.38,SYNTHETIC
+2026-08-01,London & South East,Catering Supplies,5440.0,0.38,SYNTHETIC
+2026-09-01,London & South East,Catering Supplies,5390.0,0.38,SYNTHETIC
+2026-10-01,London & South East,Catering Supplies,5840.0,0.38,SYNTHETIC
+2026-11-01,London & South East,Catering Supplies,5480.0,0.38,SYNTHETIC
+2026-12-01,London & South East,Catering Supplies,5560.0,0.38,SYNTHETIC
+2026-01-01,London & South East,Chilled & Dairy,34230.0,0.14,SYNTHETIC
+2026-02-01,London & South East,Chilled & Dairy,34310.0,0.14,SYNTHETIC
+2026-03-01,London & South East,Chilled & Dairy,36290.0,0.14,SYNTHETIC
+2026-04-01,London & South East,Chilled & Dairy,39420.0,0.14,SYNTHETIC
+2026-05-01,London & South East,Chilled & Dairy,39940.0,0.14,SYNTHETIC
+2026-06-01,London & South East,Chilled & Dairy,40940.0,0.14,SYNTHETIC
+2026-07-01,London & South East,Chilled & Dairy,45160.0,0.14,SYNTHETIC
+2026-08-01,London & South East,Chilled & Dairy,40810.0,0.14,SYNTHETIC
+2026-09-01,London & South East,Chilled & Dairy,40400.0,0.14,SYNTHETIC
+2026-10-01,London & South East,Chilled & Dairy,43770.0,0.14,SYNTHETIC
+2026-11-01,London & South East,Chilled & Dairy,41120.0,0.14,SYNTHETIC
+2026-12-01,London & South East,Chilled & Dairy,41720.0,0.14,SYNTHETIC
+2026-01-01,London & South East,Fresh Meat & Poultry,25170.0,0.165,SYNTHETIC
+2026-02-01,London & South East,Fresh Meat & Poultry,25230.0,0.165,SYNTHETIC
+2026-03-01,London & South East,Fresh Meat & Poultry,26680.0,0.165,SYNTHETIC
+2026-04-01,London & South East,Fresh Meat & Poultry,28990.0,0.165,SYNTHETIC
+2026-05-01,London & South East,Fresh Meat & Poultry,29360.0,0.165,SYNTHETIC
+2026-06-01,London & South East,Fresh Meat & Poultry,30100.0,0.165,SYNTHETIC
+2026-07-01,London & South East,Fresh Meat & Poultry,33200.0,0.165,SYNTHETIC
+2026-08-01,London & South East,Fresh Meat & Poultry,30010.0,0.165,SYNTHETIC
+2026-09-01,London & South East,Fresh Meat & Poultry,29710.0,0.165,SYNTHETIC
+2026-10-01,London & South East,Fresh Meat & Poultry,32180.0,0.165,SYNTHETIC
+2026-11-01,London & South East,Fresh Meat & Poultry,30230.0,0.165,SYNTHETIC
+2026-12-01,London & South East,Fresh Meat & Poultry,30670.0,0.165,SYNTHETIC
+2026-01-01,London & South East,Frozen Foods,23150.0,0.255,SYNTHETIC
+2026-02-01,London & South East,Frozen Foods,23210.0,0.255,SYNTHETIC
+2026-03-01,London & South East,Frozen Foods,24540.0,0.255,SYNTHETIC
+2026-04-01,London & South East,Frozen Foods,26660.0,0.255,SYNTHETIC
+2026-05-01,London & South East,Frozen Foods,27010.0,0.255,SYNTHETIC
+2026-06-01,London & South East,Frozen Foods,27690.0,0.255,SYNTHETIC
+2026-07-01,London & South East,Frozen Foods,30540.0,0.255,SYNTHETIC
+2026-08-01,London & South East,Frozen Foods,27600.0,0.255,SYNTHETIC
+2026-09-01,London & South East,Frozen Foods,27320.0,0.255,SYNTHETIC
+2026-10-01,London & South East,Frozen Foods,29600.0,0.255,SYNTHETIC
+2026-11-01,London & South East,Frozen Foods,27810.0,0.255,SYNTHETIC
+2026-12-01,London & South East,Frozen Foods,28210.0,0.255,SYNTHETIC
+2026-01-01,London & South East,Soft Drinks & Mixers,26450.0,0.26,SYNTHETIC
+2026-02-01,London & South East,Soft Drinks & Mixers,26510.0,0.26,SYNTHETIC
+2026-03-01,London & South East,Soft Drinks & Mixers,28030.0,0.26,SYNTHETIC
+2026-04-01,London & South East,Soft Drinks & Mixers,30450.0,0.26,SYNTHETIC
+2026-05-01,London & South East,Soft Drinks & Mixers,30850.0,0.26,SYNTHETIC
+2026-06-01,London & South East,Soft Drinks & Mixers,31630.0,0.26,SYNTHETIC
+2026-07-01,London & South East,Soft Drinks & Mixers,34890.0,0.26,SYNTHETIC
+2026-08-01,London & South East,Soft Drinks & Mixers,31530.0,0.26,SYNTHETIC
+2026-09-01,London & South East,Soft Drinks & Mixers,31210.0,0.26,SYNTHETIC
+2026-10-01,London & South East,Soft Drinks & Mixers,33810.0,0.26,SYNTHETIC
+2026-11-01,London & South East,Soft Drinks & Mixers,31770.0,0.26,SYNTHETIC
+2026-12-01,London & South East,Soft Drinks & Mixers,32230.0,0.26,SYNTHETIC
+2026-01-01,Midlands,Ambient & Dry Goods,17680.0,0.215,SYNTHETIC
+2026-02-01,Midlands,Ambient & Dry Goods,17720.0,0.215,SYNTHETIC
+2026-03-01,Midlands,Ambient & Dry Goods,18740.0,0.215,SYNTHETIC
+2026-04-01,Midlands,Ambient & Dry Goods,20360.0,0.215,SYNTHETIC
+2026-05-01,Midlands,Ambient & Dry Goods,20630.0,0.215,SYNTHETIC
+2026-06-01,Midlands,Ambient & Dry Goods,21150.0,0.215,SYNTHETIC
+2026-07-01,Midlands,Ambient & Dry Goods,23330.0,0.215,SYNTHETIC
+2026-08-01,Midlands,Ambient & Dry Goods,21080.0,0.215,SYNTHETIC
+2026-09-01,Midlands,Ambient & Dry Goods,20870.0,0.215,SYNTHETIC
+2026-10-01,Midlands,Ambient & Dry Goods,22610.0,0.215,SYNTHETIC
+2026-11-01,Midlands,Ambient & Dry Goods,21240.0,0.215,SYNTHETIC
+2026-12-01,Midlands,Ambient & Dry Goods,21550.0,0.215,SYNTHETIC
+2026-01-01,Midlands,"Beers, Wines & Spirits",25760.0,0.175,SYNTHETIC
+2026-02-01,Midlands,"Beers, Wines & Spirits",25820.0,0.175,SYNTHETIC
+2026-03-01,Midlands,"Beers, Wines & Spirits",27300.0,0.175,SYNTHETIC
+2026-04-01,Midlands,"Beers, Wines & Spirits",29660.0,0.175,SYNTHETIC
+2026-05-01,Midlands,"Beers, Wines & Spirits",30050.0,0.175,SYNTHETIC
+2026-06-01,Midlands,"Beers, Wines & Spirits",30800.0,0.175,SYNTHETIC
+2026-07-01,Midlands,"Beers, Wines & Spirits",33980.0,0.175,SYNTHETIC
+2026-08-01,Midlands,"Beers, Wines & Spirits",30710.0,0.175,SYNTHETIC
+2026-09-01,Midlands,"Beers, Wines & Spirits",30400.0,0.175,SYNTHETIC
+2026-10-01,Midlands,"Beers, Wines & Spirits",32930.0,0.175,SYNTHETIC
+2026-11-01,Midlands,"Beers, Wines & Spirits",30940.0,0.175,SYNTHETIC
+2026-12-01,Midlands,"Beers, Wines & Spirits",31390.0,0.175,SYNTHETIC
+2026-01-01,Midlands,Catering Supplies,4090.0,0.38,SYNTHETIC
+2026-02-01,Midlands,Catering Supplies,4100.0,0.38,SYNTHETIC
+2026-03-01,Midlands,Catering Supplies,4340.0,0.38,SYNTHETIC
+2026-04-01,Midlands,Catering Supplies,4710.0,0.38,SYNTHETIC
+2026-05-01,Midlands,Catering Supplies,4770.0,0.38,SYNTHETIC
+2026-06-01,Midlands,Catering Supplies,4890.0,0.38,SYNTHETIC
+2026-07-01,Midlands,Catering Supplies,5400.0,0.38,SYNTHETIC
+2026-08-01,Midlands,Catering Supplies,4880.0,0.38,SYNTHETIC
+2026-09-01,Midlands,Catering Supplies,4830.0,0.38,SYNTHETIC
+2026-10-01,Midlands,Catering Supplies,5230.0,0.38,SYNTHETIC
+2026-11-01,Midlands,Catering Supplies,4910.0,0.38,SYNTHETIC
+2026-12-01,Midlands,Catering Supplies,4980.0,0.38,SYNTHETIC
+2026-01-01,Midlands,Chilled & Dairy,15530.0,0.14,SYNTHETIC
+2026-02-01,Midlands,Chilled & Dairy,15570.0,0.14,SYNTHETIC
+2026-03-01,Midlands,Chilled & Dairy,16470.0,0.14,SYNTHETIC
+2026-04-01,Midlands,Chilled & Dairy,17890.0,0.14,SYNTHETIC
+2026-05-01,Midlands,Chilled & Dairy,18120.0,0.14,SYNTHETIC
+2026-06-01,Midlands,Chilled & Dairy,18580.0,0.14,SYNTHETIC
+2026-07-01,Midlands,Chilled & Dairy,20490.0,0.14,SYNTHETIC
+2026-08-01,Midlands,Chilled & Dairy,18520.0,0.14,SYNTHETIC
+2026-09-01,Midlands,Chilled & Dairy,18330.0,0.14,SYNTHETIC
+2026-10-01,Midlands,Chilled & Dairy,19860.0,0.14,SYNTHETIC
+2026-11-01,Midlands,Chilled & Dairy,18660.0,0.14,SYNTHETIC
+2026-12-01,Midlands,Chilled & Dairy,18930.0,0.14,SYNTHETIC
+2026-01-01,Midlands,Fresh Meat & Poultry,13640.0,0.165,SYNTHETIC
+2026-02-01,Midlands,Fresh Meat & Poultry,13670.0,0.165,SYNTHETIC
+2026-03-01,Midlands,Fresh Meat & Poultry,14460.0,0.165,SYNTHETIC
+2026-04-01,Midlands,Fresh Meat & Poultry,15710.0,0.165,SYNTHETIC
+2026-05-01,Midlands,Fresh Meat & Poultry,15910.0,0.165,SYNTHETIC
+2026-06-01,Midlands,Fresh Meat & Poultry,16310.0,0.165,SYNTHETIC
+2026-07-01,Midlands,Fresh Meat & Poultry,17990.0,0.165,SYNTHETIC
+2026-08-01,Midlands,Fresh Meat & Poultry,16260.0,0.165,SYNTHETIC
+2026-09-01,Midlands,Fresh Meat & Poultry,16100.0,0.165,SYNTHETIC
+2026-10-01,Midlands,Fresh Meat & Poultry,17440.0,0.165,SYNTHETIC
+2026-11-01,Midlands,Fresh Meat & Poultry,16380.0,0.165,SYNTHETIC
+2026-12-01,Midlands,Fresh Meat & Poultry,16620.0,0.165,SYNTHETIC
+2026-01-01,Midlands,Frozen Foods,11020.0,0.255,SYNTHETIC
+2026-02-01,Midlands,Frozen Foods,11050.0,0.255,SYNTHETIC
+2026-03-01,Midlands,Frozen Foods,11680.0,0.255,SYNTHETIC
+2026-04-01,Midlands,Frozen Foods,12690.0,0.255,SYNTHETIC
+2026-05-01,Midlands,Frozen Foods,12860.0,0.255,SYNTHETIC
+2026-06-01,Midlands,Frozen Foods,13180.0,0.255,SYNTHETIC
+2026-07-01,Midlands,Frozen Foods,14540.0,0.255,SYNTHETIC
+2026-08-01,Midlands,Frozen Foods,13140.0,0.255,SYNTHETIC
+2026-09-01,Midlands,Frozen Foods,13010.0,0.255,SYNTHETIC
+2026-10-01,Midlands,Frozen Foods,14090.0,0.255,SYNTHETIC
+2026-11-01,Midlands,Frozen Foods,13240.0,0.255,SYNTHETIC
+2026-12-01,Midlands,Frozen Foods,13430.0,0.255,SYNTHETIC
+2026-01-01,Midlands,Soft Drinks & Mixers,15100.0,0.26,SYNTHETIC
+2026-02-01,Midlands,Soft Drinks & Mixers,15130.0,0.26,SYNTHETIC
+2026-03-01,Midlands,Soft Drinks & Mixers,16010.0,0.26,SYNTHETIC
+2026-04-01,Midlands,Soft Drinks & Mixers,17390.0,0.26,SYNTHETIC
+2026-05-01,Midlands,Soft Drinks & Mixers,17610.0,0.26,SYNTHETIC
+2026-06-01,Midlands,Soft Drinks & Mixers,18060.0,0.26,SYNTHETIC
+2026-07-01,Midlands,Soft Drinks & Mixers,19920.0,0.26,SYNTHETIC
+2026-08-01,Midlands,Soft Drinks & Mixers,18000.0,0.26,SYNTHETIC
+2026-09-01,Midlands,Soft Drinks & Mixers,17820.0,0.26,SYNTHETIC
+2026-10-01,Midlands,Soft Drinks & Mixers,19310.0,0.26,SYNTHETIC
+2026-11-01,Midlands,Soft Drinks & Mixers,18140.0,0.26,SYNTHETIC
+2026-12-01,Midlands,Soft Drinks & Mixers,18400.0,0.26,SYNTHETIC
+2026-01-01,North East & Yorkshire,Ambient & Dry Goods,11120.0,0.215,SYNTHETIC
+2026-02-01,North East & Yorkshire,Ambient & Dry Goods,11150.0,0.215,SYNTHETIC
+2026-03-01,North East & Yorkshire,Ambient & Dry Goods,11790.0,0.215,SYNTHETIC
+2026-04-01,North East & Yorkshire,Ambient & Dry Goods,12810.0,0.215,SYNTHETIC
+2026-05-01,North East & Yorkshire,Ambient & Dry Goods,12970.0,0.215,SYNTHETIC
+2026-06-01,North East & Yorkshire,Ambient & Dry Goods,13300.0,0.215,SYNTHETIC
+2026-07-01,North East & Yorkshire,Ambient & Dry Goods,14670.0,0.215,SYNTHETIC
+2026-08-01,North East & Yorkshire,Ambient & Dry Goods,13260.0,0.215,SYNTHETIC
+2026-09-01,North East & Yorkshire,Ambient & Dry Goods,13130.0,0.215,SYNTHETIC
+2026-10-01,North East & Yorkshire,Ambient & Dry Goods,14220.0,0.215,SYNTHETIC
+2026-11-01,North East & Yorkshire,Ambient & Dry Goods,13360.0,0.215,SYNTHETIC
+2026-12-01,North East & Yorkshire,Ambient & Dry Goods,13550.0,0.215,SYNTHETIC
+2026-01-01,North East & Yorkshire,"Beers, Wines & Spirits",20900.0,0.175,SYNTHETIC
+2026-02-01,North East & Yorkshire,"Beers, Wines & Spirits",20950.0,0.175,SYNTHETIC
+2026-03-01,North East & Yorkshire,"Beers, Wines & Spirits",22150.0,0.175,SYNTHETIC
+2026-04-01,North East & Yorkshire,"Beers, Wines & Spirits",24070.0,0.175,SYNTHETIC
+2026-05-01,North East & Yorkshire,"Beers, Wines & Spirits",24380.0,0.175,SYNTHETIC
+2026-06-01,North East & Yorkshire,"Beers, Wines & Spirits",24990.0,0.175,SYNTHETIC
+2026-07-01,North East & Yorkshire,"Beers, Wines & Spirits",27570.0,0.175,SYNTHETIC
+2026-08-01,North East & Yorkshire,"Beers, Wines & Spirits",24920.0,0.175,SYNTHETIC
+2026-09-01,North East & Yorkshire,"Beers, Wines & Spirits",24670.0,0.175,SYNTHETIC
+2026-10-01,North East & Yorkshire,"Beers, Wines & Spirits",26720.0,0.175,SYNTHETIC
+2026-11-01,North East & Yorkshire,"Beers, Wines & Spirits",25100.0,0.175,SYNTHETIC
+2026-12-01,North East & Yorkshire,"Beers, Wines & Spirits",25470.0,0.175,SYNTHETIC
+2026-01-01,North East & Yorkshire,Catering Supplies,2020.0,0.38,SYNTHETIC
+2026-02-01,North East & Yorkshire,Catering Supplies,2030.0,0.38,SYNTHETIC
+2026-03-01,North East & Yorkshire,Catering Supplies,2150.0,0.38,SYNTHETIC
+2026-04-01,North East & Yorkshire,Catering Supplies,2330.0,0.38,SYNTHETIC
+2026-05-01,North East & Yorkshire,Catering Supplies,2360.0,0.38,SYNTHETIC
+2026-06-01,North East & Yorkshire,Catering Supplies,2420.0,0.38,SYNTHETIC
+2026-07-01,North East & Yorkshire,Catering Supplies,2670.0,0.38,SYNTHETIC
+2026-08-01,North East & Yorkshire,Catering Supplies,2410.0,0.38,SYNTHETIC
+2026-09-01,North East & Yorkshire,Catering Supplies,2390.0,0.38,SYNTHETIC
+2026-10-01,North East & Yorkshire,Catering Supplies,2590.0,0.38,SYNTHETIC
+2026-11-01,North East & Yorkshire,Catering Supplies,2430.0,0.38,SYNTHETIC
+2026-12-01,North East & Yorkshire,Catering Supplies,2470.0,0.38,SYNTHETIC
+2026-01-01,North East & Yorkshire,Chilled & Dairy,10730.0,0.14,SYNTHETIC
+2026-02-01,North East & Yorkshire,Chilled & Dairy,10760.0,0.14,SYNTHETIC
+2026-03-01,North East & Yorkshire,Chilled & Dairy,11380.0,0.14,SYNTHETIC
+2026-04-01,North East & Yorkshire,Chilled & Dairy,12360.0,0.14,SYNTHETIC
+2026-05-01,North East & Yorkshire,Chilled & Dairy,12520.0,0.14,SYNTHETIC
+2026-06-01,North East & Yorkshire,Chilled & Dairy,12840.0,0.14,SYNTHETIC
+2026-07-01,North East & Yorkshire,Chilled & Dairy,14160.0,0.14,SYNTHETIC
+2026-08-01,North East & Yorkshire,Chilled & Dairy,12800.0,0.14,SYNTHETIC
+2026-09-01,North East & Yorkshire,Chilled & Dairy,12670.0,0.14,SYNTHETIC
+2026-10-01,North East & Yorkshire,Chilled & Dairy,13720.0,0.14,SYNTHETIC
+2026-11-01,North East & Yorkshire,Chilled & Dairy,12890.0,0.14,SYNTHETIC
+2026-12-01,North East & Yorkshire,Chilled & Dairy,13080.0,0.14,SYNTHETIC
+2026-01-01,North East & Yorkshire,Fresh Meat & Poultry,8680.0,0.165,SYNTHETIC
+2026-02-01,North East & Yorkshire,Fresh Meat & Poultry,8700.0,0.165,SYNTHETIC
+2026-03-01,North East & Yorkshire,Fresh Meat & Poultry,9200.0,0.165,SYNTHETIC
+2026-04-01,North East & Yorkshire,Fresh Meat & Poultry,9990.0,0.165,SYNTHETIC
+2026-05-01,North East & Yorkshire,Fresh Meat & Poultry,10120.0,0.165,SYNTHETIC
+2026-06-01,North East & Yorkshire,Fresh Meat & Poultry,10380.0,0.165,SYNTHETIC
+2026-07-01,North East & Yorkshire,Fresh Meat & Poultry,11440.0,0.165,SYNTHETIC
+2026-08-01,North East & Yorkshire,Fresh Meat & Poultry,10340.0,0.165,SYNTHETIC
+2026-09-01,North East & Yorkshire,Fresh Meat & Poultry,10240.0,0.165,SYNTHETIC
+2026-10-01,North East & Yorkshire,Fresh Meat & Poultry,11090.0,0.165,SYNTHETIC
+2026-11-01,North East & Yorkshire,Fresh Meat & Poultry,10420.0,0.165,SYNTHETIC
+2026-12-01,North East & Yorkshire,Fresh Meat & Poultry,10570.0,0.165,SYNTHETIC
+2026-01-01,North East & Yorkshire,Frozen Foods,7120.0,0.255,SYNTHETIC
+2026-02-01,North East & Yorkshire,Frozen Foods,7130.0,0.255,SYNTHETIC
+2026-03-01,North East & Yorkshire,Frozen Foods,7540.0,0.255,SYNTHETIC
+2026-04-01,North East & Yorkshire,Frozen Foods,8190.0,0.255,SYNTHETIC
+2026-05-01,North East & Yorkshire,Frozen Foods,8300.0,0.255,SYNTHETIC
+2026-06-01,North East & Yorkshire,Frozen Foods,8510.0,0.255,SYNTHETIC
+2026-07-01,North East & Yorkshire,Frozen Foods,9390.0,0.255,SYNTHETIC
+2026-08-01,North East & Yorkshire,Frozen Foods,8480.0,0.255,SYNTHETIC
+2026-09-01,North East & Yorkshire,Frozen Foods,8400.0,0.255,SYNTHETIC
+2026-10-01,North East & Yorkshire,Frozen Foods,9100.0,0.255,SYNTHETIC
+2026-11-01,North East & Yorkshire,Frozen Foods,8550.0,0.255,SYNTHETIC
+2026-12-01,North East & Yorkshire,Frozen Foods,8670.0,0.255,SYNTHETIC
+2026-01-01,North East & Yorkshire,Soft Drinks & Mixers,10770.0,0.26,SYNTHETIC
+2026-02-01,North East & Yorkshire,Soft Drinks & Mixers,10800.0,0.26,SYNTHETIC
+2026-03-01,North East & Yorkshire,Soft Drinks & Mixers,11420.0,0.26,SYNTHETIC
+2026-04-01,North East & Yorkshire,Soft Drinks & Mixers,12410.0,0.26,SYNTHETIC
+2026-05-01,North East & Yorkshire,Soft Drinks & Mixers,12570.0,0.26,SYNTHETIC
+2026-06-01,North East & Yorkshire,Soft Drinks & Mixers,12880.0,0.26,SYNTHETIC
+2026-07-01,North East & Yorkshire,Soft Drinks & Mixers,14210.0,0.26,SYNTHETIC
+2026-08-01,North East & Yorkshire,Soft Drinks & Mixers,12840.0,0.26,SYNTHETIC
+2026-09-01,North East & Yorkshire,Soft Drinks & Mixers,12710.0,0.26,SYNTHETIC
+2026-10-01,North East & Yorkshire,Soft Drinks & Mixers,13770.0,0.26,SYNTHETIC
+2026-11-01,North East & Yorkshire,Soft Drinks & Mixers,12940.0,0.26,SYNTHETIC
+2026-12-01,North East & Yorkshire,Soft Drinks & Mixers,13130.0,0.26,SYNTHETIC
+2026-01-01,North West,Ambient & Dry Goods,15580.0,0.215,SYNTHETIC
+2026-02-01,North West,Ambient & Dry Goods,15610.0,0.215,SYNTHETIC
+2026-03-01,North West,Ambient & Dry Goods,16510.0,0.215,SYNTHETIC
+2026-04-01,North West,Ambient & Dry Goods,17940.0,0.215,SYNTHETIC
+2026-05-01,North West,Ambient & Dry Goods,18170.0,0.215,SYNTHETIC
+2026-06-01,North West,Ambient & Dry Goods,18630.0,0.215,SYNTHETIC
+2026-07-01,North West,Ambient & Dry Goods,20550.0,0.215,SYNTHETIC
+2026-08-01,North West,Ambient & Dry Goods,18570.0,0.215,SYNTHETIC
+2026-09-01,North West,Ambient & Dry Goods,18380.0,0.215,SYNTHETIC
+2026-10-01,North West,Ambient & Dry Goods,19920.0,0.215,SYNTHETIC
+2026-11-01,North West,Ambient & Dry Goods,18710.0,0.215,SYNTHETIC
+2026-12-01,North West,Ambient & Dry Goods,18980.0,0.215,SYNTHETIC
+2026-01-01,North West,"Beers, Wines & Spirits",25810.0,0.175,SYNTHETIC
+2026-02-01,North West,"Beers, Wines & Spirits",25870.0,0.175,SYNTHETIC
+2026-03-01,North West,"Beers, Wines & Spirits",27360.0,0.175,SYNTHETIC
+2026-04-01,North West,"Beers, Wines & Spirits",29720.0,0.175,SYNTHETIC
+2026-05-01,North West,"Beers, Wines & Spirits",30110.0,0.175,SYNTHETIC
+2026-06-01,North West,"Beers, Wines & Spirits",30870.0,0.175,SYNTHETIC
+2026-07-01,North West,"Beers, Wines & Spirits",34050.0,0.175,SYNTHETIC
+2026-08-01,North West,"Beers, Wines & Spirits",30770.0,0.175,SYNTHETIC
+2026-09-01,North West,"Beers, Wines & Spirits",30460.0,0.175,SYNTHETIC
+2026-10-01,North West,"Beers, Wines & Spirits",33000.0,0.175,SYNTHETIC
+2026-11-01,North West,"Beers, Wines & Spirits",31010.0,0.175,SYNTHETIC
+2026-12-01,North West,"Beers, Wines & Spirits",31460.0,0.175,SYNTHETIC
+2026-01-01,North West,Catering Supplies,3890.0,0.38,SYNTHETIC
+2026-02-01,North West,Catering Supplies,3890.0,0.38,SYNTHETIC
+2026-03-01,North West,Catering Supplies,4120.0,0.38,SYNTHETIC
+2026-04-01,North West,Catering Supplies,4470.0,0.38,SYNTHETIC
+2026-05-01,North West,Catering Supplies,4530.0,0.38,SYNTHETIC
+2026-06-01,North West,Catering Supplies,4650.0,0.38,SYNTHETIC
+2026-07-01,North West,Catering Supplies,5130.0,0.38,SYNTHETIC
+2026-08-01,North West,Catering Supplies,4630.0,0.38,SYNTHETIC
+2026-09-01,North West,Catering Supplies,4590.0,0.38,SYNTHETIC
+2026-10-01,North West,Catering Supplies,4970.0,0.38,SYNTHETIC
+2026-11-01,North West,Catering Supplies,4670.0,0.38,SYNTHETIC
+2026-12-01,North West,Catering Supplies,4740.0,0.38,SYNTHETIC
+2026-01-01,North West,Chilled & Dairy,15090.0,0.14,SYNTHETIC
+2026-02-01,North West,Chilled & Dairy,15130.0,0.14,SYNTHETIC
+2026-03-01,North West,Chilled & Dairy,16000.0,0.14,SYNTHETIC
+2026-04-01,North West,Chilled & Dairy,17380.0,0.14,SYNTHETIC
+2026-05-01,North West,Chilled & Dairy,17610.0,0.14,SYNTHETIC
+2026-06-01,North West,Chilled & Dairy,18050.0,0.14,SYNTHETIC
+2026-07-01,North West,Chilled & Dairy,19910.0,0.14,SYNTHETIC
+2026-08-01,North West,Chilled & Dairy,17990.0,0.14,SYNTHETIC
+2026-09-01,North West,Chilled & Dairy,17810.0,0.14,SYNTHETIC
+2026-10-01,North West,Chilled & Dairy,19300.0,0.14,SYNTHETIC
+2026-11-01,North West,Chilled & Dairy,18130.0,0.14,SYNTHETIC
+2026-12-01,North West,Chilled & Dairy,18400.0,0.14,SYNTHETIC
+2026-01-01,North West,Fresh Meat & Poultry,13750.0,0.165,SYNTHETIC
+2026-02-01,North West,Fresh Meat & Poultry,13780.0,0.165,SYNTHETIC
+2026-03-01,North West,Fresh Meat & Poultry,14570.0,0.165,SYNTHETIC
+2026-04-01,North West,Fresh Meat & Poultry,15830.0,0.165,SYNTHETIC
+2026-05-01,North West,Fresh Meat & Poultry,16040.0,0.165,SYNTHETIC
+2026-06-01,North West,Fresh Meat & Poultry,16440.0,0.165,SYNTHETIC
+2026-07-01,North West,Fresh Meat & Poultry,18130.0,0.165,SYNTHETIC
+2026-08-01,North West,Fresh Meat & Poultry,16390.0,0.165,SYNTHETIC
+2026-09-01,North West,Fresh Meat & Poultry,16220.0,0.165,SYNTHETIC
+2026-10-01,North West,Fresh Meat & Poultry,17580.0,0.165,SYNTHETIC
+2026-11-01,North West,Fresh Meat & Poultry,16510.0,0.165,SYNTHETIC
+2026-12-01,North West,Fresh Meat & Poultry,16750.0,0.165,SYNTHETIC
+2026-01-01,North West,Frozen Foods,11240.0,0.255,SYNTHETIC
+2026-02-01,North West,Frozen Foods,11270.0,0.255,SYNTHETIC
+2026-03-01,North West,Frozen Foods,11920.0,0.255,SYNTHETIC
+2026-04-01,North West,Frozen Foods,12950.0,0.255,SYNTHETIC
+2026-05-01,North West,Frozen Foods,13120.0,0.255,SYNTHETIC
+2026-06-01,North West,Frozen Foods,13450.0,0.255,SYNTHETIC
+2026-07-01,North West,Frozen Foods,14830.0,0.255,SYNTHETIC
+2026-08-01,North West,Frozen Foods,13400.0,0.255,SYNTHETIC
+2026-09-01,North West,Frozen Foods,13270.0,0.255,SYNTHETIC
+2026-10-01,North West,Frozen Foods,14370.0,0.255,SYNTHETIC
+2026-11-01,North West,Frozen Foods,13510.0,0.255,SYNTHETIC
+2026-12-01,North West,Frozen Foods,13700.0,0.255,SYNTHETIC
+2026-01-01,North West,Soft Drinks & Mixers,12760.0,0.26,SYNTHETIC
+2026-02-01,North West,Soft Drinks & Mixers,12790.0,0.26,SYNTHETIC
+2026-03-01,North West,Soft Drinks & Mixers,13520.0,0.26,SYNTHETIC
+2026-04-01,North West,Soft Drinks & Mixers,14690.0,0.26,SYNTHETIC
+2026-05-01,North West,Soft Drinks & Mixers,14880.0,0.26,SYNTHETIC
+2026-06-01,North West,Soft Drinks & Mixers,15250.0,0.26,SYNTHETIC
+2026-07-01,North West,Soft Drinks & Mixers,16830.0,0.26,SYNTHETIC
+2026-08-01,North West,Soft Drinks & Mixers,15210.0,0.26,SYNTHETIC
+2026-09-01,North West,Soft Drinks & Mixers,15050.0,0.26,SYNTHETIC
+2026-10-01,North West,Soft Drinks & Mixers,16310.0,0.26,SYNTHETIC
+2026-11-01,North West,Soft Drinks & Mixers,15320.0,0.26,SYNTHETIC
+2026-12-01,North West,Soft Drinks & Mixers,15550.0,0.26,SYNTHETIC
+2026-01-01,Scotland & Wales,Ambient & Dry Goods,15090.0,0.215,SYNTHETIC
+2026-02-01,Scotland & Wales,Ambient & Dry Goods,15120.0,0.215,SYNTHETIC
+2026-03-01,Scotland & Wales,Ambient & Dry Goods,15990.0,0.215,SYNTHETIC
+2026-04-01,Scotland & Wales,Ambient & Dry Goods,17370.0,0.215,SYNTHETIC
+2026-05-01,Scotland & Wales,Ambient & Dry Goods,17600.0,0.215,SYNTHETIC
+2026-06-01,Scotland & Wales,Ambient & Dry Goods,18040.0,0.215,SYNTHETIC
+2026-07-01,Scotland & Wales,Ambient & Dry Goods,19900.0,0.215,SYNTHETIC
+2026-08-01,Scotland & Wales,Ambient & Dry Goods,17990.0,0.215,SYNTHETIC
+2026-09-01,Scotland & Wales,Ambient & Dry Goods,17810.0,0.215,SYNTHETIC
+2026-10-01,Scotland & Wales,Ambient & Dry Goods,19290.0,0.215,SYNTHETIC
+2026-11-01,Scotland & Wales,Ambient & Dry Goods,18120.0,0.215,SYNTHETIC
+2026-12-01,Scotland & Wales,Ambient & Dry Goods,18390.0,0.215,SYNTHETIC
+2026-01-01,Scotland & Wales,"Beers, Wines & Spirits",19450.0,0.175,SYNTHETIC
+2026-02-01,Scotland & Wales,"Beers, Wines & Spirits",19500.0,0.175,SYNTHETIC
+2026-03-01,Scotland & Wales,"Beers, Wines & Spirits",20620.0,0.175,SYNTHETIC
+2026-04-01,Scotland & Wales,"Beers, Wines & Spirits",22400.0,0.175,SYNTHETIC
+2026-05-01,Scotland & Wales,"Beers, Wines & Spirits",22700.0,0.175,SYNTHETIC
+2026-06-01,Scotland & Wales,"Beers, Wines & Spirits",23270.0,0.175,SYNTHETIC
+2026-07-01,Scotland & Wales,"Beers, Wines & Spirits",25660.0,0.175,SYNTHETIC
+2026-08-01,Scotland & Wales,"Beers, Wines & Spirits",23190.0,0.175,SYNTHETIC
+2026-09-01,Scotland & Wales,"Beers, Wines & Spirits",22960.0,0.175,SYNTHETIC
+2026-10-01,Scotland & Wales,"Beers, Wines & Spirits",24870.0,0.175,SYNTHETIC
+2026-11-01,Scotland & Wales,"Beers, Wines & Spirits",23370.0,0.175,SYNTHETIC
+2026-12-01,Scotland & Wales,"Beers, Wines & Spirits",23710.0,0.175,SYNTHETIC
+2026-01-01,Scotland & Wales,Catering Supplies,3380.0,0.38,SYNTHETIC
+2026-02-01,Scotland & Wales,Catering Supplies,3380.0,0.38,SYNTHETIC
+2026-03-01,Scotland & Wales,Catering Supplies,3580.0,0.38,SYNTHETIC
+2026-04-01,Scotland & Wales,Catering Supplies,3890.0,0.38,SYNTHETIC
+2026-05-01,Scotland & Wales,Catering Supplies,3940.0,0.38,SYNTHETIC
+2026-06-01,Scotland & Wales,Catering Supplies,4040.0,0.38,SYNTHETIC
+2026-07-01,Scotland & Wales,Catering Supplies,4450.0,0.38,SYNTHETIC
+2026-08-01,Scotland & Wales,Catering Supplies,4030.0,0.38,SYNTHETIC
+2026-09-01,Scotland & Wales,Catering Supplies,3990.0,0.38,SYNTHETIC
+2026-10-01,Scotland & Wales,Catering Supplies,4320.0,0.38,SYNTHETIC
+2026-11-01,Scotland & Wales,Catering Supplies,4060.0,0.38,SYNTHETIC
+2026-12-01,Scotland & Wales,Catering Supplies,4120.0,0.38,SYNTHETIC
+2026-01-01,Scotland & Wales,Chilled & Dairy,10560.0,0.14,SYNTHETIC
+2026-02-01,Scotland & Wales,Chilled & Dairy,10590.0,0.14,SYNTHETIC
+2026-03-01,Scotland & Wales,Chilled & Dairy,11200.0,0.14,SYNTHETIC
+2026-04-01,Scotland & Wales,Chilled & Dairy,12160.0,0.14,SYNTHETIC
+2026-05-01,Scotland & Wales,Chilled & Dairy,12320.0,0.14,SYNTHETIC
+2026-06-01,Scotland & Wales,Chilled & Dairy,12630.0,0.14,SYNTHETIC
+2026-07-01,Scotland & Wales,Chilled & Dairy,13930.0,0.14,SYNTHETIC
+2026-08-01,Scotland & Wales,Chilled & Dairy,12590.0,0.14,SYNTHETIC
+2026-09-01,Scotland & Wales,Chilled & Dairy,12470.0,0.14,SYNTHETIC
+2026-10-01,Scotland & Wales,Chilled & Dairy,13500.0,0.14,SYNTHETIC
+2026-11-01,Scotland & Wales,Chilled & Dairy,12690.0,0.14,SYNTHETIC
+2026-12-01,Scotland & Wales,Chilled & Dairy,12870.0,0.14,SYNTHETIC
+2026-01-01,Scotland & Wales,Fresh Meat & Poultry,9490.0,0.165,SYNTHETIC
+2026-02-01,Scotland & Wales,Fresh Meat & Poultry,9510.0,0.165,SYNTHETIC
+2026-03-01,Scotland & Wales,Fresh Meat & Poultry,10060.0,0.165,SYNTHETIC
+2026-04-01,Scotland & Wales,Fresh Meat & Poultry,10930.0,0.165,SYNTHETIC
+2026-05-01,Scotland & Wales,Fresh Meat & Poultry,11070.0,0.165,SYNTHETIC
+2026-06-01,Scotland & Wales,Fresh Meat & Poultry,11350.0,0.165,SYNTHETIC
+2026-07-01,Scotland & Wales,Fresh Meat & Poultry,12520.0,0.165,SYNTHETIC
+2026-08-01,Scotland & Wales,Fresh Meat & Poultry,11310.0,0.165,SYNTHETIC
+2026-09-01,Scotland & Wales,Fresh Meat & Poultry,11200.0,0.165,SYNTHETIC
+2026-10-01,Scotland & Wales,Fresh Meat & Poultry,12130.0,0.165,SYNTHETIC
+2026-11-01,Scotland & Wales,Fresh Meat & Poultry,11400.0,0.165,SYNTHETIC
+2026-12-01,Scotland & Wales,Fresh Meat & Poultry,11560.0,0.165,SYNTHETIC
+2026-01-01,Scotland & Wales,Frozen Foods,7440.0,0.255,SYNTHETIC
+2026-02-01,Scotland & Wales,Frozen Foods,7460.0,0.255,SYNTHETIC
+2026-03-01,Scotland & Wales,Frozen Foods,7890.0,0.255,SYNTHETIC
+2026-04-01,Scotland & Wales,Frozen Foods,8570.0,0.255,SYNTHETIC
+2026-05-01,Scotland & Wales,Frozen Foods,8680.0,0.255,SYNTHETIC
+2026-06-01,Scotland & Wales,Frozen Foods,8900.0,0.255,SYNTHETIC
+2026-07-01,Scotland & Wales,Frozen Foods,9820.0,0.255,SYNTHETIC
+2026-08-01,Scotland & Wales,Frozen Foods,8870.0,0.255,SYNTHETIC
+2026-09-01,Scotland & Wales,Frozen Foods,8780.0,0.255,SYNTHETIC
+2026-10-01,Scotland & Wales,Frozen Foods,9520.0,0.255,SYNTHETIC
+2026-11-01,Scotland & Wales,Frozen Foods,8940.0,0.255,SYNTHETIC
+2026-12-01,Scotland & Wales,Frozen Foods,9070.0,0.255,SYNTHETIC
+2026-01-01,Scotland & Wales,Soft Drinks & Mixers,10790.0,0.26,SYNTHETIC
+2026-02-01,Scotland & Wales,Soft Drinks & Mixers,10820.0,0.26,SYNTHETIC
+2026-03-01,Scotland & Wales,Soft Drinks & Mixers,11440.0,0.26,SYNTHETIC
+2026-04-01,Scotland & Wales,Soft Drinks & Mixers,12430.0,0.26,SYNTHETIC
+2026-05-01,Scotland & Wales,Soft Drinks & Mixers,12590.0,0.26,SYNTHETIC
+2026-06-01,Scotland & Wales,Soft Drinks & Mixers,12910.0,0.26,SYNTHETIC
+2026-07-01,Scotland & Wales,Soft Drinks & Mixers,14240.0,0.26,SYNTHETIC
+2026-08-01,Scotland & Wales,Soft Drinks & Mixers,12870.0,0.26,SYNTHETIC
+2026-09-01,Scotland & Wales,Soft Drinks & Mixers,12740.0,0.26,SYNTHETIC
+2026-10-01,Scotland & Wales,Soft Drinks & Mixers,13800.0,0.26,SYNTHETIC
+2026-11-01,Scotland & Wales,Soft Drinks & Mixers,12960.0,0.26,SYNTHETIC
+2026-12-01,Scotland & Wales,Soft Drinks & Mixers,13150.0,0.26,SYNTHETIC
+2026-01-01,South West,Ambient & Dry Goods,18830.0,0.215,SYNTHETIC
+2026-02-01,South West,Ambient & Dry Goods,18880.0,0.215,SYNTHETIC
+2026-03-01,South West,Ambient & Dry Goods,19960.0,0.215,SYNTHETIC
+2026-04-01,South West,Ambient & Dry Goods,21690.0,0.215,SYNTHETIC
+2026-05-01,South West,Ambient & Dry Goods,21970.0,0.215,SYNTHETIC
+2026-06-01,South West,Ambient & Dry Goods,22520.0,0.215,SYNTHETIC
+2026-07-01,South West,Ambient & Dry Goods,24840.0,0.215,SYNTHETIC
+2026-08-01,South West,Ambient & Dry Goods,22450.0,0.215,SYNTHETIC
+2026-09-01,South West,Ambient & Dry Goods,22230.0,0.215,SYNTHETIC
+2026-10-01,South West,Ambient & Dry Goods,24080.0,0.215,SYNTHETIC
+2026-11-01,South West,Ambient & Dry Goods,22620.0,0.215,SYNTHETIC
+2026-12-01,South West,Ambient & Dry Goods,22950.0,0.215,SYNTHETIC
+2026-01-01,South West,"Beers, Wines & Spirits",21170.0,0.175,SYNTHETIC
+2026-02-01,South West,"Beers, Wines & Spirits",21220.0,0.175,SYNTHETIC
+2026-03-01,South West,"Beers, Wines & Spirits",22450.0,0.175,SYNTHETIC
+2026-04-01,South West,"Beers, Wines & Spirits",24380.0,0.175,SYNTHETIC
+2026-05-01,South West,"Beers, Wines & Spirits",24700.0,0.175,SYNTHETIC
+2026-06-01,South West,"Beers, Wines & Spirits",25320.0,0.175,SYNTHETIC
+2026-07-01,South West,"Beers, Wines & Spirits",27930.0,0.175,SYNTHETIC
+2026-08-01,South West,"Beers, Wines & Spirits",25240.0,0.175,SYNTHETIC
+2026-09-01,South West,"Beers, Wines & Spirits",24990.0,0.175,SYNTHETIC
+2026-10-01,South West,"Beers, Wines & Spirits",27070.0,0.175,SYNTHETIC
+2026-11-01,South West,"Beers, Wines & Spirits",25440.0,0.175,SYNTHETIC
+2026-12-01,South West,"Beers, Wines & Spirits",25810.0,0.175,SYNTHETIC
+2026-01-01,South West,Catering Supplies,2260.0,0.38,SYNTHETIC
+2026-02-01,South West,Catering Supplies,2260.0,0.38,SYNTHETIC
+2026-03-01,South West,Catering Supplies,2400.0,0.38,SYNTHETIC
+2026-04-01,South West,Catering Supplies,2600.0,0.38,SYNTHETIC
+2026-05-01,South West,Catering Supplies,2640.0,0.38,SYNTHETIC
+2026-06-01,South West,Catering Supplies,2700.0,0.38,SYNTHETIC
+2026-07-01,South West,Catering Supplies,2980.0,0.38,SYNTHETIC
+2026-08-01,South West,Catering Supplies,2690.0,0.38,SYNTHETIC
+2026-09-01,South West,Catering Supplies,2670.0,0.38,SYNTHETIC
+2026-10-01,South West,Catering Supplies,2890.0,0.38,SYNTHETIC
+2026-11-01,South West,Catering Supplies,2710.0,0.38,SYNTHETIC
+2026-12-01,South West,Catering Supplies,2750.0,0.38,SYNTHETIC
+2026-01-01,South West,Chilled & Dairy,13150.0,0.14,SYNTHETIC
+2026-02-01,South West,Chilled & Dairy,13180.0,0.14,SYNTHETIC
+2026-03-01,South West,Chilled & Dairy,13940.0,0.14,SYNTHETIC
+2026-04-01,South West,Chilled & Dairy,15150.0,0.14,SYNTHETIC
+2026-05-01,South West,Chilled & Dairy,15350.0,0.14,SYNTHETIC
+2026-06-01,South West,Chilled & Dairy,15730.0,0.14,SYNTHETIC
+2026-07-01,South West,Chilled & Dairy,17350.0,0.14,SYNTHETIC
+2026-08-01,South West,Chilled & Dairy,15680.0,0.14,SYNTHETIC
+2026-09-01,South West,Chilled & Dairy,15520.0,0.14,SYNTHETIC
+2026-10-01,South West,Chilled & Dairy,16820.0,0.14,SYNTHETIC
+2026-11-01,South West,Chilled & Dairy,15800.0,0.14,SYNTHETIC
+2026-12-01,South West,Chilled & Dairy,16030.0,0.14,SYNTHETIC
+2026-01-01,South West,Fresh Meat & Poultry,11040.0,0.165,SYNTHETIC
+2026-02-01,South West,Fresh Meat & Poultry,11070.0,0.165,SYNTHETIC
+2026-03-01,South West,Fresh Meat & Poultry,11700.0,0.165,SYNTHETIC
+2026-04-01,South West,Fresh Meat & Poultry,12710.0,0.165,SYNTHETIC
+2026-05-01,South West,Fresh Meat & Poultry,12880.0,0.165,SYNTHETIC
+2026-06-01,South West,Fresh Meat & Poultry,13200.0,0.165,SYNTHETIC
+2026-07-01,South West,Fresh Meat & Poultry,14570.0,0.165,SYNTHETIC
+2026-08-01,South West,Fresh Meat & Poultry,13160.0,0.165,SYNTHETIC
+2026-09-01,South West,Fresh Meat & Poultry,13030.0,0.165,SYNTHETIC
+2026-10-01,South West,Fresh Meat & Poultry,14120.0,0.165,SYNTHETIC
+2026-11-01,South West,Fresh Meat & Poultry,13260.0,0.165,SYNTHETIC
+2026-12-01,South West,Fresh Meat & Poultry,13460.0,0.165,SYNTHETIC
+2026-01-01,South West,Frozen Foods,5780.0,0.255,SYNTHETIC
+2026-02-01,South West,Frozen Foods,5790.0,0.255,SYNTHETIC
+2026-03-01,South West,Frozen Foods,6130.0,0.255,SYNTHETIC
+2026-04-01,South West,Frozen Foods,6660.0,0.255,SYNTHETIC
+2026-05-01,South West,Frozen Foods,6740.0,0.255,SYNTHETIC
+2026-06-01,South West,Frozen Foods,6910.0,0.255,SYNTHETIC
+2026-07-01,South West,Frozen Foods,7630.0,0.255,SYNTHETIC
+2026-08-01,South West,Frozen Foods,6890.0,0.255,SYNTHETIC
+2026-09-01,South West,Frozen Foods,6820.0,0.255,SYNTHETIC
+2026-10-01,South West,Frozen Foods,7390.0,0.255,SYNTHETIC
+2026-11-01,South West,Frozen Foods,6940.0,0.255,SYNTHETIC
+2026-12-01,South West,Frozen Foods,7050.0,0.255,SYNTHETIC
+2026-01-01,South West,Soft Drinks & Mixers,11270.0,0.26,SYNTHETIC
+2026-02-01,South West,Soft Drinks & Mixers,11300.0,0.26,SYNTHETIC
+2026-03-01,South West,Soft Drinks & Mixers,11950.0,0.26,SYNTHETIC
+2026-04-01,South West,Soft Drinks & Mixers,12980.0,0.26,SYNTHETIC
+2026-05-01,South West,Soft Drinks & Mixers,13150.0,0.26,SYNTHETIC
+2026-06-01,South West,Soft Drinks & Mixers,13480.0,0.26,SYNTHETIC
+2026-07-01,South West,Soft Drinks & Mixers,14870.0,0.26,SYNTHETIC
+2026-08-01,South West,Soft Drinks & Mixers,13440.0,0.26,SYNTHETIC
+2026-09-01,South West,Soft Drinks & Mixers,13310.0,0.26,SYNTHETIC
+2026-10-01,South West,Soft Drinks & Mixers,14420.0,0.26,SYNTHETIC
+2026-11-01,South West,Soft Drinks & Mixers,13540.0,0.26,SYNTHETIC
+2026-12-01,South West,Soft Drinks & Mixers,13740.0,0.26,SYNTHETIC

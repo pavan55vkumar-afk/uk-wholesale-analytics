@@ -1,144 +1,104 @@
 # UK Wholesale Sales & Commercial Performance Analytics
 
-**Thames & Shire Wholesale Ltd** — *Independent Portfolio Project*
+**Sales grew by £798k, but only £53k of that became profit. Where did the rest go, and what should the business do about it?**
 
-An end-to-end commercial analytics platform modelled around a fictional UK national food & drinks wholesaler supplying **restaurants, hotels, pubs & bars, and retail stores** (mirroring commercial challenges faced by **Booker Group**).
+This project answers that question for Thames & Shire Wholesale, a fictional UK food and drinks wholesaler that supplies restaurants, hotels, pubs and shops.
 
-> **Synthetic Data Notice:** All company names, transactions, unit costs, gross margins, sales targets, promotional campaigns, pricing histories, and CRM pipeline opportunities are **100% SYNTHETIC**, generated programmatically for demonstration in an independent analytics portfolio project.
+[![Dashboard page 1: sold £798K more, kept only £53K of it as profit](docs/images/1_the_problem.png)](docs/images/1_the_problem.png)
 
----
+The Tableau workbook tells it as one story in five pages:
 
-## Tech Stack
+| Page | Question it answers |
+|---|---|
+| [1 The problem](docs/images/1_the_problem.png) | Where did the money from £798k of extra sales go? |
+| [2 Customers](docs/images/2_customers.png) | Who should we ring, and whose terms should we look at again? |
+| [3 Sales pipeline](docs/images/3_sales_pipeline.png) | Why do we lose deals, and does discounting win them? |
+| [4 Pricing and promotions](docs/images/4_pricing_and_promotions.png) | Which prices and promotions are costing us profit? |
+| [5 The plan](docs/images/5_the_plan.png) | What is each fix worth, who owns it, and what do the next 12 weeks look like? |
 
-`Python 3` · `Pandas` · `NumPy` · `SQL (SQLite Star Schema)` · `Tableau` · `Excel (.xlsx OpenXML)` · `Power Query (M)` · `Plotly` · `Matplotlib` · `GitHub Actions`
+## Why the question matters now
 
----
+- Food businesses keep very little of what they sell. IGD, a UK food industry body, worked through a sample £20.24 shopping basket and found about [29p of profit across the whole chain](https://www.igd.com/articles/thin-margins-are-a-warning-sign-for-a-food-system-under-strain/72868), roughly 1.5% (published April 2026, using January 2025 conditions).
+- Wholesalers sit between suppliers and caterers. In the year to November 2026, prices rose [3.6% in restaurants and hotels but 1.5% for food and non-alcoholic drinks](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026) (ONS, consumer prices).
 
-## Key Project Highlights
+These are background only. They were not used to create the data.
 
-- **£4.04M 2026 YTD Revenue** (+36.4% YoY vs £2.96M FY2025; 99.4% target attainment) across **31,960 validated invoice lines**, **9,132 orders**, **180 accounts**, **80 SKUs**, and **6 UK regions**.
-- **Automated Python ETL & Weekly Excel Report** (`src/etl_pipeline.py`) that ingests 103 weekly CSV batches, strips 270 duplicates, imputes 217 missing values (0 remaining), corrects 221 line-revenue formula mismatches (£6,543.21), flags unusual transactions across 5 anomaly rules, exports 12 Tableau-ready CSVs, and builds a formatted 7-tab `.xlsx` executive workbook with live formulas.
-- **SQL Analytical Star Schema** (`sql/01_schema.sql` – `05_pricing_margin.sql`) powering Executive KPIs, Customer Profitability/Retention/Cross-Sell, Sales Pipeline, and Pricing/Margin analyses — automatically verified against SQLite (`data/processed/uk_wholesale.db`).
-- **4 Interactive Dashboards + Forecasting + Data Quality Audit** — delivered as both an **offline interactive Plotly HTML suite** (`dashboards/index.html`) and a **Tableau Desktop/Public build kit** (`docs/TABLEAU_BUILD_GUIDE.md` + `data/exports/tableau/`).
-- **Sales Forecasting & Backtesting** (`src/forecasting.py`) comparing 3 time-series models on a 12-week held-out window (**Ridge Harmonic Regression** selected: **10.39% MAPE / 11.29% WAPE**, forecasting **£1.03M** over the next 12 weeks).
-- **Power Query (M) Scripts** (`power_query/`) replicating the ETL and KPI joins directly inside Excel or Power BI.
+## What the analysis found
 
----
+1 January to 20 December 2026, compared with the same dates in 2025. This table is written by the code, so it always matches the data.
 
-## Architecture
+<!-- results:start -->
+| Question | Answer from the data |
+|---|---|
+| Are we growing? | Revenue is up 9.9% to £8.89m, 104% of target. Gross profit is up only 3.0%. |
+| Why the gap? | Margin fell 136 basis points. Supplier cost rises cost £343k and deeper discounts £67k, against £347k from list price rises. |
+| Do promotions pay? | 2 of 14 clearly did. The two 2026 drinks promotions lost £61k. |
+| Where is discount leaking? | 96% of over-authority discounts come from one salesperson. |
+| What should prices do? | Raise 34 products by up to 5%, worth £108k to £138k a year depending on how volume reacts. |
+| Can we trust the data? | 214,797 raw rows cleaned to 212,889. The pipeline caught 5,070 of 5,081 deliberately planted faults. |
+| What comes next? | £1.87m in the next 12 weeks. Test error 8.9%, against 13.1% for repeating last year. |
+<!-- results:end -->
+
+Read the [executive report](reports/executive_report.md) for the explanations and recommended actions.
+
+## What is in the project
+
+| Part | What it does | Where |
+|---|---|---|
+| Tableau | Five pages that go from the problem to the plan, each ending in actions. Click a region or category on page 1 to filter it | [`tableau/`](tableau) |
+| Python and pandas | Imports weekly files, removes duplicates, repairs gaps, checks revenue, works out profit and flags unusual lines | [`pipeline.py`](src/wholesale/pipeline.py) |
+| SQL | Star schema and 23 result tables. Each metric is defined once and used everywhere | [`sql/`](sql) |
+| Excel | Weekly report with live formulas. Change the yellow week cell and every figure updates | [`reports/weekly/`](reports/weekly) |
+| Power Query | The same cleaning rules rebuilt in M, with a query that compares its totals with Python. Not yet run in Excel | [`power_query/`](power_query) |
+| Forecast | Five methods compared, then tested once on 12 weeks they had not seen | [`forecast.py`](src/wholesale/forecast.py) |
+| Tests | 24 checks, run on every push to main | [`tests/`](tests) |
+
+## How it fits together
 
 ```mermaid
 flowchart LR
-    A["Raw Weekly CSVs\n(103 batches + DQ issues)"] --> B["Python ETL Pipeline\n(src/etl_pipeline.py)"]
-    B --> C["SQLite Star Schema\n(sql/01–05*.sql)"]
-    B --> D["Tableau-Ready CSVs\n(data/exports/tableau/)"]
-    B --> E["Weekly Excel Report\n(7-tab .xlsx w/ formulas)"]
-    B --> F["Forecasting Module\n(src/forecasting.py)"]
-    C --> G["Interactive HTML Suite\n(dashboards/index.html)"]
-    F --> D
-    F --> G
-    A --> H["Power Query M\n(Excel / Power BI)"]
+    A[155 weekly sales files] --> B[Python pipeline]
+    M[Customers, prices, targets, CRM] --> B
+    B --> C[(SQLite star schema)]
+    B --> Q[Quarantine and review list]
+    C --> D[SQL result tables]
+    D --> E[Tableau workbook]
+    D --> F[Weekly Excel report]
+    D --> G[Executive report]
+    B --> H[Forecast] --> E & G
+    A --> P[Power Query version] --> R[Check against Python totals]
 ```
 
----
+## Run it
 
-## Dashboard Previews
-
-### 1. Executive Sales Performance
-![Monthly Revenue vs Target and Gross Margin](reports/figures/01_executive_revenue_trend.png)
-
-### 2. Pricing & Category Margin Erosion
-![Category Margin Shift 2025 vs 2026](reports/figures/02_category_margin_erosion.png)
-
-### 3. B2B Sales Pipeline & Lost Reasons
-![Sales Pipeline Overview](reports/figures/03_sales_pipeline.png)
-
-### 4. Weekly Sales Forecast & Backtest
-![Weekly Sales Forecast](reports/figures/04_sales_forecast.png)
-
-*(Open [`dashboards/index.html`](dashboards/index.html) locally in any browser for the full interactive 6-tab suite — works 100% offline!)*
-
----
-
-## Dashboards Covered
-
-| Dashboard | Metrics & Analyses Included |
-| :--- | :--- |
-| **1. Executive Sales Performance** | Total revenue, gross profit, gross margin %, MoM growth, YoY growth, revenue vs target & attainment %, AOV, top categories, regional performance, customer segment mix (with interactive period filter) |
-| **2. Customer Profitability** | Highest revenue accounts, most profitable accounts, low-margin watchlist ("margin drainers"), purchase frequency distribution, inactive 60d+/90d+ customers, quarterly cohort retention heatmap, annual retention (90.3%), Segment × Category cross-sell penetration matrix |
-| **3. Sales Pipeline** | New business opportunities, overall & segment conversion rate (42.8%), expected revenue (£2.03M), weighted pipeline value (£946.7k), lost opportunities & reasons, sales rep performance leaderboard |
-| **4. Pricing & Margin Analysis** | Product-level margins (80 SKUs), supplier cost inflation vs list price increases, discount band impact, promo vs baseline margin, YoY margin erosion waterfall bridge (-182 bps), 52 actionable SKU pricing recommendations (£81.5k est. annual GP uplift) |
-| **5. Forecasting (Bonus)** | 3-model comparison (Seasonal Naive, Damped Trend Decomp, Ridge Harmonic Regression) evaluated with MAE, RMSE, MAPE, WAPE & Bias % on a 12-week holdout + 12-week forward forecast with 80%/95% prediction intervals |
-| **6. Data Quality & ETL Audit** | Deduplication log, missing-value imputation audit, revenue formula validation, multi-rule anomaly breakdown, flagged transaction sample |
-
----
-
-## Repository Structure
-
-```text
-uk-wholesale-analytics/
-├── .github/workflows/ci.yml        # Automated GitHub Actions pipeline verification
-├── dashboards/
-│   ├── index.html                  # Offline interactive 6-tab Plotly dashboard suite
-│   └── assets/plotly.min.js        # Local Plotly bundle for zero-CDN viewing
-├── data/
-│   ├── raw/                        # Master dims + 103 weekly CSVs (with injected DQ issues)
-│   ├── processed/                  # Cleaned tables, SQLite DB, forecast & audit outputs
-│   └── exports/
-│       ├── excel/Thames_Shire_Weekly_Sales_Report.xlsx
-│       └── tableau/                # 12 clean star-schema CSVs ready for Tableau
-├── docs/
-│   └── TABLEAU_BUILD_GUIDE.md      # Relationships, calculated fields & wireframe guide
-├── power_query/
-│   ├── clean_weekly_sales.pq       # Power Query M ingestion & cleaning script
-│   ├── merge_targets_and_kpis.pq   # Monthly actuals vs targets merge query
-│   └── README.md
-├── reports/
-│   ├── EXECUTIVE_SALES_REPORT.md   # Commercial KPI commentary & action plan
-│   └── figures/                    # Static high-res charts embedded in README
-├── sql/
-│   ├── 01_schema.sql               # Star-schema DDL
-│   ├── 02_executive_kpis.sql
-│   ├── 03_customer_profitability.sql
-│   ├── 04_pipeline_analysis.sql
-│   └── 05_pricing_margin.sql
-└── src/
-    ├── generate_synthetic_data.py  # Generates all clearly labelled synthetic data
-    ├── xlsx_writer.py              # Zero-dependency formatted OpenXML .xlsx writer
-    ├── etl_pipeline.py             # Weekly batch ETL, validation, anomaly flagging & Excel report
-    ├── build_db_and_verify_sql.py  # Builds SQLite warehouse & executes every SQL query
-    ├── forecasting.py              # 3-model time-series benchmark & 12-week forecast
-    ├── build_dashboards.py         # Builds offline interactive HTML dashboard suite
-    └── generate_readme_charts.py   # Exports static PNG figures for GitHub
-```
-
----
-
-## Reproduce Locally
+Python 3.13 is the version tested.
 
 ```bash
-pip install pandas numpy matplotlib plotly
-
-python3 src/generate_synthetic_data.py
-python3 src/etl_pipeline.py
-python3 src/build_db_and_verify_sql.py
-python3 src/forecasting.py
-python3 src/build_dashboards.py
-python3 src/generate_readme_charts.py
+pip install -r requirements.txt
+python run.py                     # clean, analyse and rebuild every output (about a minute)
+python run.py --week 2026-12-07   # weekly Excel report as it would have looked on that date
+python -m pytest                  # run the checks
 ```
 
-Then open:
-- **Interactive Dashboards:** `dashboards/index.html`
-- **Weekly Excel Report:** `data/exports/excel/Thames_Shire_Weekly_Sales_Report.xlsx`
-- **Executive Commentary:** `reports/EXECUTIVE_SALES_REPORT.md`
-- **Tableau Build Guide:** `docs/TABLEAU_BUILD_GUIDE.md`
+Open `tableau/UK_Wholesale_Commercial_Performance.twbx` in Tableau Public or Tableau Desktop. It was checked in the current Tableau Public app on a Mac; older versions are untested. The data is packed inside.
 
----
+## Choices worth explaining
 
+- **Fair comparisons.** Growth compares the same dates in both years. December's target is scaled to the days elapsed, following the shape of last December's sales.
+- **Repair from evidence, never from averages.** A missing cost comes from the price list on that date. A missing discount is solved from the invoice total. Rows that cannot be repaired are set aside and counted.
+- **Flag, don't delete.** Unusual lines stay in reported revenue and go on a review list. Likely keying errors are left out of the pricing analysis only.
+- **Profit bridge that adds up.** The gap between two years splits into volume, mix, list price, discount and supplier cost, with nothing left over.
+- **Promotions judged against what would have happened anyway.** Each is compared with the weeks before it and with other categories over the same weeks, with a range to show the uncertainty.
+- **Pipeline weighted by our own win rates**, instead of the CRM's default percentages.
+- **Forecast tested honestly.** The model was chosen on earlier weeks and scored once on the last 12. Another method, Holt-Winters, turned out slightly better on those 12 weeks. I kept the original choice, because switching after seeing the answer would make the test meaningless.
 
-> **UK Wholesale Sales & Commercial Performance Analytics** *(Independent Portfolio Project)*  
-> *Python, Pandas, SQL, Tableau, Excel, Power Query*
-> - Developed an interactive commercial dashboard suite (Tableau-ready star schema & Plotly) analysing revenue, gross profit, customer profitability, pipeline health, product pricing, and sales trends across 31,960+ validated wholesale transactions.
-> - Automated weekly CSV ingestion, deduplication, missing-value imputation, revenue formula validation, anomaly flagging, and recurring 7-tab Excel reporting using Python, Pandas, and Power Query (M).
-> - Investigated pricing, discounting, and supplier cost inflation to explain -182 bps YoY margin erosion, identifying 52 SKU-level pricing interventions (~£81.5k est. annual GP uplift) and 52 cross-sell whitespace accounts.
-> - Built and backtested a 12-week weekly revenue forecasting pipeline (10.4% MAPE) and produced an executive sales report with KPI commentary, variance explanations, and prioritized commercial recommendations.
+## About the data
+
+This is an independent portfolio project using **synthetic data prepared using AI**. It is not connected to any real company.
+
+- The findings show how the analysis works. They are not facts about a real wholesaler.
+- The files include deliberate errors, listed in `data/reference/`, so the cleaning can be scored. Real files would probably be harder.
+- Gross profit leaves out delivery, wages and overheads.
+- The price recommendations assume how customers react. A real business should trial them first.
+
+More detail: [data dictionary](docs/data_dictionary.md) · [methods and decisions](docs/methods.md) · [Power Query guide](docs/power_query_guide.md)

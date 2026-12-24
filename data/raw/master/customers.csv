@@ -1,0 +1,446 @@
+customer_id,customer_name,segment,sub_segment,region,town,sales_rep_id,account_tier,onboarded_date,contract_discount_pct,origin,data_source
+C0001,"Hazel Brasserie, Preston",Restaurants,Fine dining,North West,Preston,REP-05,Gold,2018-07-25,0.072,Existing,SYNTHETIC
+C0002,"Ashdown Food Hall, Coventry",Retail Stores,Forecourt,Midlands,Coventry,REP-04,Gold,2019-10-12,0.048,Existing,SYNTHETIC
+C0003,"Gorse Alehouse, Leeds",Pubs & Bars,Gastropub,North East & Yorkshire,Leeds,REP-07,Gold,2020-02-17,0.067,Existing,SYNTHETIC
+C0004,"Clover Food Hall, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Platinum,2023-01-30,0.088,Existing,SYNTHETIC
+C0005,"Amber Food Hall, Liverpool",Retail Stores,Specialist grocer,North West,Liverpool,REP-06,Bronze,2019-10-06,0.0,Existing,SYNTHETIC
+C0006,"Willow Taproom, Nottingham",Pubs & Bars,Free house,Midlands,Nottingham,REP-03,Silver,2023-06-25,0.051,Existing,SYNTHETIC
+C0007,"Tansy Grill, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-04,Bronze,2019-02-05,0.008,Existing,SYNTHETIC
+C0008,"Elder Dining Room, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-04,Bronze,2018-05-15,0.001,Existing,SYNTHETIC
+C0009,"Sorrel Arms, Birmingham",Pubs & Bars,Gastropub,Midlands,Birmingham,REP-04,Silver,2018-02-26,0.023,Existing,SYNTHETIC
+C0010,"Dovecote Food Hall, Edinburgh",Retail Stores,Specialist grocer,Scotland & Wales,Edinburgh,REP-08,Platinum,2022-12-03,0.079,Existing,SYNTHETIC
+C0011,"Birch Brasserie, Cardiff",Restaurants,Fine dining,Scotland & Wales,Cardiff,REP-08,Bronze,2017-01-18,0.005,Existing,SYNTHETIC
+C0012,"Orchard Pantry, Derby",Retail Stores,Forecourt,Midlands,Derby,REP-03,Silver,2019-07-22,0.025,Existing,SYNTHETIC
+C0013,"Bramble Pantry, Bath",Retail Stores,Convenience store,South West,Bath,REP-10,Gold,2021-11-19,0.076,Existing,SYNTHETIC
+C0014,"Willow Park Hotel, Sheffield",Hotels,Independent hotel,North East & Yorkshire,Sheffield,REP-07,Silver,2017-03-03,0.05,Existing,SYNTHETIC
+C0015,"Linden Table, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Bronze,2016-11-01,0.014,Existing,SYNTHETIC
+C0016,"Dovecote Arms, Hull",Pubs & Bars,Managed pub group,North East & Yorkshire,Hull,REP-07,Bronze,2020-12-30,0.048,Existing,SYNTHETIC
+C0017,"Amber Tavern, Edinburgh",Pubs & Bars,Gastropub,Scotland & Wales,Edinburgh,REP-08,Gold,2016-11-22,0.057,Existing,SYNTHETIC
+C0018,"Ember Alehouse, Birmingham",Pubs & Bars,Gastropub,Midlands,Birmingham,REP-04,Bronze,2021-04-11,0.017,Existing,SYNTHETIC
+C0019,"Linden House Hotel, Exeter",Hotels,Hotel group,South West,Exeter,REP-10,Silver,2020-03-23,0.051,Existing,SYNTHETIC
+C0020,"Kestrel Grill, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-01,Silver,2022-12-17,0.033,Existing,SYNTHETIC
+C0021,"Ember Pantry, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Silver,2023-05-14,0.031,Existing,SYNTHETIC
+C0022,"Saffron Mini Market, Sheffield",Retail Stores,Convenience store,North East & Yorkshire,Sheffield,REP-07,Bronze,2018-01-09,0.022,Existing,SYNTHETIC
+C0023,"Clover Court Hotel, Edinburgh",Hotels,Independent hotel,Scotland & Wales,Edinburgh,REP-08,Bronze,2018-07-05,0.011,Existing,SYNTHETIC
+C0024,"Barley Pantry, Guildford",Retail Stores,Forecourt,London & South East,Guildford,REP-02,Gold,2022-09-21,0.076,Existing,SYNTHETIC
+C0025,"Marlow Brasserie, Glasgow",Restaurants,Casual dining,Scotland & Wales,Glasgow,REP-08,Bronze,2020-09-19,0.024,Existing,SYNTHETIC
+C0026,"Umber Mini Market, Reading",Retail Stores,Forecourt,London & South East,Reading,REP-02,Gold,2023-10-26,0.055,Existing,SYNTHETIC
+C0027,"Gorse Taproom, Liverpool",Pubs & Bars,Gastropub,North West,Liverpool,REP-05,Silver,2019-12-16,0.052,Existing,SYNTHETIC
+C0028,"Nettle Convenience, Sheffield",Retail Stores,Forecourt,North East & Yorkshire,Sheffield,REP-07,Silver,2019-05-22,0.037,Existing,SYNTHETIC
+C0029,"Tansy Pantry, Maidstone",Retail Stores,Convenience store,London & South East,Maidstone,REP-01,Silver,2019-01-29,0.053,Existing,SYNTHETIC
+C0030,"Brook Bistro, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Silver,2019-07-11,0.037,Existing,SYNTHETIC
+C0031,"Ashdown Alehouse, Reading",Pubs & Bars,Managed pub group,London & South East,Reading,REP-02,Silver,2023-10-31,0.095,Existing,SYNTHETIC
+C0032,"Brook Stores, York",Retail Stores,Convenience store,North East & Yorkshire,York,REP-07,Bronze,2020-05-23,0.022,Existing,SYNTHETIC
+C0033,"Oakfield Brasserie, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Silver,2016-12-02,0.03,Existing,SYNTHETIC
+C0034,"Juniper Taproom, Croydon",Pubs & Bars,Gastropub,London & South East,Croydon,REP-02,Bronze,2020-03-12,0.008,Existing,SYNTHETIC
+C0035,"Saffron Alehouse, Coventry",Pubs & Bars,Managed pub group,Midlands,Coventry,REP-04,Silver,2016-11-15,0.092,Existing,SYNTHETIC
+C0036,"Millrace House Hotel, Taunton",Hotels,Hotel group,South West,Taunton,REP-10,Bronze,2023-07-15,0.044,Existing,SYNTHETIC
+C0037,"Millrace Dining Room, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-02,Platinum,2021-04-08,0.111,Existing,SYNTHETIC
+C0038,"Ashdown House Hotel, Leeds",Hotels,Country house,North East & Yorkshire,Leeds,REP-07,Bronze,2017-04-26,0.017,Existing,SYNTHETIC
+C0039,"Pebble Inn, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-03,Gold,2020-09-22,0.052,Existing,SYNTHETIC
+C0040,"Birch Alehouse, Bristol",Pubs & Bars,Gastropub,South West,Bristol,REP-10,Silver,2021-08-02,0.036,Existing,SYNTHETIC
+C0041,"Brook Pantry, Edinburgh",Retail Stores,Specialist grocer,Scotland & Wales,Edinburgh,REP-08,Silver,2021-06-22,0.046,Existing,SYNTHETIC
+C0042,"Copper Court Hotel, Exeter",Hotels,Independent hotel,South West,Exeter,REP-10,Bronze,2022-11-13,0.024,Existing,SYNTHETIC
+C0043,"Amber Brasserie, Watford",Restaurants,Quick service,London & South East,Watford,REP-02,Bronze,2022-03-29,0.016,Existing,SYNTHETIC
+C0044,"Amber Grill, Bristol",Restaurants,Casual dining,South West,Bristol,REP-09,Silver,2020-06-20,0.041,Existing,SYNTHETIC
+C0045,"Dovecote Brasserie, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-02,Gold,2019-02-11,0.08,Existing,SYNTHETIC
+C0046,"Clover Table, Manchester",Restaurants,Casual dining,North West,Manchester,REP-05,Bronze,2018-03-31,0.019,Existing,SYNTHETIC
+C0047,"Larch Bistro, Newcastle",Restaurants,Quick service,North East & Yorkshire,Newcastle,REP-07,Silver,2017-08-19,0.039,Existing,SYNTHETIC
+C0048,"Foxglove Arms, Brighton",Pubs & Bars,Free house,London & South East,Brighton,REP-02,Bronze,2018-03-19,0.009,Existing,SYNTHETIC
+C0049,"Umber Stores, Derby",Retail Stores,Specialist grocer,Midlands,Derby,REP-04,Silver,2022-03-03,0.033,Existing,SYNTHETIC
+C0050,"Hazel Kitchen, York",Restaurants,Fine dining,North East & Yorkshire,York,REP-07,Gold,2022-04-13,0.08,Existing,SYNTHETIC
+C0051,"Tansy Tavern, York",Pubs & Bars,Gastropub,North East & Yorkshire,York,REP-07,Gold,2021-11-18,0.076,Existing,SYNTHETIC
+C0052,"Barley Inn, Sheffield",Pubs & Bars,Gastropub,North East & Yorkshire,Sheffield,REP-07,Platinum,2020-07-10,0.105,Existing,SYNTHETIC
+C0053,"Thistle Food Hall, Edinburgh",Retail Stores,Specialist grocer,Scotland & Wales,Edinburgh,REP-08,Bronze,2016-11-29,0.016,Existing,SYNTHETIC
+C0054,"Hazel House Hotel, Swansea",Hotels,Independent hotel,Scotland & Wales,Swansea,REP-08,Silver,2018-02-09,0.054,Existing,SYNTHETIC
+C0055,"Marlow Table, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Silver,2022-10-15,0.021,Existing,SYNTHETIC
+C0056,"Brook Alehouse, Exeter",Pubs & Bars,Managed pub group,South West,Exeter,REP-09,Bronze,2017-09-01,0.043,Existing,SYNTHETIC
+C0057,"Oakfield Alehouse, Liverpool",Pubs & Bars,Gastropub,North West,Liverpool,REP-05,Platinum,2016-02-21,0.113,Existing,SYNTHETIC
+C0058,"Dovecote Stores, Derby",Retail Stores,Convenience store,Midlands,Derby,REP-03,Silver,2019-05-01,0.039,Existing,SYNTHETIC
+C0059,"Amber Convenience, Hull",Retail Stores,Specialist grocer,North East & Yorkshire,Hull,REP-07,Silver,2019-05-23,0.047,Existing,SYNTHETIC
+C0060,"Meadow Park Hotel, Hull",Hotels,Independent hotel,North East & Yorkshire,Hull,REP-07,Bronze,2016-11-02,0.012,Existing,SYNTHETIC
+C0061,"Elder Brasserie, Watford",Restaurants,Quick service,London & South East,Watford,REP-02,Platinum,2020-01-05,0.087,Existing,SYNTHETIC
+C0062,"Rowan Bistro, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-01,Bronze,2016-03-21,0.019,Existing,SYNTHETIC
+C0063,"Cedar Lodge, Coventry",Hotels,Independent hotel,Midlands,Coventry,REP-04,Bronze,2023-05-11,0.011,Existing,SYNTHETIC
+C0064,"Clover Lodge, Nottingham",Hotels,Independent hotel,Midlands,Nottingham,REP-03,Bronze,2018-05-20,0.02,Existing,SYNTHETIC
+C0065,"Saffron Dining Room, Watford",Restaurants,Quick service,London & South East,Watford,REP-01,Bronze,2023-02-14,0.004,Existing,SYNTHETIC
+C0066,"Fallow Bistro, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-02,Bronze,2020-03-27,0.024,Existing,SYNTHETIC
+C0067,"Pebble Dining Room, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-01,Gold,2023-04-15,0.07,Existing,SYNTHETIC
+C0068,"Cedar Alehouse, Exeter",Pubs & Bars,Free house,South West,Exeter,REP-10,Gold,2023-05-30,0.05,Existing,SYNTHETIC
+C0069,"Elder Brasserie, Exeter",Restaurants,Quick service,South West,Exeter,REP-09,Bronze,2019-12-19,0.024,Existing,SYNTHETIC
+C0070,"Larch Dining Room, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-01,Silver,2017-07-11,0.045,Existing,SYNTHETIC
+C0071,"Foxglove Lodge, Exeter",Hotels,Independent hotel,South West,Exeter,REP-10,Bronze,2023-08-30,0.015,Existing,SYNTHETIC
+C0072,"Nettle Table, Chester",Restaurants,Quick service,North West,Chester,REP-05,Silver,2021-12-10,0.035,Existing,SYNTHETIC
+C0073,"Gorse Brasserie, Nottingham",Restaurants,Fine dining,Midlands,Nottingham,REP-03,Gold,2020-04-19,0.076,Existing,SYNTHETIC
+C0074,"Heron Alehouse, Liverpool",Pubs & Bars,Managed pub group,North West,Liverpool,REP-05,Silver,2021-07-27,0.061,Existing,SYNTHETIC
+C0075,"Barley Dining Room, Reading",Restaurants,Quick service,London & South East,Reading,REP-02,Gold,2019-08-25,0.046,Existing,SYNTHETIC
+C0076,"Ashdown Tavern, Croydon",Pubs & Bars,Managed pub group,London & South East,Croydon,REP-02,Silver,2019-12-31,0.071,Existing,SYNTHETIC
+C0077,"Larch Grill, Guildford",Restaurants,Casual dining,London & South East,Guildford,REP-01,Silver,2022-12-11,0.033,Existing,SYNTHETIC
+C0078,"Fallow Pantry, Bristol",Retail Stores,Forecourt,South West,Bristol,REP-09,Bronze,2023-03-08,0.014,Existing,SYNTHETIC
+C0079,"Dovecote Arms, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-04,Gold,2023-11-09,0.053,Existing,SYNTHETIC
+C0080,"Linden Grill, Liverpool",Restaurants,Fine dining,North West,Liverpool,REP-06,Bronze,2022-03-26,0.017,Existing,SYNTHETIC
+C0081,"Saffron Taproom, Exeter",Pubs & Bars,Gastropub,South West,Exeter,REP-10,Gold,2017-09-29,0.069,Existing,SYNTHETIC
+C0082,"Bramble Tavern, Brighton",Pubs & Bars,Free house,London & South East,Brighton,REP-02,Silver,2017-11-25,0.023,Existing,SYNTHETIC
+C0083,"Dovecote Convenience, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Silver,2021-10-28,0.036,Existing,SYNTHETIC
+C0084,"Cedar Grill, Watford",Restaurants,Casual dining,London & South East,Watford,REP-02,Platinum,2021-11-25,0.095,Existing,SYNTHETIC
+C0085,"Pebble Lodge, Brighton",Hotels,Independent hotel,London & South East,Brighton,REP-02,Platinum,2021-08-31,0.081,Existing,SYNTHETIC
+C0086,"Meadow Pantry, Bristol",Retail Stores,Forecourt,South West,Bristol,REP-10,Bronze,2022-06-22,0.006,Existing,SYNTHETIC
+C0087,"Meadow Mini Market, Brighton",Retail Stores,Forecourt,London & South East,Brighton,REP-02,Gold,2016-01-20,0.07,Existing,SYNTHETIC
+C0088,"Dovecote Table, Taunton",Restaurants,Casual dining,South West,Taunton,REP-10,Gold,2020-04-06,0.067,Existing,SYNTHETIC
+C0089,"Fallow Brasserie, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Gold,2020-07-07,0.084,Existing,SYNTHETIC
+C0090,"Rowan Inn, Brighton",Pubs & Bars,Free house,London & South East,Brighton,REP-01,Silver,2023-02-10,0.031,Existing,SYNTHETIC
+C0091,"Birch Kitchen, Bolton",Restaurants,Quick service,North West,Bolton,REP-05,Bronze,2020-08-07,0.011,Existing,SYNTHETIC
+C0092,"Pebble Court Hotel, Plymouth",Hotels,Independent hotel,South West,Plymouth,REP-10,Bronze,2019-05-19,0.002,Existing,SYNTHETIC
+C0093,"Barley Food Hall, Croydon",Retail Stores,Convenience store,London & South East,Croydon,REP-02,Gold,2022-08-13,0.074,Existing,SYNTHETIC
+C0094,"Birch Lodge, Hull",Hotels,Hotel group,North East & Yorkshire,Hull,REP-07,Gold,2022-09-12,0.103,Existing,SYNTHETIC
+C0095,"Sorrel Grill, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-02,Silver,2019-06-08,0.041,Existing,SYNTHETIC
+C0096,"Umber Dining Room, Liverpool",Restaurants,Casual dining,North West,Liverpool,REP-06,Silver,2023-05-12,0.031,Existing,SYNTHETIC
+C0097,"Millrace Taproom, Croydon",Pubs & Bars,Free house,London & South East,Croydon,REP-02,Bronze,2023-01-20,0.008,Existing,SYNTHETIC
+C0098,"Hazel Kitchen, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Silver,2023-02-28,0.037,Existing,SYNTHETIC
+C0099,"Bramble Arms, Leeds",Pubs & Bars,Gastropub,North East & Yorkshire,Leeds,REP-07,Bronze,2016-02-16,0.022,Existing,SYNTHETIC
+C0100,"Saffron Arms, Newcastle",Pubs & Bars,Managed pub group,North East & Yorkshire,Newcastle,REP-07,Silver,2023-08-22,0.057,Existing,SYNTHETIC
+C0101,"Juniper Food Hall, Exeter",Retail Stores,Convenience store,South West,Exeter,REP-09,Platinum,2019-04-06,0.102,Existing,SYNTHETIC
+C0102,"Larch Inn, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-03,Bronze,2023-05-25,0.019,Existing,SYNTHETIC
+C0103,"Nettle Pantry, Bath",Retail Stores,Convenience store,South West,Bath,REP-09,Bronze,2019-10-24,0.006,Existing,SYNTHETIC
+C0104,"Brook Pantry, Preston",Retail Stores,Specialist grocer,North West,Preston,REP-05,Gold,2021-06-08,0.083,Existing,SYNTHETIC
+C0105,"Orchard Bistro, Edinburgh",Restaurants,Quick service,Scotland & Wales,Edinburgh,REP-08,Bronze,2018-01-18,0.014,Existing,SYNTHETIC
+C0106,"Quill Tavern, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-02,Silver,2018-07-11,0.052,Existing,SYNTHETIC
+C0107,"Ember Alehouse, Dundee",Pubs & Bars,Free house,Scotland & Wales,Dundee,REP-08,Silver,2023-11-05,0.048,Existing,SYNTHETIC
+C0108,"Ivy Food Hall, Liverpool",Retail Stores,Forecourt,North West,Liverpool,REP-05,Gold,2022-04-25,0.069,Existing,SYNTHETIC
+C0109,"Tansy Pantry, Brighton",Retail Stores,Convenience store,London & South East,Brighton,REP-02,Gold,2022-04-28,0.077,Existing,SYNTHETIC
+C0110,"Oakfield Arms, Watford",Pubs & Bars,Gastropub,London & South East,Watford,REP-02,Silver,2018-08-04,0.048,Existing,SYNTHETIC
+C0111,"Clover Inn, Leicester",Pubs & Bars,Gastropub,Midlands,Leicester,REP-03,Silver,2022-05-21,0.038,Existing,SYNTHETIC
+C0112,"Cedar Stores, Nottingham",Retail Stores,Convenience store,Midlands,Nottingham,REP-04,Silver,2022-09-25,0.03,Existing,SYNTHETIC
+C0113,"Thistle Table, Sheffield",Restaurants,Quick service,North East & Yorkshire,Sheffield,REP-07,Bronze,2016-02-15,0.006,Existing,SYNTHETIC
+C0114,"Sorrel Brasserie, Birmingham",Restaurants,Fine dining,Midlands,Birmingham,REP-04,Silver,2023-12-09,0.022,Existing,SYNTHETIC
+C0115,"Linden Arms, Bolton",Pubs & Bars,Gastropub,North West,Bolton,REP-05,Silver,2022-04-27,0.047,Existing,SYNTHETIC
+C0116,"Bramble Mini Market, Derby",Retail Stores,Convenience store,Midlands,Derby,REP-04,Silver,2019-10-04,0.047,Existing,SYNTHETIC
+C0117,"Vetch Table, Exeter",Restaurants,Casual dining,South West,Exeter,REP-09,Silver,2021-07-04,0.043,Existing,SYNTHETIC
+C0118,"Thistle Court Hotel, Croydon",Hotels,Hotel group,London & South East,Croydon,REP-01,Silver,2018-06-15,0.049,Existing,SYNTHETIC
+C0119,"Umber Bistro, Reading",Restaurants,Casual dining,London & South East,Reading,REP-02,Silver,2016-04-18,0.036,Existing,SYNTHETIC
+C0120,"Thistle Park Hotel, Dundee",Hotels,Independent hotel,Scotland & Wales,Dundee,REP-08,Platinum,2021-06-21,0.078,Existing,SYNTHETIC
+C0121,"Fennel Lodge, Hull",Hotels,Independent hotel,North East & Yorkshire,Hull,REP-07,Gold,2018-06-25,0.048,Existing,SYNTHETIC
+C0122,"Sorrel Arms, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-04,Gold,2021-04-29,0.082,Existing,SYNTHETIC
+C0123,"Willow Taproom, Manchester",Pubs & Bars,Gastropub,North West,Manchester,REP-05,Gold,2019-04-15,0.053,Existing,SYNTHETIC
+C0124,"Clover Inn, York",Pubs & Bars,Free house,North East & Yorkshire,York,REP-07,Bronze,2022-09-06,0.001,Existing,SYNTHETIC
+C0125,"Umber Table, Bristol",Restaurants,Quick service,South West,Bristol,REP-10,Bronze,2021-04-16,0.016,Existing,SYNTHETIC
+C0126,"Fennel Alehouse, Cardiff",Pubs & Bars,Gastropub,Scotland & Wales,Cardiff,REP-08,Silver,2022-12-17,0.038,Existing,SYNTHETIC
+C0127,"Linden Mini Market, Croydon",Retail Stores,Convenience store,London & South East,Croydon,REP-01,Silver,2021-12-09,0.026,Existing,SYNTHETIC
+C0128,"Vetch Kitchen, Nottingham",Restaurants,Casual dining,Midlands,Nottingham,REP-03,Silver,2020-02-20,0.038,Existing,SYNTHETIC
+C0129,"Juniper Lodge, Nottingham",Hotels,Hotel group,Midlands,Nottingham,REP-03,Silver,2018-12-14,0.06,Existing,SYNTHETIC
+C0130,"Birch Park Hotel, Exeter",Hotels,Country house,South West,Exeter,REP-10,Platinum,2016-12-14,0.094,Existing,SYNTHETIC
+C0131,"Copper Grill, Cardiff",Restaurants,Casual dining,Scotland & Wales,Cardiff,REP-08,Silver,2018-12-31,0.029,Existing,SYNTHETIC
+C0132,"Clover Court Hotel, Manchester",Hotels,Country house,North West,Manchester,REP-05,Silver,2020-02-04,0.043,Existing,SYNTHETIC
+C0133,"Orchard Inn, Preston",Pubs & Bars,Free house,North West,Preston,REP-05,Bronze,2023-09-16,0.021,Existing,SYNTHETIC
+C0134,"Sorrel Alehouse, Cardiff",Pubs & Bars,Managed pub group,Scotland & Wales,Cardiff,REP-08,Bronze,2020-01-22,0.055,Existing,SYNTHETIC
+C0135,"Rowan Arms, Liverpool",Pubs & Bars,Free house,North West,Liverpool,REP-05,Silver,2018-05-20,0.038,Existing,SYNTHETIC
+C0136,"Tansy Arms, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-03,Silver,2020-08-14,0.028,Existing,SYNTHETIC
+C0137,"Cedar Brasserie, Nottingham",Restaurants,Casual dining,Midlands,Nottingham,REP-03,Bronze,2021-12-02,0.0,Existing,SYNTHETIC
+C0138,"Thistle Brasserie, Liverpool",Restaurants,Casual dining,North West,Liverpool,REP-06,Gold,2019-03-27,0.062,Existing,SYNTHETIC
+C0139,"Marlow Mini Market, Liverpool",Retail Stores,Specialist grocer,North West,Liverpool,REP-05,Silver,2018-01-30,0.043,Existing,SYNTHETIC
+C0140,"Oakfield Grill, Bristol",Restaurants,Casual dining,South West,Bristol,REP-09,Silver,2020-10-26,0.043,Existing,SYNTHETIC
+C0141,"Meadow Bistro, Exeter",Restaurants,Casual dining,South West,Exeter,REP-10,Gold,2016-05-09,0.08,Existing,SYNTHETIC
+C0142,"Clover Dining Room, Birmingham",Restaurants,Quick service,Midlands,Birmingham,REP-04,Platinum,2021-04-01,0.114,Existing,SYNTHETIC
+C0143,"Quill Court Hotel, Bolton",Hotels,Hotel group,North West,Bolton,REP-06,Gold,2018-07-22,0.089,Existing,SYNTHETIC
+C0144,"Sorrel Kitchen, Derby",Restaurants,Quick service,Midlands,Derby,REP-03,Bronze,2023-10-28,0.017,Existing,SYNTHETIC
+C0145,"Saffron Alehouse, Birmingham",Pubs & Bars,Free house,Midlands,Birmingham,REP-03,Bronze,2022-06-20,0.009,Existing,SYNTHETIC
+C0146,"Willow Tavern, Guildford",Pubs & Bars,Free house,London & South East,Guildford,REP-02,Silver,2021-01-21,0.043,Existing,SYNTHETIC
+C0147,"Quill Alehouse, Glasgow",Pubs & Bars,Free house,Scotland & Wales,Glasgow,REP-08,Bronze,2018-04-27,0.003,Existing,SYNTHETIC
+C0148,"Ember Stores, Plymouth",Retail Stores,Forecourt,South West,Plymouth,REP-09,Gold,2022-04-15,0.067,Existing,SYNTHETIC
+C0149,"Nettle Mini Market, Brighton",Retail Stores,Convenience store,London & South East,Brighton,REP-02,Silver,2016-09-16,0.035,Existing,SYNTHETIC
+C0150,"Ember Arms, Newcastle",Pubs & Bars,Gastropub,North East & Yorkshire,Newcastle,REP-07,Bronze,2017-04-13,0.012,Existing,SYNTHETIC
+C0151,"Linden Bistro, Coventry",Restaurants,Quick service,Midlands,Coventry,REP-03,Bronze,2020-07-09,0.024,Existing,SYNTHETIC
+C0152,"Meadow Pantry, Manchester",Retail Stores,Forecourt,North West,Manchester,REP-06,Bronze,2016-10-21,0.007,Existing,SYNTHETIC
+C0153,"Wren Arms, Guildford",Pubs & Bars,Free house,London & South East,Guildford,REP-02,Silver,2018-02-26,0.036,Existing,SYNTHETIC
+C0154,"Clover Arms, Hull",Pubs & Bars,Free house,North East & Yorkshire,Hull,REP-07,Platinum,2019-12-21,0.115,Existing,SYNTHETIC
+C0155,"Ember Taproom, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-04,Silver,2019-02-02,0.05,Existing,SYNTHETIC
+C0156,"Juniper Arms, Bristol",Pubs & Bars,Free house,South West,Bristol,REP-10,Silver,2016-12-17,0.038,Existing,SYNTHETIC
+C0157,"Ivy Dining Room, Bolton",Restaurants,Quick service,North West,Bolton,REP-05,Bronze,2016-04-27,0.02,Existing,SYNTHETIC
+C0158,"Meadow Court Hotel, Guildford",Hotels,Country house,London & South East,Guildford,REP-01,Silver,2020-09-23,0.037,Existing,SYNTHETIC
+C0159,"Vetch Table, Maidstone",Restaurants,Fine dining,London & South East,Maidstone,REP-01,Silver,2016-10-06,0.038,Existing,SYNTHETIC
+C0160,"Hazel Food Hall, Newcastle",Retail Stores,Specialist grocer,North East & Yorkshire,Newcastle,REP-07,Bronze,2021-01-19,0.02,Existing,SYNTHETIC
+C0161,"Larch Court Hotel, Preston",Hotels,Country house,North West,Preston,REP-05,Silver,2019-12-21,0.051,Existing,SYNTHETIC
+C0162,"Oakfield Kitchen, Bolton",Restaurants,Fine dining,North West,Bolton,REP-06,Silver,2020-09-30,0.054,Existing,SYNTHETIC
+C0163,"Kestrel Food Hall, Liverpool",Retail Stores,Forecourt,North West,Liverpool,REP-05,Silver,2016-12-22,0.032,Existing,SYNTHETIC
+C0164,"Saffron Stores, Bristol",Retail Stores,Convenience store,South West,Bristol,REP-10,Platinum,2019-02-16,0.115,Existing,SYNTHETIC
+C0165,"Cedar Food Hall, Nottingham",Retail Stores,Convenience store,Midlands,Nottingham,REP-04,Gold,2016-03-04,0.083,Existing,SYNTHETIC
+C0166,"Linden Taproom, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-01,Silver,2021-07-06,0.039,Existing,SYNTHETIC
+C0167,"Ember Brasserie, Bolton",Restaurants,Casual dining,North West,Bolton,REP-06,Bronze,2018-09-10,0.023,Existing,SYNTHETIC
+C0168,"Willow Lodge, Croydon",Hotels,Independent hotel,London & South East,Croydon,REP-02,Bronze,2019-02-09,0.017,Existing,SYNTHETIC
+C0169,"Cedar Court Hotel, Maidstone",Hotels,Independent hotel,London & South East,Maidstone,REP-02,Silver,2022-06-28,0.024,Existing,SYNTHETIC
+C0170,"Umber Convenience, Hull",Retail Stores,Convenience store,North East & Yorkshire,Hull,REP-07,Gold,2022-06-16,0.063,Existing,SYNTHETIC
+C0171,"Sorrel Grill, Bath",Restaurants,Quick service,South West,Bath,REP-10,Gold,2019-09-05,0.069,Existing,SYNTHETIC
+C0172,"Pebble Arms, Coventry",Pubs & Bars,Managed pub group,Midlands,Coventry,REP-04,Silver,2019-11-11,0.069,Existing,SYNTHETIC
+C0173,"Willow Kitchen, Bath",Restaurants,Quick service,South West,Bath,REP-10,Silver,2017-04-17,0.033,Existing,SYNTHETIC
+C0174,"Millrace Arms, Glasgow",Pubs & Bars,Gastropub,Scotland & Wales,Glasgow,REP-08,Silver,2016-02-23,0.031,Existing,SYNTHETIC
+C0175,"Oakfield Court Hotel, Watford",Hotels,Country house,London & South East,Watford,REP-02,Bronze,2016-01-26,0.007,Existing,SYNTHETIC
+C0176,"Amber Inn, Sheffield",Pubs & Bars,Free house,North East & Yorkshire,Sheffield,REP-07,Bronze,2018-07-14,0.005,Existing,SYNTHETIC
+C0177,"Fennel Pantry, Coventry",Retail Stores,Convenience store,Midlands,Coventry,REP-04,Silver,2021-01-07,0.039,Existing,SYNTHETIC
+C0178,"Barley Pantry, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Bronze,2021-02-18,0.001,Existing,SYNTHETIC
+C0179,"Fallow Tavern, Newcastle",Pubs & Bars,Free house,North East & Yorkshire,Newcastle,REP-07,Silver,2023-09-11,0.033,Existing,SYNTHETIC
+C0180,"Willow Arms, Birmingham",Pubs & Bars,Free house,Midlands,Birmingham,REP-04,Gold,2018-11-12,0.08,Existing,SYNTHETIC
+C0181,"Willow Park Hotel, Preston",Hotels,Hotel group,North West,Preston,REP-06,Bronze,2021-02-20,0.049,Existing,SYNTHETIC
+C0182,"Saffron Table, Dundee",Restaurants,Casual dining,Scotland & Wales,Dundee,REP-08,Silver,2019-09-13,0.031,Existing,SYNTHETIC
+C0183,"Sorrel Food Hall, Reading",Retail Stores,Specialist grocer,London & South East,Reading,REP-01,Silver,2022-11-30,0.029,Existing,SYNTHETIC
+C0184,"Millrace Tavern, Bolton",Pubs & Bars,Free house,North West,Bolton,REP-05,Silver,2021-05-12,0.055,Existing,SYNTHETIC
+C0185,"Brook Park Hotel, York",Hotels,Independent hotel,North East & Yorkshire,York,REP-07,Silver,2017-04-29,0.046,Existing,SYNTHETIC
+C0186,"Millrace Brasserie, Newcastle",Restaurants,Quick service,North East & Yorkshire,Newcastle,REP-07,Silver,2016-03-01,0.029,Existing,SYNTHETIC
+C0187,"Willow Alehouse, Preston",Pubs & Bars,Gastropub,North West,Preston,REP-05,Silver,2023-08-03,0.025,Existing,SYNTHETIC
+C0188,"Brook Arms, Bath",Pubs & Bars,Free house,South West,Bath,REP-09,Silver,2018-05-23,0.028,Existing,SYNTHETIC
+C0189,"Brook Pantry, Chester",Retail Stores,Specialist grocer,North West,Chester,REP-06,Bronze,2019-02-02,0.002,Existing,SYNTHETIC
+C0190,"Gorse Grill, Manchester",Restaurants,Fine dining,North West,Manchester,REP-06,Silver,2016-03-06,0.023,Existing,SYNTHETIC
+C0191,"Gorse Arms, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-05,Gold,2016-05-06,0.089,Existing,SYNTHETIC
+C0192,"Gorse Inn, Newcastle",Pubs & Bars,Gastropub,North East & Yorkshire,Newcastle,REP-07,Bronze,2023-11-20,0.007,Existing,SYNTHETIC
+C0193,"Larch Tavern, Glasgow",Pubs & Bars,Gastropub,Scotland & Wales,Glasgow,REP-08,Bronze,2020-03-08,0.024,Existing,SYNTHETIC
+C0194,"Umber Brasserie, Glasgow",Restaurants,Casual dining,Scotland & Wales,Glasgow,REP-08,Bronze,2019-05-31,0.02,Existing,SYNTHETIC
+C0195,"Gorse Taproom, Glasgow",Pubs & Bars,Gastropub,Scotland & Wales,Glasgow,REP-08,Silver,2021-12-08,0.03,Existing,SYNTHETIC
+C0196,"Clover Dining Room, Watford",Restaurants,Fine dining,London & South East,Watford,REP-01,Bronze,2018-04-19,0.016,Existing,SYNTHETIC
+C0197,"Birch Kitchen, Dundee",Restaurants,Fine dining,Scotland & Wales,Dundee,REP-08,Platinum,2019-05-22,0.12,Existing,SYNTHETIC
+C0198,"Ember House Hotel, York",Hotels,Independent hotel,North East & Yorkshire,York,REP-07,Bronze,2018-05-30,0.019,Existing,SYNTHETIC
+C0199,"Heron Table, Guildford",Restaurants,Casual dining,London & South East,Guildford,REP-02,Gold,2018-04-30,0.06,Existing,SYNTHETIC
+C0200,"Sorrel Dining Room, Plymouth",Restaurants,Quick service,South West,Plymouth,REP-09,Bronze,2018-02-23,0.023,Existing,SYNTHETIC
+C0201,"Foxglove Inn, Brighton",Pubs & Bars,Gastropub,London & South East,Brighton,REP-02,Silver,2019-12-27,0.023,Existing,SYNTHETIC
+C0202,"Heron Inn, Swansea",Pubs & Bars,Gastropub,Scotland & Wales,Swansea,REP-08,Bronze,2021-01-27,0.013,Existing,SYNTHETIC
+C0203,"Clover Pantry, Derby",Retail Stores,Convenience store,Midlands,Derby,REP-03,Bronze,2016-08-23,0.021,Existing,SYNTHETIC
+C0204,"Marlow Table, Brighton",Restaurants,Fine dining,London & South East,Brighton,REP-01,Silver,2023-07-19,0.045,Existing,SYNTHETIC
+C0205,"Foxglove Grill, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Gold,2022-08-13,0.062,Existing,SYNTHETIC
+C0206,"Clover Arms, Croydon",Pubs & Bars,Gastropub,London & South East,Croydon,REP-01,Silver,2017-03-23,0.035,Existing,SYNTHETIC
+C0207,"Pebble Taproom, Bolton",Pubs & Bars,Free house,North West,Bolton,REP-06,Bronze,2017-07-06,0.01,Existing,SYNTHETIC
+C0208,"Wren Grill, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-01,Bronze,2022-04-10,0.001,Existing,SYNTHETIC
+C0209,"Heron Tavern, Plymouth",Pubs & Bars,Free house,South West,Plymouth,REP-10,Silver,2017-09-09,0.023,Existing,SYNTHETIC
+C0210,"Sorrel Stores, Bristol",Retail Stores,Specialist grocer,South West,Bristol,REP-10,Silver,2022-01-15,0.03,Existing,SYNTHETIC
+C0211,"Marlow Alehouse, Nottingham",Pubs & Bars,Free house,Midlands,Nottingham,REP-03,Bronze,2018-11-17,0.015,Existing,SYNTHETIC
+C0212,"Rowan Pantry, Brighton",Retail Stores,Convenience store,London & South East,Brighton,REP-02,Platinum,2017-01-13,0.093,Existing,SYNTHETIC
+C0213,"Orchard Mini Market, Taunton",Retail Stores,Convenience store,South West,Taunton,REP-10,Silver,2018-01-12,0.031,Existing,SYNTHETIC
+C0214,"Orchard Alehouse, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-02,Gold,2019-11-28,0.082,Existing,SYNTHETIC
+C0215,"Ember Park Hotel, Glasgow",Hotels,Country house,Scotland & Wales,Glasgow,REP-08,Silver,2016-01-23,0.039,Existing,SYNTHETIC
+C0216,"Ivy Convenience, Newcastle",Retail Stores,Convenience store,North East & Yorkshire,Newcastle,REP-07,Silver,2021-10-28,0.048,Existing,SYNTHETIC
+C0217,"Thistle Mini Market, Glasgow",Retail Stores,Specialist grocer,Scotland & Wales,Glasgow,REP-08,Bronze,2019-03-29,0.01,Existing,SYNTHETIC
+C0218,"Brook Park Hotel, Guildford",Hotels,Independent hotel,London & South East,Guildford,REP-02,Bronze,2016-12-04,0.011,Existing,SYNTHETIC
+C0219,"Linden Arms, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-02,Gold,2021-03-15,0.049,Existing,SYNTHETIC
+C0220,"Ember Table, Sheffield",Restaurants,Quick service,North East & Yorkshire,Sheffield,REP-07,Bronze,2023-08-15,0.003,Existing,SYNTHETIC
+C0221,"Wren Food Hall, Maidstone",Retail Stores,Specialist grocer,London & South East,Maidstone,REP-01,Gold,2017-04-01,0.074,Existing,SYNTHETIC
+C0222,"Fennel Alehouse, Birmingham",Pubs & Bars,Free house,Midlands,Birmingham,REP-04,Silver,2020-12-01,0.029,Existing,SYNTHETIC
+C0223,"Oakfield Kitchen, Swansea",Restaurants,Casual dining,Scotland & Wales,Swansea,REP-08,Silver,2019-06-29,0.046,Existing,SYNTHETIC
+C0224,"Thistle Inn, Newcastle",Pubs & Bars,Managed pub group,North East & Yorkshire,Newcastle,REP-07,Silver,2020-04-29,0.064,Existing,SYNTHETIC
+C0225,"Millrace Pantry, Leicester",Retail Stores,Forecourt,Midlands,Leicester,REP-04,Silver,2022-06-11,0.021,Existing,SYNTHETIC
+C0226,"Willow Park Hotel, Birmingham",Hotels,Independent hotel,Midlands,Birmingham,REP-04,Gold,2023-05-03,0.06,Existing,SYNTHETIC
+C0227,"Nettle Food Hall, Swansea",Retail Stores,Specialist grocer,Scotland & Wales,Swansea,REP-08,Silver,2016-09-27,0.028,Existing,SYNTHETIC
+C0228,"Ember Grill, Manchester",Restaurants,Quick service,North West,Manchester,REP-05,Silver,2016-05-11,0.032,Existing,SYNTHETIC
+C0229,"Rowan Lodge, Bristol",Hotels,Independent hotel,South West,Bristol,REP-09,Gold,2017-03-20,0.057,Existing,SYNTHETIC
+C0230,"Umber Inn, Manchester",Pubs & Bars,Gastropub,North West,Manchester,REP-06,Silver,2020-02-12,0.021,Existing,SYNTHETIC
+C0231,"Kestrel Alehouse, Bristol",Pubs & Bars,Free house,South West,Bristol,REP-10,Gold,2019-05-10,0.059,Existing,SYNTHETIC
+C0232,"Ashdown Pantry, Reading",Retail Stores,Convenience store,London & South East,Reading,REP-02,Gold,2017-11-09,0.074,Existing,SYNTHETIC
+C0233,"Heron Pantry, Preston",Retail Stores,Forecourt,North West,Preston,REP-05,Silver,2016-02-25,0.042,Existing,SYNTHETIC
+C0234,"Larch Arms, Exeter",Pubs & Bars,Gastropub,South West,Exeter,REP-10,Silver,2019-04-10,0.04,Existing,SYNTHETIC
+C0235,"Clover Arms, York",Pubs & Bars,Free house,North East & Yorkshire,York,REP-07,Silver,2016-11-20,0.036,Existing,SYNTHETIC
+C0236,"Kestrel Kitchen, Guildford",Restaurants,Fine dining,London & South East,Guildford,REP-02,Silver,2018-04-25,0.047,Existing,SYNTHETIC
+C0237,"Heron Inn, Chester",Pubs & Bars,Free house,North West,Chester,REP-06,Silver,2017-08-27,0.049,Existing,SYNTHETIC
+C0238,"Elder Court Hotel, Guildford",Hotels,Country house,London & South East,Guildford,REP-01,Bronze,2021-08-18,0.022,Existing,SYNTHETIC
+C0239,"Clover Mini Market, Chester",Retail Stores,Convenience store,North West,Chester,REP-05,Bronze,2017-08-30,0.018,Existing,SYNTHETIC
+C0240,"Meadow Arms, Preston",Pubs & Bars,Free house,North West,Preston,REP-05,Silver,2017-11-20,0.045,Existing,SYNTHETIC
+C0241,"Oakfield Tavern, Nottingham",Pubs & Bars,Managed pub group,Midlands,Nottingham,REP-04,Silver,2020-09-09,0.052,Existing,SYNTHETIC
+C0242,"Ember House Hotel, Nottingham",Hotels,Hotel group,Midlands,Nottingham,REP-03,Silver,2018-06-13,0.075,Existing,SYNTHETIC
+C0243,"Marlow Brasserie, Preston",Restaurants,Casual dining,North West,Preston,REP-06,Bronze,2022-11-20,0.012,Existing,SYNTHETIC
+C0244,"Umber Mini Market, Maidstone",Retail Stores,Convenience store,London & South East,Maidstone,REP-02,Bronze,2023-11-30,0.004,Existing,SYNTHETIC
+C0245,"Fennel Tavern, Croydon",Pubs & Bars,Managed pub group,London & South East,Croydon,REP-01,Silver,2020-01-17,0.086,Existing,SYNTHETIC
+C0246,"Ivy Tavern, Derby",Pubs & Bars,Gastropub,Midlands,Derby,REP-04,Silver,2017-09-10,0.028,Existing,SYNTHETIC
+C0247,"Juniper Court Hotel, Chester",Hotels,Independent hotel,North West,Chester,REP-06,Silver,2016-02-07,0.054,Existing,SYNTHETIC
+C0248,"Nettle House Hotel, Bath",Hotels,Independent hotel,South West,Bath,REP-10,Silver,2023-10-18,0.032,Existing,SYNTHETIC
+C0249,"Millrace Inn, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-04,Silver,2018-04-17,0.055,Existing,SYNTHETIC
+C0250,"Wren Kitchen, Brighton",Restaurants,Fine dining,London & South East,Brighton,REP-02,Bronze,2017-03-27,0.012,Existing,SYNTHETIC
+C0251,"Gorse Lodge, Birmingham",Hotels,Hotel group,Midlands,Birmingham,REP-03,Bronze,2017-01-02,0.041,Existing,SYNTHETIC
+C0252,"Birch Bistro, Watford",Restaurants,Casual dining,London & South East,Watford,REP-02,Silver,2020-04-04,0.023,Existing,SYNTHETIC
+C0253,"Rowan Mini Market, Sheffield",Retail Stores,Specialist grocer,North East & Yorkshire,Sheffield,REP-07,Silver,2023-09-08,0.036,Existing,SYNTHETIC
+C0254,"Ashdown Bistro, Chester",Restaurants,Casual dining,North West,Chester,REP-06,Silver,2018-09-04,0.035,Existing,SYNTHETIC
+C0255,"Kestrel Kitchen, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-02,Silver,2023-11-23,0.024,Existing,SYNTHETIC
+C0256,"Juniper Brasserie, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Silver,2020-09-03,0.053,Existing,SYNTHETIC
+C0257,"Gorse Court Hotel, Bolton",Hotels,Country house,North West,Bolton,REP-06,Platinum,2019-02-25,0.076,Existing,SYNTHETIC
+C0258,"Umber Court Hotel, Nottingham",Hotels,Independent hotel,Midlands,Nottingham,REP-04,Silver,2023-04-08,0.029,Existing,SYNTHETIC
+C0259,"Juniper Bistro, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-03,Bronze,2016-05-06,0.025,Existing,SYNTHETIC
+C0260,"Amber Inn, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-02,Bronze,2022-03-08,0.011,Existing,SYNTHETIC
+C0261,"Amber Stores, Preston",Retail Stores,Convenience store,North West,Preston,REP-05,Silver,2017-05-06,0.046,Existing,SYNTHETIC
+C0262,"Umber House Hotel, Cardiff",Hotels,Hotel group,Scotland & Wales,Cardiff,REP-08,Silver,2020-10-24,0.057,Existing,SYNTHETIC
+C0263,"Ashdown Inn, Maidstone",Pubs & Bars,Managed pub group,London & South East,Maidstone,REP-01,Bronze,2022-01-17,0.048,Existing,SYNTHETIC
+C0264,"Gorse Pantry, Exeter",Retail Stores,Convenience store,South West,Exeter,REP-10,Gold,2021-03-01,0.074,Existing,SYNTHETIC
+C0265,"Quill Pantry, Preston",Retail Stores,Specialist grocer,North West,Preston,REP-05,Platinum,2021-11-03,0.111,Existing,SYNTHETIC
+C0266,"Elder Brasserie, Sheffield",Restaurants,Casual dining,North East & Yorkshire,Sheffield,REP-07,Silver,2021-01-03,0.054,Existing,SYNTHETIC
+C0267,"Dovecote Bistro, Newcastle",Restaurants,Casual dining,North East & Yorkshire,Newcastle,REP-07,Bronze,2017-12-04,0.0,Existing,SYNTHETIC
+C0268,"Birch Park Hotel, Taunton",Hotels,Hotel group,South West,Taunton,REP-09,Bronze,2017-03-30,0.062,Existing,SYNTHETIC
+C0269,"Ember Table, Nottingham",Restaurants,Fine dining,Midlands,Nottingham,REP-03,Gold,2020-03-18,0.059,Existing,SYNTHETIC
+C0270,"Tansy Alehouse, Hull",Pubs & Bars,Managed pub group,North East & Yorkshire,Hull,REP-07,Silver,2021-04-06,0.081,Existing,SYNTHETIC
+C0271,"Orchard Alehouse, Chester",Pubs & Bars,Free house,North West,Chester,REP-05,Bronze,2020-08-13,0.019,Existing,SYNTHETIC
+C0272,"Millrace Dining Room, Nottingham",Restaurants,Fine dining,Midlands,Nottingham,REP-03,Bronze,2019-06-28,0.017,Existing,SYNTHETIC
+C0273,"Elder Food Hall, Maidstone",Retail Stores,Convenience store,London & South East,Maidstone,REP-01,Bronze,2023-06-04,0.022,Existing,SYNTHETIC
+C0274,"Umber Tavern, Liverpool",Pubs & Bars,Free house,North West,Liverpool,REP-06,Gold,2017-05-15,0.076,Existing,SYNTHETIC
+C0275,"Wren Pantry, York",Retail Stores,Forecourt,North East & Yorkshire,York,REP-07,Silver,2017-01-11,0.055,Existing,SYNTHETIC
+C0276,"Rowan Taproom, Watford",Pubs & Bars,Gastropub,London & South East,Watford,REP-02,Bronze,2023-01-05,0.014,Existing,SYNTHETIC
+C0277,"Juniper Table, Derby",Restaurants,Fine dining,Midlands,Derby,REP-03,Bronze,2021-03-10,0.015,Existing,SYNTHETIC
+C0278,"Ashdown Bistro, Coventry",Restaurants,Quick service,Midlands,Coventry,REP-04,Silver,2016-12-09,0.035,Existing,SYNTHETIC
+C0279,"Quill Arms, Nottingham",Pubs & Bars,Free house,Midlands,Nottingham,REP-03,Platinum,2023-09-27,0.088,Existing,SYNTHETIC
+C0280,"Rowan Kitchen, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-01,Gold,2017-12-11,0.08,Existing,SYNTHETIC
+C0281,"Sorrel Food Hall, Leeds",Retail Stores,Convenience store,North East & Yorkshire,Leeds,REP-07,Silver,2017-07-20,0.027,Existing,SYNTHETIC
+C0282,"Clover Park Hotel, Glasgow",Hotels,Independent hotel,Scotland & Wales,Glasgow,REP-08,Gold,2023-01-21,0.057,Existing,SYNTHETIC
+C0283,"Cedar Arms, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-02,Bronze,2020-11-03,0.015,Existing,SYNTHETIC
+C0284,"Millrace Taproom, Liverpool",Pubs & Bars,Free house,North West,Liverpool,REP-06,Silver,2018-06-05,0.044,Existing,SYNTHETIC
+C0285,"Bramble Inn, Bath",Pubs & Bars,Managed pub group,South West,Bath,REP-09,Silver,2017-04-13,0.047,Existing,SYNTHETIC
+C0286,"Umber Court Hotel, Chester",Hotels,Hotel group,North West,Chester,REP-05,Platinum,2016-11-28,0.142,Existing,SYNTHETIC
+C0287,"Copper Pantry, Glasgow",Retail Stores,Convenience store,Scotland & Wales,Glasgow,REP-08,Silver,2022-11-19,0.048,Existing,SYNTHETIC
+C0288,"Barley Alehouse, Guildford",Pubs & Bars,Gastropub,London & South East,Guildford,REP-02,Bronze,2021-10-12,0.007,Existing,SYNTHETIC
+C0289,"Hazel Taproom, Brighton",Pubs & Bars,Managed pub group,London & South East,Brighton,REP-02,Gold,2022-01-10,0.099,Existing,SYNTHETIC
+C0290,"Fennel Table, Exeter",Restaurants,Casual dining,South West,Exeter,REP-09,Bronze,2017-11-23,0.013,Existing,SYNTHETIC
+C0291,"Elder Park Hotel, Birmingham",Hotels,Hotel group,Midlands,Birmingham,REP-04,Silver,2021-05-15,0.094,Existing,SYNTHETIC
+C0292,"Thistle Arms, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-01,Bronze,2020-05-27,0.004,Existing,SYNTHETIC
+C0293,"Sorrel Dining Room, Bolton",Restaurants,Casual dining,North West,Bolton,REP-05,Silver,2020-02-07,0.024,Existing,SYNTHETIC
+C0294,"Bramble Food Hall, Swansea",Retail Stores,Specialist grocer,Scotland & Wales,Swansea,REP-08,Bronze,2020-04-20,0.011,Existing,SYNTHETIC
+C0295,"Thistle Tavern, Sheffield",Pubs & Bars,Gastropub,North East & Yorkshire,Sheffield,REP-07,Gold,2021-10-15,0.072,Existing,SYNTHETIC
+C0296,"Millrace Grill, Maidstone",Restaurants,Fine dining,London & South East,Maidstone,REP-02,Platinum,2019-11-05,0.084,Existing,SYNTHETIC
+C0297,"Dovecote Mini Market, Preston",Retail Stores,Convenience store,North West,Preston,REP-06,Bronze,2020-01-28,0.0,Existing,SYNTHETIC
+C0298,"Brook Pantry, Liverpool",Retail Stores,Specialist grocer,North West,Liverpool,REP-05,Bronze,2016-04-14,0.024,Existing,SYNTHETIC
+C0299,"Brook Tavern, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-06,Gold,2019-12-08,0.109,Existing,SYNTHETIC
+C0300,"Saffron Bistro, Edinburgh",Restaurants,Quick service,Scotland & Wales,Edinburgh,REP-08,Bronze,2021-04-06,0.001,Existing,SYNTHETIC
+C0301,"Hazel Mini Market, Leicester",Retail Stores,Convenience store,Midlands,Leicester,REP-04,Silver,2024-01-21,0.037,Won opportunity,SYNTHETIC
+C0302,"Rowan Grill, Manchester",Restaurants,Casual dining,North West,Manchester,REP-05,Silver,2024-02-20,0.033,Won opportunity,SYNTHETIC
+C0303,"Nettle Bistro, Guildford",Restaurants,Fine dining,London & South East,Guildford,REP-02,Silver,2024-02-24,0.035,Won opportunity,SYNTHETIC
+C0304,"Millrace Kitchen, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Silver,2024-02-18,0.033,Won opportunity,SYNTHETIC
+C0305,"Willow Dining Room, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-01,Silver,2024-03-05,0.039,Won opportunity,SYNTHETIC
+C0306,"Clover Food Hall, Sheffield",Retail Stores,Forecourt,North East & Yorkshire,Sheffield,REP-07,Silver,2024-03-05,0.034,Won opportunity,SYNTHETIC
+C0307,"Brook Mini Market, Birmingham",Retail Stores,Convenience store,Midlands,Birmingham,REP-03,Silver,2024-03-29,0.034,Won opportunity,SYNTHETIC
+C0308,"Amber Brasserie, Croydon",Restaurants,Fine dining,London & South East,Croydon,REP-01,Silver,2024-03-29,0.051,Won opportunity,SYNTHETIC
+C0309,"Oakfield Convenience, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Gold,2024-04-01,0.07,Won opportunity,SYNTHETIC
+C0310,"Wren Taproom, Watford",Pubs & Bars,Free house,London & South East,Watford,REP-02,Bronze,2024-04-02,0.004,Won opportunity,SYNTHETIC
+C0311,"Saffron Bistro, Exeter",Restaurants,Casual dining,South West,Exeter,REP-09,Bronze,2024-04-15,0.023,Won opportunity,SYNTHETIC
+C0312,"Willow Taproom, Watford",Pubs & Bars,Gastropub,London & South East,Watford,REP-02,Bronze,2024-04-15,0.021,Won opportunity,SYNTHETIC
+C0313,"Rowan Convenience, Newcastle",Retail Stores,Specialist grocer,North East & Yorkshire,Newcastle,REP-07,Bronze,2024-04-13,0.02,Won opportunity,SYNTHETIC
+C0314,"Elder Grill, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-04,Gold,2024-04-16,0.083,Won opportunity,SYNTHETIC
+C0315,"Kestrel Taproom, Dundee",Pubs & Bars,Managed pub group,Scotland & Wales,Dundee,REP-08,Bronze,2024-05-06,0.058,Won opportunity,SYNTHETIC
+C0316,"Nettle Pantry, Brighton",Retail Stores,Forecourt,London & South East,Brighton,REP-02,Silver,2024-06-05,0.03,Won opportunity,SYNTHETIC
+C0317,"Marlow Stores, Coventry",Retail Stores,Convenience store,Midlands,Coventry,REP-04,Silver,2024-05-31,0.045,Won opportunity,SYNTHETIC
+C0318,"Juniper Dining Room, Leicester",Restaurants,Fine dining,Midlands,Leicester,REP-03,Silver,2024-05-26,0.034,Won opportunity,SYNTHETIC
+C0319,"Saffron Mini Market, Croydon",Retail Stores,Specialist grocer,London & South East,Croydon,REP-02,Bronze,2024-06-03,0.013,Won opportunity,SYNTHETIC
+C0320,"Vetch Dining Room, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-02,Bronze,2024-06-14,0.022,Won opportunity,SYNTHETIC
+C0321,"Wren Brasserie, Swansea",Restaurants,Quick service,Scotland & Wales,Swansea,REP-08,Gold,2024-06-15,0.068,Won opportunity,SYNTHETIC
+C0322,"Clover Lodge, Bristol",Hotels,Independent hotel,South West,Bristol,REP-09,Silver,2024-07-01,0.043,Won opportunity,SYNTHETIC
+C0323,"Wren Lodge, Maidstone",Hotels,Independent hotel,London & South East,Maidstone,REP-01,Silver,2024-07-15,0.024,Won opportunity,SYNTHETIC
+C0324,"Hazel Mini Market, Bath",Retail Stores,Specialist grocer,South West,Bath,REP-10,Silver,2024-07-13,0.041,Won opportunity,SYNTHETIC
+C0325,"Saffron Grill, Cardiff",Restaurants,Casual dining,Scotland & Wales,Cardiff,REP-08,Bronze,2024-07-30,0.002,Won opportunity,SYNTHETIC
+C0326,"Wren Mini Market, Edinburgh",Retail Stores,Specialist grocer,Scotland & Wales,Edinburgh,REP-08,Silver,2024-08-12,0.042,Won opportunity,SYNTHETIC
+C0327,"Kestrel Table, Exeter",Restaurants,Casual dining,South West,Exeter,REP-09,Bronze,2024-08-17,0.025,Won opportunity,SYNTHETIC
+C0328,"Juniper Tavern, Bolton",Pubs & Bars,Gastropub,North West,Bolton,REP-05,Bronze,2024-08-08,0.012,Won opportunity,SYNTHETIC
+C0329,"Ivy Lodge, Chester",Hotels,Independent hotel,North West,Chester,REP-05,Bronze,2024-08-26,0.003,Won opportunity,SYNTHETIC
+C0330,"Vetch Pantry, Bath",Retail Stores,Forecourt,South West,Bath,REP-09,Bronze,2024-08-24,0.01,Won opportunity,SYNTHETIC
+C0331,"Sorrel Grill, Derby",Restaurants,Fine dining,Midlands,Derby,REP-03,Bronze,2024-09-02,0.02,Won opportunity,SYNTHETIC
+C0332,"Oakfield Arms, Croydon",Pubs & Bars,Free house,London & South East,Croydon,REP-01,Bronze,2024-09-08,0.014,Won opportunity,SYNTHETIC
+C0333,"Ashdown Lodge, Brighton",Hotels,Independent hotel,London & South East,Brighton,REP-02,Platinum,2024-09-09,0.118,Won opportunity,SYNTHETIC
+C0334,"Wren House Hotel, Coventry",Hotels,Country house,Midlands,Coventry,REP-03,Silver,2024-09-08,0.047,Won opportunity,SYNTHETIC
+C0335,"Wren Dining Room, Guildford",Restaurants,Fine dining,London & South East,Guildford,REP-01,Silver,2024-09-24,0.054,Won opportunity,SYNTHETIC
+C0336,"Millrace Bistro, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Bronze,2024-10-05,0.016,Won opportunity,SYNTHETIC
+C0337,"Ember Bistro, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-02,Gold,2024-10-31,0.08,Won opportunity,SYNTHETIC
+C0338,"Kestrel Food Hall, Exeter",Retail Stores,Convenience store,South West,Exeter,REP-10,Bronze,2024-11-11,0.014,Won opportunity,SYNTHETIC
+C0339,"Amber Dining Room, Bath",Restaurants,Quick service,South West,Bath,REP-09,Silver,2024-11-11,0.028,Won opportunity,SYNTHETIC
+C0340,"Oakfield Grill, Taunton",Restaurants,Casual dining,South West,Taunton,REP-10,Silver,2024-12-07,0.048,Won opportunity,SYNTHETIC
+C0341,"Cedar Grill, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Silver,2024-12-16,0.029,Won opportunity,SYNTHETIC
+C0342,"Gorse Stores, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Silver,2024-12-23,0.02,Won opportunity,SYNTHETIC
+C0343,"Vetch Arms, Watford",Pubs & Bars,Gastropub,London & South East,Watford,REP-01,Bronze,2024-12-31,0.017,Won opportunity,SYNTHETIC
+C0344,"Hazel Stores, Reading",Retail Stores,Convenience store,London & South East,Reading,REP-02,Bronze,2025-01-11,0.016,Won opportunity,SYNTHETIC
+C0345,"Elder Grill, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-02,Silver,2025-01-26,0.035,Won opportunity,SYNTHETIC
+C0346,"Dovecote Pantry, Guildford",Retail Stores,Convenience store,London & South East,Guildford,REP-01,Bronze,2025-01-23,0.021,Won opportunity,SYNTHETIC
+C0347,"Saffron Kitchen, Reading",Restaurants,Casual dining,London & South East,Reading,REP-02,Silver,2025-01-31,0.043,Won opportunity,SYNTHETIC
+C0348,"Dovecote Grill, Nottingham",Restaurants,Casual dining,Midlands,Nottingham,REP-03,Bronze,2025-02-18,0.017,Won opportunity,SYNTHETIC
+C0349,"Millrace Pantry, Nottingham",Retail Stores,Specialist grocer,Midlands,Nottingham,REP-03,Bronze,2025-02-11,0.006,Won opportunity,SYNTHETIC
+C0350,"Cedar Table, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-01,Bronze,2025-02-23,0.006,Won opportunity,SYNTHETIC
+C0351,"Umber Table, Birmingham",Restaurants,Quick service,Midlands,Birmingham,REP-03,Bronze,2025-03-14,0.016,Won opportunity,SYNTHETIC
+C0352,"Elder Inn, Maidstone",Pubs & Bars,Gastropub,London & South East,Maidstone,REP-01,Bronze,2025-03-04,0.017,Won opportunity,SYNTHETIC
+C0353,"Vetch Bistro, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-04,Bronze,2025-03-12,0.022,Won opportunity,SYNTHETIC
+C0354,"Brook Brasserie, Bolton",Restaurants,Casual dining,North West,Bolton,REP-05,Gold,2025-03-18,0.077,Won opportunity,SYNTHETIC
+C0355,"Hazel Park Hotel, Taunton",Hotels,Country house,South West,Taunton,REP-10,Bronze,2025-03-14,0.001,Won opportunity,SYNTHETIC
+C0356,"Rowan Tavern, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-03,Bronze,2025-03-22,0.006,Won opportunity,SYNTHETIC
+C0357,"Amber Alehouse, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-05,Silver,2025-03-20,0.078,Won opportunity,SYNTHETIC
+C0358,"Pebble Bistro, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-02,Silver,2025-04-03,0.031,Won opportunity,SYNTHETIC
+C0359,"Fennel Table, Reading",Restaurants,Fine dining,London & South East,Reading,REP-02,Gold,2025-04-14,0.049,Won opportunity,SYNTHETIC
+C0360,"Kestrel Grill, Plymouth",Restaurants,Fine dining,South West,Plymouth,REP-10,Silver,2025-04-25,0.035,Won opportunity,SYNTHETIC
+C0361,"Saffron Arms, Cardiff",Pubs & Bars,Gastropub,Scotland & Wales,Cardiff,REP-08,Bronze,2025-05-08,0.018,Won opportunity,SYNTHETIC
+C0362,"Millrace Stores, Maidstone",Retail Stores,Convenience store,London & South East,Maidstone,REP-02,Silver,2025-05-09,0.049,Won opportunity,SYNTHETIC
+C0363,"Vetch Brasserie, Birmingham",Restaurants,Casual dining,Midlands,Birmingham,REP-03,Silver,2025-05-16,0.036,Won opportunity,SYNTHETIC
+C0364,"Copper Table, Chester",Restaurants,Casual dining,North West,Chester,REP-05,Bronze,2025-06-10,0.013,Won opportunity,SYNTHETIC
+C0365,"Quill Mini Market, Manchester",Retail Stores,Convenience store,North West,Manchester,REP-05,Gold,2025-07-03,0.052,Won opportunity,SYNTHETIC
+C0366,"Fallow Court Hotel, Maidstone",Hotels,Hotel group,London & South East,Maidstone,REP-02,Silver,2025-07-07,0.081,Won opportunity,SYNTHETIC
+C0367,"Meadow Bistro, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-04,Bronze,2025-07-15,0.0,Won opportunity,SYNTHETIC
+C0368,"Clover Brasserie, Manchester",Restaurants,Quick service,North West,Manchester,REP-06,Silver,2025-07-30,0.026,Won opportunity,SYNTHETIC
+C0369,"Saffron Bistro, Nottingham",Restaurants,Fine dining,Midlands,Nottingham,REP-03,Silver,2025-07-31,0.032,Won opportunity,SYNTHETIC
+C0370,"Barley Grill, Manchester",Restaurants,Casual dining,North West,Manchester,REP-06,Bronze,2025-08-03,0.015,Won opportunity,SYNTHETIC
+C0371,"Tansy Brasserie, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-01,Silver,2025-07-29,0.021,Won opportunity,SYNTHETIC
+C0372,"Foxglove Taproom, Liverpool",Pubs & Bars,Free house,North West,Liverpool,REP-05,Bronze,2025-07-31,0.0,Won opportunity,SYNTHETIC
+C0373,"Foxglove Taproom, Croydon",Pubs & Bars,Managed pub group,London & South East,Croydon,REP-02,Bronze,2025-08-10,0.034,Won opportunity,SYNTHETIC
+C0374,"Sorrel Stores, Brighton",Retail Stores,Forecourt,London & South East,Brighton,REP-02,Bronze,2025-08-04,0.012,Won opportunity,SYNTHETIC
+C0375,"Marlow Court Hotel, Edinburgh",Hotels,Independent hotel,Scotland & Wales,Edinburgh,REP-08,Bronze,2025-08-03,0.018,Won opportunity,SYNTHETIC
+C0376,"Heron Alehouse, Swansea",Pubs & Bars,Free house,Scotland & Wales,Swansea,REP-08,Silver,2025-08-25,0.042,Won opportunity,SYNTHETIC
+C0377,"Ivy Taproom, Coventry",Pubs & Bars,Managed pub group,Midlands,Coventry,REP-04,Gold,2025-08-22,0.085,Won opportunity,SYNTHETIC
+C0378,"Fennel Bistro, Manchester",Restaurants,Casual dining,North West,Manchester,REP-05,Silver,2025-09-03,0.042,Won opportunity,SYNTHETIC
+C0379,"Saffron Taproom, Bath",Pubs & Bars,Free house,South West,Bath,REP-09,Bronze,2025-09-03,0.02,Won opportunity,SYNTHETIC
+C0380,"Elder Kitchen, Chester",Restaurants,Casual dining,North West,Chester,REP-05,Silver,2025-09-18,0.038,Won opportunity,SYNTHETIC
+C0381,"Gorse Kitchen, Watford",Restaurants,Fine dining,London & South East,Watford,REP-01,Gold,2025-09-19,0.07,Won opportunity,SYNTHETIC
+C0382,"Ivy Brasserie, Reading",Restaurants,Quick service,London & South East,Reading,REP-01,Silver,2025-10-06,0.047,Won opportunity,SYNTHETIC
+C0383,"Nettle Brasserie, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-01,Bronze,2025-09-25,0.024,Won opportunity,SYNTHETIC
+C0384,"Elder Dining Room, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-01,Silver,2025-10-14,0.039,Won opportunity,SYNTHETIC
+C0385,"Thistle House Hotel, Leeds",Hotels,Independent hotel,North East & Yorkshire,Leeds,REP-07,Gold,2025-10-13,0.069,Won opportunity,SYNTHETIC
+C0386,"Wren Convenience, Croydon",Retail Stores,Convenience store,London & South East,Croydon,REP-02,Bronze,2025-10-09,0.003,Won opportunity,SYNTHETIC
+C0387,"Copper Stores, Leicester",Retail Stores,Convenience store,Midlands,Leicester,REP-04,Silver,2025-10-24,0.025,Won opportunity,SYNTHETIC
+C0388,"Kestrel Grill, Reading",Restaurants,Quick service,London & South East,Reading,REP-02,Gold,2025-10-21,0.062,Won opportunity,SYNTHETIC
+C0389,"Linden Alehouse, Derby",Pubs & Bars,Managed pub group,Midlands,Derby,REP-03,Bronze,2025-11-03,0.042,Won opportunity,SYNTHETIC
+C0390,"Nettle Dining Room, Maidstone",Restaurants,Casual dining,London & South East,Maidstone,REP-02,Silver,2025-11-13,0.047,Won opportunity,SYNTHETIC
+C0391,"Oakfield Food Hall, Coventry",Retail Stores,Convenience store,Midlands,Coventry,REP-04,Bronze,2025-11-14,0.017,Won opportunity,SYNTHETIC
+C0392,"Umber Bistro, Chester",Restaurants,Fine dining,North West,Chester,REP-06,Silver,2025-11-21,0.027,Won opportunity,SYNTHETIC
+C0393,"Ivy Taproom, Reading",Pubs & Bars,Gastropub,London & South East,Reading,REP-02,Silver,2025-12-01,0.044,Won opportunity,SYNTHETIC
+C0394,"Sorrel Food Hall, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Silver,2025-11-24,0.038,Won opportunity,SYNTHETIC
+C0395,"Meadow Brasserie, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-02,Bronze,2025-12-05,0.002,Won opportunity,SYNTHETIC
+C0396,"Fallow Table, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-04,Silver,2025-12-26,0.052,Won opportunity,SYNTHETIC
+C0397,"Umber Grill, Glasgow",Restaurants,Casual dining,Scotland & Wales,Glasgow,REP-08,Silver,2025-12-14,0.039,Won opportunity,SYNTHETIC
+C0398,"Oakfield Stores, Bath",Retail Stores,Convenience store,South West,Bath,REP-09,Silver,2025-12-25,0.02,Won opportunity,SYNTHETIC
+C0399,"Linden Grill, Exeter",Restaurants,Fine dining,South West,Exeter,REP-10,Bronze,2026-01-01,0.021,Won opportunity,SYNTHETIC
+C0400,"Tansy Lodge, Maidstone",Hotels,Independent hotel,London & South East,Maidstone,REP-02,Silver,2026-01-10,0.036,Won opportunity,SYNTHETIC
+C0401,"Nettle Food Hall, Nottingham",Retail Stores,Forecourt,Midlands,Nottingham,REP-03,Silver,2026-01-11,0.033,Won opportunity,SYNTHETIC
+C0402,"Wren Grill, Guildford",Restaurants,Casual dining,London & South East,Guildford,REP-02,Gold,2026-01-09,0.085,Won opportunity,SYNTHETIC
+C0403,"Larch Bistro, Birmingham",Restaurants,Quick service,Midlands,Birmingham,REP-04,Silver,2026-01-17,0.046,Won opportunity,SYNTHETIC
+C0404,"Umber Inn, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-01,Silver,2026-01-14,0.029,Won opportunity,SYNTHETIC
+C0405,"Clover House Hotel, Reading",Hotels,Independent hotel,London & South East,Reading,REP-01,Gold,2026-01-28,0.054,Won opportunity,SYNTHETIC
+C0406,"Nettle Park Hotel, Nottingham",Hotels,Independent hotel,Midlands,Nottingham,REP-03,Silver,2026-02-03,0.05,Won opportunity,SYNTHETIC
+C0407,"Clover Food Hall, Swansea",Retail Stores,Specialist grocer,Scotland & Wales,Swansea,REP-08,Silver,2026-02-05,0.025,Won opportunity,SYNTHETIC
+C0408,"Sorrel Tavern, Bolton",Pubs & Bars,Gastropub,North West,Bolton,REP-05,Bronze,2026-01-30,0.009,Won opportunity,SYNTHETIC
+C0409,"Wren Mini Market, Bath",Retail Stores,Forecourt,South West,Bath,REP-10,Gold,2026-02-12,0.06,Won opportunity,SYNTHETIC
+C0410,"Meadow Stores, Watford",Retail Stores,Forecourt,London & South East,Watford,REP-02,Silver,2026-02-14,0.053,Won opportunity,SYNTHETIC
+C0411,"Vetch Pantry, Coventry",Retail Stores,Forecourt,Midlands,Coventry,REP-04,Silver,2026-02-18,0.042,Won opportunity,SYNTHETIC
+C0412,"Linden Brasserie, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-03,Gold,2026-02-19,0.077,Won opportunity,SYNTHETIC
+C0413,"Willow Lodge, Reading",Hotels,Independent hotel,London & South East,Reading,REP-01,Silver,2026-02-22,0.035,Won opportunity,SYNTHETIC
+C0414,"Birch Dining Room, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-02,Bronze,2026-03-05,0.005,Won opportunity,SYNTHETIC
+C0415,"Quill Inn, Guildford",Pubs & Bars,Gastropub,London & South East,Guildford,REP-02,Silver,2026-03-13,0.044,Won opportunity,SYNTHETIC
+C0416,"Sorrel Convenience, Coventry",Retail Stores,Convenience store,Midlands,Coventry,REP-03,Bronze,2026-03-19,0.009,Won opportunity,SYNTHETIC
+C0417,"Ember Park Hotel, Leicester",Hotels,Independent hotel,Midlands,Leicester,REP-03,Bronze,2026-05-02,0.002,Won opportunity,SYNTHETIC
+C0418,"Tansy Kitchen, Derby",Restaurants,Casual dining,Midlands,Derby,REP-04,Gold,2026-05-12,0.046,Won opportunity,SYNTHETIC
+C0419,"Kestrel Alehouse, Reading",Pubs & Bars,Gastropub,London & South East,Reading,REP-02,Gold,2026-05-21,0.068,Won opportunity,SYNTHETIC
+C0420,"Dovecote Stores, Liverpool",Retail Stores,Specialist grocer,North West,Liverpool,REP-06,Silver,2026-05-28,0.048,Won opportunity,SYNTHETIC
+C0421,"Foxglove Tavern, Birmingham",Pubs & Bars,Free house,Midlands,Birmingham,REP-04,Silver,2026-06-09,0.033,Won opportunity,SYNTHETIC
+C0422,"Ivy Mini Market, Birmingham",Retail Stores,Forecourt,Midlands,Birmingham,REP-03,Bronze,2026-07-05,0.025,Won opportunity,SYNTHETIC
+C0423,"Tansy Taproom, Bristol",Pubs & Bars,Gastropub,South West,Bristol,REP-09,Silver,2026-07-21,0.021,Won opportunity,SYNTHETIC
+C0424,"Hazel Lodge, Brighton",Hotels,Independent hotel,London & South East,Brighton,REP-02,Silver,2026-07-19,0.047,Won opportunity,SYNTHETIC
+C0425,"Heron Brasserie, Exeter",Restaurants,Casual dining,South West,Exeter,REP-10,Silver,2026-08-03,0.028,Won opportunity,SYNTHETIC
+C0426,"Fallow Taproom, Bath",Pubs & Bars,Free house,South West,Bath,REP-09,Silver,2026-07-26,0.027,Won opportunity,SYNTHETIC
+C0427,"Rowan Brasserie, Manchester",Restaurants,Casual dining,North West,Manchester,REP-05,Bronze,2026-08-09,0.016,Won opportunity,SYNTHETIC
+C0428,"Kestrel Alehouse, Preston",Pubs & Bars,Free house,North West,Preston,REP-05,Silver,2026-07-30,0.031,Won opportunity,SYNTHETIC
+C0429,"Fallow House Hotel, Reading",Hotels,Independent hotel,London & South East,Reading,REP-02,Gold,2026-08-14,0.06,Won opportunity,SYNTHETIC
+C0430,"Quill Convenience, Bolton",Retail Stores,Convenience store,North West,Bolton,REP-06,Silver,2026-08-21,0.038,Won opportunity,SYNTHETIC
+C0431,"Meadow Inn, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-03,Silver,2026-09-21,0.023,Won opportunity,SYNTHETIC
+C0432,"Amber Food Hall, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-02,Bronze,2026-09-25,0.023,Won opportunity,SYNTHETIC
+C0433,"Fallow Bistro, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-01,Silver,2026-09-26,0.032,Won opportunity,SYNTHETIC
+C0434,"Elder Grill, Bath",Restaurants,Quick service,South West,Bath,REP-10,Gold,2026-09-20,0.068,Won opportunity,SYNTHETIC
+C0435,"Cedar Alehouse, Chester",Pubs & Bars,Gastropub,North West,Chester,REP-05,Bronze,2026-10-10,0.007,Won opportunity,SYNTHETIC
+C0436,"Foxglove Kitchen, Reading",Restaurants,Casual dining,London & South East,Reading,REP-02,Silver,2026-10-06,0.022,Won opportunity,SYNTHETIC
+C0437,"Juniper Grill, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-02,Silver,2026-10-17,0.032,Won opportunity,SYNTHETIC
+C0438,"Ivy Dining Room, Plymouth",Restaurants,Quick service,South West,Plymouth,REP-09,Silver,2026-10-23,0.023,Won opportunity,SYNTHETIC
+C0439,"Fallow Bistro, Reading",Restaurants,Casual dining,London & South East,Reading,REP-01,Silver,2026-11-13,0.041,Won opportunity,SYNTHETIC
+C0440,"Quill House Hotel, Dundee",Hotels,Hotel group,Scotland & Wales,Dundee,REP-08,Silver,2026-11-02,0.073,Won opportunity,SYNTHETIC
+C0441,"Thistle Grill, Derby",Restaurants,Quick service,Midlands,Derby,REP-04,Silver,2026-11-17,0.028,Won opportunity,SYNTHETIC
+C0442,"Ashdown Alehouse, Exeter",Pubs & Bars,Free house,South West,Exeter,REP-10,Silver,2026-11-26,0.034,Won opportunity,SYNTHETIC
+C0443,"Sorrel Taproom, Chester",Pubs & Bars,Managed pub group,North West,Chester,REP-05,Bronze,2026-11-12,0.025,Won opportunity,SYNTHETIC
+C0444,"Clover Tavern, Taunton",Pubs & Bars,Free house,South West,Taunton,REP-10,Silver,2026-11-22,0.048,Won opportunity,SYNTHETIC
+C0445,"Bramble Park Hotel, Plymouth",Hotels,Independent hotel,South West,Plymouth,REP-10,Gold,2026-12-13,0.073,Won opportunity,SYNTHETIC

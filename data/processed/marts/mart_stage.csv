@@ -1,0 +1,5 @@
+stage,stage_order,reached,won,lost,historic_win_rate,crm_probability
+Lead,1,520,147,348,0.29697,0.1
+Qualified,2,339,147,178,0.452308,0.3
+Proposal,3,245,147,87,0.628205,0.55
+Negotiation,4,199,147,46,0.761658,0.8

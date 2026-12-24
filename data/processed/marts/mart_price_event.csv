@@ -1,0 +1,43 @@
+effective_date,reason,category,cost_change,price_change,pass_through
+2024-04-01,Spring 2024 supplier review,Ambient & Dry Goods,0.018775,0.014376,0.883562
+2024-04-01,Spring 2024 supplier review,"Beers, Wines & Spirits",0.013624,0.015087,1.467125
+2024-04-01,Spring 2024 supplier review,Catering Supplies,0.011486,0.016866,2.020408
+2024-04-01,Spring 2024 supplier review,Chilled & Dairy,0.018391,0.016008,0.980456
+2024-04-01,Spring 2024 supplier review,Fresh Meat & Poultry,0.018851,0.016803,1.129156
+2024-04-01,Spring 2024 supplier review,Frozen Foods,0.016956,0.015154,1.241573
+2024-04-01,Spring 2024 supplier review,Soft Drinks & Mixers,0.01632,0.021008,1.959184
+2024-10-01,Autumn 2024 supplier review,Ambient & Dry Goods,0.015865,0.011803,0.739193
+2024-10-01,Autumn 2024 supplier review,"Beers, Wines & Spirits",0.013,0.012523,1.353609
+2024-10-01,Autumn 2024 supplier review,Catering Supplies,0.012618,0.011665,1.763314
+2024-10-01,Autumn 2024 supplier review,Chilled & Dairy,0.025892,0.01311,0.59698
+2024-10-01,Autumn 2024 supplier review,Fresh Meat & Poultry,0.016147,0.015261,1.316279
+2024-10-01,Autumn 2024 supplier review,Frozen Foods,0.015062,0.013232,1.268882
+2024-10-01,Autumn 2024 supplier review,Soft Drinks & Mixers,0.010112,0.012446,1.827068
+2025-04-01,Spring 2025 wage and energy costs,Ambient & Dry Goods,0.021879,0.019755,0.903261
+2025-04-01,Spring 2025 wage and energy costs,"Beers, Wines & Spirits",0.025444,0.020515,1.034105
+2025-04-01,Spring 2025 wage and energy costs,Catering Supplies,0.017695,0.022474,2.188679
+2025-04-01,Spring 2025 wage and energy costs,Chilled & Dairy,0.036335,0.018388,0.610042
+2025-04-01,Spring 2025 wage and energy costs,Fresh Meat & Poultry,0.029978,0.023087,0.98459
+2025-04-01,Spring 2025 wage and energy costs,Frozen Foods,0.023563,0.019994,1.327902
+2025-04-01,Spring 2025 wage and energy costs,Soft Drinks & Mixers,0.023248,0.024363,1.505051
+2025-10-01,Autumn 2025 commodity costs,Ambient & Dry Goods,0.0213,0.014943,0.708738
+2025-10-01,Autumn 2025 commodity costs,"Beers, Wines & Spirits",0.015636,0.013528,1.032544
+2025-10-01,Autumn 2025 commodity costs,Catering Supplies,0.007982,0.01702,3.188976
+2025-10-01,Autumn 2025 commodity costs,Chilled & Dairy,0.039841,0.018107,0.511429
+2025-10-01,Autumn 2025 commodity costs,Fresh Meat & Poultry,0.033748,0.022356,0.847387
+2025-10-01,Autumn 2025 commodity costs,Frozen Foods,0.020173,0.015661,1.25
+2025-10-01,Autumn 2025 commodity costs,Soft Drinks & Mixers,0.011349,0.016615,2.263889
+2026-04-06,Spring 2026 duty and dairy costs,Ambient & Dry Goods,0.024796,0.01719,0.712707
+2026-04-06,Spring 2026 duty and dairy costs,"Beers, Wines & Spirits",0.033236,0.023223,0.974273
+2026-04-06,Spring 2026 duty and dairy costs,Catering Supplies,0.010683,0.02016,3.29375
+2026-04-06,Spring 2026 duty and dairy costs,Chilled & Dairy,0.046636,0.021751,0.49795
+2026-04-06,Spring 2026 duty and dairy costs,Fresh Meat & Poultry,0.032694,0.022233,0.814815
+2026-04-06,Spring 2026 duty and dairy costs,Frozen Foods,0.013361,0.018728,1.862385
+2026-04-06,Spring 2026 duty and dairy costs,Soft Drinks & Mixers,0.014911,0.023952,2.362245
+2026-09-07,Autumn 2026 partial recovery,Ambient & Dry Goods,0.016299,0.010759,0.626752
+2026-09-07,Autumn 2026 partial recovery,"Beers, Wines & Spirits",0.014146,0.013984,1.238472
+2026-09-07,Autumn 2026 partial recovery,Catering Supplies,0.002219,0.013219,47.857143
+2026-09-07,Autumn 2026 partial recovery,Chilled & Dairy,0.02148,0.023122,1.097643
+2026-09-07,Autumn 2026 partial recovery,Fresh Meat & Poultry,0.015765,0.01894,1.350384
+2026-09-07,Autumn 2026 partial recovery,Frozen Foods,0.010072,0.012973,1.824268
+2026-09-07,Autumn 2026 partial recovery,Soft Drinks & Mixers,0.007559,0.010877,2.117647

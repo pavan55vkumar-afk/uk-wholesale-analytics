@@ -1,0 +1,81 @@
+sku,product_name,category,sub_category,pack_size,unit_type,supplier,base_unit_cost,base_list_price
+AMB-001,Italian Arborio Risotto Rice 5kg,Ambient & Dry Goods,Rice & Grains,1 x 5kg,Bag,SUP-01,8.9,12.6
+AMB-002,Basmati Long Grain Rice 20kg,Ambient & Dry Goods,Rice & Grains,1 x 20kg,Sack,SUP-02,22.4,30.8
+AMB-003,Bronze-Die Penne Pasta 3kg,Ambient & Dry Goods,Pasta,4 x 3kg,Case,SUP-03,15.6,22.4
+AMB-004,Spaghetti No.5 Catering Pack 3kg,Ambient & Dry Goods,Pasta,4 x 3kg,Case,SUP-04,14.8,21.1
+AMB-005,San Marzano Chopped Tomatoes 2.55kg,Ambient & Dry Goods,Canned Goods,6 x 2.55kg,Case,SUP-05,18.2,25.9
+AMB-006,Extra Virgin Olive Oil 5L,Ambient & Dry Goods,Oils & Fats,1 x 5L,Tin,SUP-06,28.5,36.4
+AMB-007,Rapeseed Catering Oil 20L,Ambient & Dry Goods,Oils & Fats,1 x 20L,Drum,SUP-07,25.8,32.2
+AMB-008,Strong White Bread Flour 16kg,Ambient & Dry Goods,Baking,1 x 16kg,Sack,SUP-08,10.9,15.2
+AMB-009,Caster Sugar Catering Bag 25kg,Ambient & Dry Goods,Baking,1 x 25kg,Sack,SUP-09,19.6,25.4
+AMB-010,Sea Salt Flakes Tub 1.5kg,Ambient & Dry Goods,Seasoning,1 x 1.5kg,Tub,SUP-10,9.2,14.5
+AMB-011,Chicken Bouillon Paste 1kg,Ambient & Dry Goods,Sauces & Stocks,2 x 1kg,Case,SUP-11,16.4,24.1
+AMB-012,Classic Mayonnaise Tub 10L,Ambient & Dry Goods,Sauces & Stocks,1 x 10L,Tub,SUP-12,16.8,23.6
+AMB-013,Tomato Ketchup Squeezy 910g,Ambient & Dry Goods,Sauces & Stocks,10 x 910g,Case,SUP-13,18.5,25.8
+AMB-014,Baked Beans in Sauce 2.62kg,Ambient & Dry Goods,Canned Goods,6 x 2.62kg,Case,SUP-14,14.2,19.8
+AMB-015,Fairtrade Espresso Beans 1kg,Ambient & Dry Goods,Hot Beverages,6 x 1kg,Case,SUP-01,54.0,74.5
+AMB-016,English Breakfast Tea Bags 1100s,Ambient & Dry Goods,Hot Beverages,1 x 1100,Bag,SUP-02,14.6,21.8
+CHD-001,British Whole Milk 2L,Chilled & Dairy,Milk,6 x 2L,Case,SUP-03,9.4,11.4
+CHD-002,Semi-Skimmed Milk Pergal 13.6L,Chilled & Dairy,Milk,1 x 13.6L,Box,SUP-04,13.8,16.9
+CHD-003,Salted Butter Blocks 250g,Chilled & Dairy,Butter,40 x 250g,Case,SUP-05,44.5,52.8
+CHD-004,Unsalted Pastry Butter 2kg,Chilled & Dairy,Butter,5 x 2kg,Case,SUP-06,46.2,55.4
+CHD-005,Mature Cheddar Block 5kg,Chilled & Dairy,Cheese,1 x 5kg,Block,SUP-07,28.9,35.6
+CHD-006,Grated Mozzarella 2kg,Chilled & Dairy,Cheese,6 x 2kg,Case,SUP-08,56.4,69.2
+CHD-007,Parmigiano Reggiano Wedge 1kg,Chilled & Dairy,Cheese,1 x 1kg,Wedge,SUP-09,18.6,25.4
+CHD-008,Double Cream 2.27L,Chilled & Dairy,Cream,6 x 2.27L,Case,SUP-10,31.8,38.6
+CHD-009,Free-Range Medium Eggs,Chilled & Dairy,Eggs,15 Dozen,Box,SUP-11,24.6,29.8
+CHD-010,Greek Style Natural Yoghurt 1kg,Chilled & Dairy,Yoghurt,6 x 1kg,Case,SUP-12,14.9,20.6
+CHD-011,Clotted Cream Portion 40g,Chilled & Dairy,Cream,48 x 40g,Case,SUP-13,18.4,26.2
+FMP-001,British Beef Ribeye Primal 3kg,Fresh Meat & Poultry,Beef,1 x 3kg,Pack,SUP-14,54.0,67.5
+FMP-002,Prime Beef Steak Mince 5kg,Fresh Meat & Poultry,Beef,2 x 5kg,Case,SUP-01,62.5,77.9
+FMP-003,Aged Sirloin Steak 227g,Fresh Meat & Poultry,Beef,12 x 227g,Case,SUP-02,58.2,74.8
+FMP-004,Beef Burger Patties 170g,Fresh Meat & Poultry,Beef,48 x 170g,Case,SUP-03,44.0,56.8
+FMP-005,Red Tractor Chicken Breast 5kg,Fresh Meat & Poultry,Poultry,1 x 5kg,Tray,SUP-04,26.4,33.9
+FMP-006,Whole Roasting Chickens 1.6kg,Fresh Meat & Poultry,Poultry,6 x 1.6kg,Case,SUP-05,24.8,32.1
+FMP-007,Chicken Wings Uncooked 5kg,Fresh Meat & Poultry,Poultry,1 x 5kg,Tray,SUP-06,14.2,19.6
+FMP-008,Dry-Cured Back Bacon 2.27kg,Fresh Meat & Poultry,Pork,4 x 2.27kg,Case,SUP-07,48.0,61.5
+FMP-009,Cumberland Pork Sausages 4.54kg,Fresh Meat & Poultry,Pork,1 x 4.54kg,Box,SUP-08,21.6,29.4
+FMP-010,Welsh Lamb Leg Boneless 2.5kg,Fresh Meat & Poultry,Lamb,1 x 2.5kg,Pack,SUP-09,38.8,49.9
+BWS-001,Premium Lager 50L Keg,"Beers, Wines & Spirits",Draught Beer,1 x 50L,Keg,SUP-10,128.0,152.0
+BWS-002,British Session IPA 50L Keg,"Beers, Wines & Spirits",Draught Beer,1 x 50L,Keg,SUP-11,136.0,165.0
+BWS-003,Traditional Cask Ale 9 Gal,"Beers, Wines & Spirits",Draught Beer,1 x 40.9L,Firkin,SUP-12,86.0,108.0
+BWS-004,Lager Bottles 330ml Case,"Beers, Wines & Spirits",Packaged Beer,24 x 330ml,Case,SUP-13,21.5,27.9
+BWS-005,Orchard Apple Cider 500ml,"Beers, Wines & Spirits",Cider,12 x 500ml,Case,SUP-14,18.4,24.2
+BWS-006,Marlborough Sauvignon Blanc 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,Case,SUP-01,37.8,52.5
+BWS-007,Pinot Grigio Delle Venezie 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,Case,SUP-02,29.4,41.9
+BWS-008,Rioja Crianza Red Wine 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,Case,SUP-03,39.2,54.8
+BWS-009,House Malbec Mendoza 75cl,"Beers, Wines & Spirits",Wine,6 x 75cl,Case,SUP-04,34.5,48.9
+BWS-010,Prosecco DOC Extra Dry 75cl,"Beers, Wines & Spirits",Sparkling,6 x 75cl,Case,SUP-05,38.0,54.2
+BWS-011,London Dry Gin 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,Case,SUP-06,84.0,114.0
+BWS-012,Triple-Distilled Vodka 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,Case,SUP-07,72.0,96.5
+BWS-013,Single Malt Scotch Whisky 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,Case,SUP-08,148.0,198.0
+BWS-014,Spiced Rum 70cl,"Beers, Wines & Spirits",Spirits,6 x 70cl,Case,SUP-09,78.5,105.0
+BWS-015,Alcohol-Free Lager 330ml,"Beers, Wines & Spirits",Low & No,24 x 330ml,Case,SUP-10,19.2,26.8
+SFT-001,Classic Cola Cans 330ml,Soft Drinks & Mixers,Carbonates,24 x 330ml,Case,SUP-11,10.2,14.8
+SFT-002,Zero Sugar Cola Glass 330ml,Soft Drinks & Mixers,Carbonates,24 x 330ml,Case,SUP-12,13.8,19.9
+SFT-003,Cloudy Lemonade Glass 275ml,Soft Drinks & Mixers,Carbonates,24 x 275ml,Case,SUP-13,14.4,21.2
+SFT-004,Botanical Tonic Water 200ml,Soft Drinks & Mixers,Mixers,24 x 200ml,Case,SUP-14,12.1,18.6
+SFT-005,Light Ginger Beer 200ml,Soft Drinks & Mixers,Mixers,24 x 200ml,Case,SUP-01,12.6,19.1
+SFT-006,Fresh Orange Juice 1L,Soft Drinks & Mixers,Juices,12 x 1L,Case,SUP-02,16.5,23.4
+SFT-007,Apple & Elderflower Pressé 275ml,Soft Drinks & Mixers,Juices,12 x 275ml,Case,SUP-03,10.4,15.8
+SFT-008,Still Spring Water 500ml,Soft Drinks & Mixers,Water,24 x 500ml,Case,SUP-04,5.8,9.6
+SFT-009,Sparkling Mineral Water 750ml,Soft Drinks & Mixers,Water,12 x 750ml,Case,SUP-05,8.9,14.4
+SFT-010,Energy Drink Cans 250ml,Soft Drinks & Mixers,Energy,24 x 250ml,Case,SUP-06,18.4,25.9
+FRZ-001,Skin-On Steak Cut Chips 2.5kg,Frozen Foods,Chips & Potato,4 x 2.5kg,Case,SUP-07,14.8,21.4
+FRZ-002,Crispy Coated Fries 9mm 2.5kg,Frozen Foods,Chips & Potato,4 x 2.5kg,Case,SUP-08,13.9,20.1
+FRZ-003,Sweet Potato Fries 2.5kg,Frozen Foods,Chips & Potato,4 x 2.5kg,Case,SUP-09,22.8,32.5
+FRZ-004,Battered Cod Fillets 140-170g,Frozen Foods,Seafood,24 x fillet,Case,SUP-10,38.4,52.8
+FRZ-005,King Prawns Raw Peeled 1kg,Frozen Foods,Seafood,5 x 1kg,Case,SUP-11,48.0,66.5
+FRZ-006,All-Butter Croissants Unbaked,Frozen Foods,Bakery,70 x 70g,Case,SUP-12,21.2,31.4
+FRZ-007,Vegan Chocolate Fudge Cake 14ptn,Frozen Foods,Desserts,1 x 14ptn,Cake,SUP-13,11.4,17.8
+FRZ-008,Sticky Toffee Pudding Portions,Frozen Foods,Desserts,12 x 160g,Case,SUP-14,15.6,24.2
+FRZ-009,Vanilla Pod Dairy Ice Cream 4.5L,Frozen Foods,Ice Cream,1 x 4.5L,Nap,SUP-01,11.8,18.6
+FRZ-010,Garden Peas Catering Bag 2.5kg,Frozen Foods,Vegetables,4 x 2.5kg,Case,SUP-02,11.2,16.8
+CAT-001,Compostable Kraft Takeaway Box,Catering Supplies,Packaging,250 x Box,Case,SUP-03,24.0,39.5
+CAT-002,12oz Double-Wall Coffee Cups,Catering Supplies,Packaging,500 x Cup,Case,SUP-04,29.5,48.9
+CAT-003,2-Ply White Cocktail Napkins,Catering Supplies,Tableware,2000 x Napkin,Case,SUP-05,12.8,22.5
+CAT-004,Heavy-Duty Catering Foil 450mm,Catering Supplies,Kitchen Wrap,1 x 75m,Roll,SUP-06,9.6,16.9
+CAT-005,Commercial Clingfilm 450mm,Catering Supplies,Kitchen Wrap,1 x 300m,Roll,SUP-07,10.4,18.2
+CAT-006,Food-Safe Sanitiser Spray 750ml,Catering Supplies,Hygiene,6 x 750ml,Case,SUP-08,11.2,20.4
+CAT-007,Commercial Dishwasher Detergent 5L,Catering Supplies,Hygiene,2 x 5L,Case,SUP-09,16.5,28.8
+CAT-008,Blue Nitrile Powder-Free Gloves,Catering Supplies,Hygiene,10 x 100,Case,SUP-10,26.8,45.6

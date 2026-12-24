@@ -1,0 +1,33 @@
+invoice_line_id,order_id,order_date,customer_id,region,sales_rep_id,sku,quantity,list_price,unit_cost,discount_pct,promo_code,line_revenue,file_week,source_file,reason,master_cost,master_price
+SO100654-04,SO100654,2024-01-31,C0166,London & South East,REP-01,ZZZ-562,2.0,38.6,31.8,0.022,,75.5,2024-01-29,sales_week_2024-01-29.csv,SKU not in product master,,
+SO102348-04,SO102348,2024-04-10,C0231,South West,REP-10,ZZZ-894,9.0,11.59,9.54,0.027,,101.49,2024-04-08,sales_week_2024-04-08.csv,SKU not in product master,,
+SO105514-02,SO105514,2024-08-07,C0255,London & South East,REP-02,ZZZ-849,1.0,76.88,59.18,0.012,,75.96,2024-08-05,sales_week_2024-08-05.csv,SKU not in product master,,
+SO107464-06,SO107464,2024-10-18,C0040,South West,REP-10,ZZZ-147,1.0,55.65,39.22,0.032,,53.87,2024-10-14,sales_week_2024-10-14.csv,SKU not in product master,,
+SO107477-04,SO107477,2024-10-18,C0104,North West,REP-05,ZZZ-824,1.0,107.84,81.07,0.075,,99.75,2024-10-14,sales_week_2024-10-14.csv,SKU not in product master,,
+SO110587-10,SO110587,2025-02-17,C0221,London & South East,REP-01,ZZZ-731,1.0,54.37,38.76,0.067,,50.73,2025-02-17,sales_week_2025-02-17.csv,SKU not in product master,,
+SO111394-03,SO111394,2025-03-20,C0339,South West,REP-09,ZZZ-275,3.0,21.72,15.12,0.033,,63.01,2025-03-17,sales_week_2025-03-17.csv,SKU not in product master,,
+SO113893-03,SO113893,2025-06-19,C0347,London & South East,REP-02,ZZZ-419,2.0,80.83,61.6,0.022,,158.1,2025-06-16,sales_week_2025-06-16.csv,SKU not in product master,,
+SO114276-01,SO114276,2025-07-03,C0254,North West,REP-06,ZZZ-861,6.0,22.15,15.46,0.049,,126.39,2025-06-30,sales_week_2025-06-30.csv,SKU not in product master,,
+SO114496-06,SO114496,2025-07-11,C0130,South West,REP-10,ZZZ-808,17.0,21.26,14.52,0.094,,327.45,2025-07-07,sales_week_2025-07-07.csv,SKU not in product master,,
+SO116369-02,SO116369,2025-09-16,C0119,London & South East,REP-02,ZZZ-877,2.0,48.58,27.79,0.136,P25-03,83.95,2025-09-15,sales_week_2025-09-15.csv,SKU not in product master,,
+SO116472-05,SO116472,2025-09-19,C0031,London & South East,REP-02,ZZZ-589,4.0,19.49,12.52,0.095,,70.55,2025-09-15,sales_week_2025-09-15.csv,SKU not in product master,,
+SO120209-04,SO120209,2026-02-03,C0291,Midlands,REP-04,ZZZ-927,1.0,57.28,40.9,0.085,,52.41,2026-02-02,sales_week_2026-02-02.csv,SKU not in product master,,
+SO122842-04,SO122842,2026-05-07,C0412,Midlands,REP-03,ZZZ-881,11.0,22.17,14.55,0.077,,225.09,2026-05-04,sales_week_2026-05-04.csv,SKU not in product master,,
+SO122919-06,SO122919,2026-05-11,C0296,London & South East,REP-02,ZZZ-228,8.0,21.92,15.09,0.084,,160.63,2026-05-11,sales_week_2026-05-11.csv,SKU not in product master,,
+SO125925-08,SO125925,2026-08-18,C0001,North West,REP-05,ZZZ-245,14.0,10.61,6.3,0.072,,137.85,2026-08-17,sales_week_2026-08-17.csv,SKU not in product master,,
+SO127153-01,SO127153,2026-09-26,C0431,Midlands,REP-03,ZZZ-760,5.0,16.51,10.98,0.023,,80.65,2026-09-21,sales_week_2026-09-21.csv,SKU not in product master,,
+SO128124-11,SO128124,2026-10-29,C0405,London & South East,REP-01,ZZZ-126,5.0,26.08,18.06,0.054,,123.36,2026-10-26,sales_week_2026-10-26.csv,SKU not in product master,,
+SO102900-11,SO102900,2024-04-30,C0148,South West,REP-09,AMB-015,,76.27,56.49,0.067,,,2024-04-29,sales_week_2024-04-29.csv,quantity or value cannot be recovered,56.49,76.27
+SO102981-08,SO102981,2024-05-03,C0130,South West,REP-10,FMP-003,,76.88,59.18,0.047,,,2024-04-29,sales_week_2024-04-29.csv,quantity or value cannot be recovered,59.18,76.88
+SO103768-02,SO103768,2024-06-04,C0084,London & South East,REP-02,FMP-003,,76.88,59.18,0.048,,,2024-06-03,sales_week_2024-06-03.csv,quantity or value cannot be recovered,59.18,76.88
+SO104648-05,SO104648,2024-07-08,C0090,London & South East,REP-01,FRZ-010,,17.09,11.38,0.034,,,2024-07-08,sales_week_2024-07-08.csv,quantity or value cannot be recovered,11.38,17.09
+SO108651-02,SO108651,2024-12-02,C0238,London & South East,REP-01,CHD-005,,36.71,30.29,0.01,,,2024-12-02,sales_week_2024-12-02.csv,quantity or value cannot be recovered,30.29,36.71
+SO115618-06,SO115618,2025-08-20,C0093,London & South East,REP-02,FRZ-001,,22.08,15.69,0.074,,,2025-08-18,sales_week_2025-08-18.csv,quantity or value cannot be recovered,15.69,22.08
+SO122169-03,SO122169,2026-04-14,C0093,London & South East,REP-02,AMB-009,,27.83,21.23,0.074,,,2026-04-13,sales_week_2026-04-13.csv,quantity or value cannot be recovered,21.23,27.83
+SO122595-04,SO122595,2026-04-28,C0347,London & South East,REP-02,FMP-003,,85.1,65.33,0.022,,,2026-04-27,sales_week_2026-04-27.csv,quantity or value cannot be recovered,65.33,85.1
+SO122644-06,SO122644,2026-04-30,C0164,South West,REP-10,CHD-010,,22.25,16.97,0.06,,,2026-04-27,sales_week_2026-04-27.csv,quantity or value cannot be recovered,16.97,22.25
+SO124949-03,SO124949,2026-07-17,C0248,South West,REP-10,FRZ-003,,35.53,24.65,0.032,,,2026-07-13,sales_week_2026-07-13.csv,quantity or value cannot be recovered,24.65,35.53
+SO125324-04,SO125324,2026-07-29,C0385,North East & Yorkshire,REP-07,SFT-006,,25.87,17.96,0.156,P26-04,,2026-07-27,sales_week_2026-07-27.csv,quantity or value cannot be recovered,17.96,25.87
+SO125495-04,SO125495,2026-08-04,C0154,North East & Yorkshire,REP-07,FRZ-008,,26.06,17.23,0.115,,,2026-08-03,sales_week_2026-08-03.csv,quantity or value cannot be recovered,17.23,26.06
+SO127337-03,SO127337,2026-10-02,C0313,North East & Yorkshire,REP-07,SFT-004,,20.46,13.54,0.02,,,2026-09-28,sales_week_2026-09-28.csv,quantity or value cannot be recovered,13.54,20.46
+SO129345-13,SO129345,2026-12-08,C0001,North West,REP-05,AMB-001,,13.62,9.66,0.072,,,2026-12-07,sales_week_2026-12-07.csv,quantity or value cannot be recovered,9.66,13.62

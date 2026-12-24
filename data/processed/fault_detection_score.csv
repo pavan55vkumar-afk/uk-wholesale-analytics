@@ -1,0 +1,20 @@
+planted_fault,expected_handling,planted,caught,recall
+corrected_later,kept once,60,60,1.0
+cost_keyed_wrong,flagged for review,35,35,1.0
+duplicate_next_file,kept once,516,516,1.0
+duplicate_same_file,kept once,1300,1300,1.0
+large_credit,flagged for review,28,28,1.0
+missing_customer_id,repaired or quarantined,120,120,1.0
+missing_discount_pct,repaired or quarantined,460,460,1.0
+missing_line_revenue,repaired or quarantined,180,180,1.0
+missing_order_date,repaired or quarantined,120,120,1.0
+missing_quantity,repaired or quarantined,160,160,1.0
+missing_region,repaired or quarantined,520,520,1.0
+missing_sales_rep_id,repaired or quarantined,380,380,1.0
+missing_unit_cost,repaired or quarantined,540,540,1.0
+price_keyed_wrong,flagged for review,45,45,1.0
+quantity_keyed_x10,flagged for review,90,79,0.8778
+revenue_miscalculated,recalculated,420,420,1.0
+unauthorised_discount,flagged for review,75,75,1.0
+unknown_sku,quarantined,18,18,1.0
+unrecoverable_line,quarantined,14,14,1.0

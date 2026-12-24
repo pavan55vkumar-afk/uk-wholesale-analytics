@@ -1,0 +1,97 @@
+opportunity_id,sales_rep_id,customer_name,promised,delivered
+OPP-0002,REP-04,"Hazel Mini Market, Leicester",12700.0,14018.0
+OPP-0005,REP-01,"Willow Dining Room, Brighton",15600.0,23858.13
+OPP-0008,REP-08,"Millrace Kitchen, Edinburgh",34300.0,22105.14
+OPP-0014,REP-05,"Rowan Grill, Manchester",22800.0,15948.33
+OPP-0018,REP-02,"Wren Taproom, Watford",8100.0,13625.7
+OPP-0019,REP-03,"Brook Mini Market, Birmingham",23500.0,40671.87
+OPP-0021,REP-02,"Nettle Bistro, Guildford",29700.0,30065.92
+OPP-0023,REP-02,"Willow Taproom, Watford",10500.0,5441.66
+OPP-0024,REP-08,"Oakfield Convenience, Dundee",25800.0,56787.74
+OPP-0025,REP-01,"Amber Brasserie, Croydon",11000.0,10933.4
+OPP-0026,REP-09,"Saffron Bistro, Exeter",6400.0,7916.0
+OPP-0028,REP-07,"Clover Food Hall, Sheffield",14000.0,21013.48
+OPP-0029,REP-07,"Rowan Convenience, Newcastle",9400.0,10425.02
+OPP-0033,REP-08,"Kestrel Taproom, Dundee",9900.0,10952.46
+OPP-0035,REP-04,"Elder Grill, Coventry",59300.0,47069.17
+OPP-0040,REP-02,"Saffron Mini Market, Croydon",6000.0,8664.21
+OPP-0044,REP-02,"Nettle Pantry, Brighton",17000.0,18460.55
+OPP-0049,REP-10,"Hazel Mini Market, Bath",15200.0,14814.4
+OPP-0053,REP-03,"Juniper Dining Room, Leicester",16000.0,26593.36
+OPP-0055,REP-08,"Wren Brasserie, Swansea",59200.0,55136.35
+OPP-0057,REP-04,"Marlow Stores, Coventry",18700.0,21267.49
+OPP-0062,REP-02,"Vetch Dining Room, Croydon",17900.0,6308.11
+OPP-0067,REP-09,"Clover Lodge, Bristol",33000.0,10846.44
+OPP-0069,REP-01,"Wren Lodge, Maidstone",28300.0,12279.22
+OPP-0071,REP-02,"Ashdown Lodge, Brighton",120000.0,115160.76
+OPP-0079,REP-08,"Saffron Grill, Cardiff",10500.0,10637.55
+OPP-0082,REP-08,"Wren Mini Market, Edinburgh",12800.0,15248.18
+OPP-0085,REP-05,"Juniper Tavern, Bolton",3000.0,2507.66
+OPP-0086,REP-09,"Vetch Pantry, Bath",6500.0,8818.69
+OPP-0091,REP-03,"Sorrel Grill, Derby",3000.0,2946.13
+OPP-0096,REP-01,"Oakfield Arms, Croydon",12700.0,4920.72
+OPP-0101,REP-09,"Kestrel Table, Exeter",15200.0,8432.21
+OPP-0102,REP-05,"Ivy Lodge, Chester",8000.0,8325.55
+OPP-0103,REP-03,"Wren House Hotel, Coventry",13400.0,16547.98
+OPP-0105,REP-01,"Wren Dining Room, Guildford",17200.0,23126.07
+OPP-0114,REP-08,"Millrace Bistro, Edinburgh",11900.0,7808.12
+OPP-0127,REP-09,"Amber Dining Room, Bath",21400.0,23495.41
+OPP-0131,REP-10,"Kestrel Food Hall, Exeter",7200.0,4872.08
+OPP-0135,REP-02,"Ember Bistro, Maidstone",32600.0,28136.57
+OPP-0140,REP-01,"Gorse Stores, Watford",16100.0,20794.21
+OPP-0145,REP-02,"Hazel Stores, Reading",8300.0,10588.28
+OPP-0146,REP-01,"Vetch Arms, Watford",5000.0,9152.9
+OPP-0148,REP-10,"Oakfield Grill, Taunton",8600.0,20368.53
+OPP-0149,REP-03,"Cedar Grill, Coventry",18800.0,13089.09
+OPP-0155,REP-01,"Elder Inn, Maidstone",4400.0,3503.87
+OPP-0159,REP-02,"Saffron Kitchen, Reading",28600.0,37675.59
+OPP-0161,REP-01,"Cedar Table, Croydon",6500.0,3678.56
+OPP-0163,REP-03,"Millrace Pantry, Nottingham",20500.0,7242.83
+OPP-0166,REP-02,"Elder Grill, Brighton",10500.0,12664.42
+OPP-0168,REP-03,"Rowan Tavern, Derby",20300.0,4517.86
+OPP-0172,REP-01,"Dovecote Pantry, Guildford",4500.0,4808.67
+OPP-0175,REP-03,"Dovecote Grill, Nottingham",9300.0,4611.07
+OPP-0177,REP-02,"Fennel Table, Reading",37100.0,43018.99
+OPP-0178,REP-10,"Hazel Park Hotel, Taunton",3000.0,3706.73
+OPP-0180,REP-04,"Vetch Bistro, Leicester",10600.0,7364.65
+OPP-0188,REP-02,"Pebble Bistro, Croydon",26000.0,28289.04
+OPP-0189,REP-03,"Umber Table, Birmingham",10700.0,7347.7
+OPP-0190,REP-05,"Brook Brasserie, Bolton",44900.0,38065.19
+OPP-0191,REP-05,"Amber Alehouse, Manchester",16500.0,13670.23
+OPP-0204,REP-08,"Saffron Arms, Cardiff",23000.0,6798.31
+OPP-0206,REP-10,"Kestrel Grill, Plymouth",14100.0,10897.42
+OPP-0215,REP-03,"Vetch Brasserie, Birmingham",20100.0,18964.08
+OPP-0217,REP-02,"Millrace Stores, Maidstone",10900.0,16760.04
+OPP-0224,REP-06,"Clover Brasserie, Manchester",15800.0,4809.36
+OPP-0228,REP-05,"Copper Table, Chester",15200.0,8200.0
+OPP-0233,REP-04,"Meadow Bistro, Leicester",12200.0,14634.17
+OPP-0239,REP-02,"Sorrel Stores, Brighton",10200.0,8410.23
+OPP-0242,REP-05,"Quill Mini Market, Manchester",52400.0,41362.0
+OPP-0245,REP-02,"Fallow Court Hotel, Maidstone",16400.0,22012.79
+OPP-0246,REP-06,"Barley Grill, Manchester",6500.0,6954.07
+OPP-0247,REP-03,"Saffron Bistro, Nottingham",25100.0,26692.05
+OPP-0248,REP-05,"Fennel Bistro, Manchester",17200.0,23410.61
+OPP-0249,REP-08,"Heron Alehouse, Swansea",13600.0,3178.51
+OPP-0253,REP-08,"Marlow Court Hotel, Edinburgh",7700.0,5088.39
+OPP-0255,REP-09,"Saffron Taproom, Bath",11800.0,8252.58
+OPP-0258,REP-01,"Tansy Brasserie, Brighton",16100.0,25411.87
+OPP-0260,REP-05,"Foxglove Taproom, Liverpool",7100.0,5249.88
+OPP-0262,REP-02,"Foxglove Taproom, Croydon",12900.0,7111.23
+OPP-0266,REP-04,"Ivy Taproom, Coventry",40000.0,49974.49
+OPP-0270,REP-01,"Nettle Brasserie, Croydon",8000.0,11762.29
+OPP-0274,REP-04,"Oakfield Food Hall, Coventry",5900.0,4735.1
+OPP-0279,REP-02,"Wren Convenience, Croydon",6200.0,5647.02
+OPP-0280,REP-01,"Ivy Brasserie, Reading",24600.0,19200.1
+OPP-0282,REP-01,"Gorse Kitchen, Watford",43900.0,67184.86
+OPP-0283,REP-05,"Elder Kitchen, Chester",36900.0,32139.04
+OPP-0284,REP-07,"Thistle House Hotel, Leeds",51000.0,33737.42
+OPP-0285,REP-04,"Copper Stores, Leicester",27100.0,37075.43
+OPP-0287,REP-02,"Kestrel Grill, Reading",38800.0,58628.62
+OPP-0292,REP-01,"Elder Dining Room, Maidstone",19600.0,22760.43
+OPP-0297,REP-02,"Nettle Dining Room, Maidstone",23000.0,11015.96
+OPP-0301,REP-02,"Meadow Brasserie, Croydon",16300.0,9154.22
+OPP-0302,REP-08,"Sorrel Food Hall, Dundee",16800.0,24431.82
+OPP-0305,REP-03,"Linden Alehouse, Derby",11800.0,12044.05
+OPP-0309,REP-06,"Umber Bistro, Chester",26500.0,36876.17
+OPP-0316,REP-08,"Umber Grill, Glasgow",11000.0,8720.65
+OPP-0321,REP-02,"Ivy Taproom, Reading",11400.0,19835.76

@@ -1,48 +1,20 @@
-name: Wholesale Analytics Pipeline CI
+name: Build and test
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
 
 jobs:
-  verify-pipeline:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-
-      - name: Install dependencies
-        run: pip install pandas numpy matplotlib plotly
-
-      - name: Regenerate synthetic dataset
-        run: python src/generate_synthetic_data.py
-
-      - name: Run ETL, validation & Excel report generator
-        run: python src/etl_pipeline.py
-
-      - name: Build SQLite warehouse & verify all SQL queries
-        run: python src/build_db_and_verify_sql.py
-
-      - name: Run forecasting & backtest evaluation
-        run: python src/forecasting.py
-
-      - name: Build interactive HTML dashboard
-        run: python src/build_dashboards.py
-
-      - name: Validate Excel (.xlsx) OpenXML integrity
-        run: |
-          python -c "
-          import zipfile, xml.etree.ElementTree as ET
-          with zipfile.ZipFile('data/exports/excel/Thames_Shire_Weekly_Sales_Report.xlsx') as z:
-              assert z.testzip() is None
-              for name in z.namelist():
-                  if name.endswith(('.xml', '.rels')):
-                      ET.fromstring(z.read(name))
-          print('Excel OpenXML validation PASSED')
-          "
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Clean, model, forecast and rebuild every output
+        run: python run.py
+      - run: pytest -q

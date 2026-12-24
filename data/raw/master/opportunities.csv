@@ -1,0 +1,521 @@
+opportunity_id,prospect_name,segment,sub_segment,region,town,sales_rep_id,lead_source,created_date,stage,status,annual_value_gbp,crm_probability,expected_close_date,closed_date,lost_reason,customer_id,data_source
+OPP-0001,"Larch Court Hotel, Newcastle",Hotels,Independent hotel,North East & Yorkshire,Newcastle,REP-07,Field sales,2023-11-01,Proposal,Lost,35100.0,0.0,2024-02-08,2024-01-15,No decision,,SYNTHETIC
+OPP-0002,"Hazel Mini Market, Leicester",Retail Stores,Convenience store,Midlands,Leicester,REP-04,Inbound web,2023-11-01,Negotiation,Won,12700.0,1.0,2024-01-16,2024-01-03,,C0301,SYNTHETIC
+OPP-0003,"Nettle Food Hall, Bolton",Retail Stores,Convenience store,North West,Bolton,REP-05,Field sales,2023-11-02,Negotiation,Lost,47600.0,0.0,2024-02-01,2024-01-11,Price,,SYNTHETIC
+OPP-0004,"Millrace Mini Market, Reading",Retail Stores,Forecourt,London & South East,Reading,REP-01,Field sales,2023-11-02,Lead,Lost,8500.0,0.0,2024-01-22,2023-11-13,Price,,SYNTHETIC
+OPP-0005,"Willow Dining Room, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-01,Referral,2023-11-09,Negotiation,Won,15600.0,1.0,2024-02-17,2024-02-22,,C0305,SYNTHETIC
+OPP-0006,"Copper Bistro, Manchester",Restaurants,Casual dining,North West,Manchester,REP-06,Trade show,2023-11-10,Negotiation,Lost,10500.0,0.0,2024-01-25,2024-01-29,Delivery slots,,SYNTHETIC
+OPP-0007,"Sorrel Grill, Liverpool",Restaurants,Casual dining,North West,Liverpool,REP-06,Referral,2023-11-16,Proposal,Lost,9900.0,0.0,2024-01-19,2024-01-08,Price,,SYNTHETIC
+OPP-0008,"Millrace Kitchen, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Inbound web,2023-11-18,Negotiation,Won,34300.0,1.0,2024-02-11,2024-02-11,,C0304,SYNTHETIC
+OPP-0009,"Oakfield Inn, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-03,Field sales,2023-11-19,Lead,Lost,12900.0,0.0,2024-02-13,2023-12-12,Price,,SYNTHETIC
+OPP-0010,"Bramble Convenience, Cardiff",Retail Stores,Convenience store,Scotland & Wales,Cardiff,REP-08,Inbound web,2023-11-22,Proposal,Lost,17200.0,0.0,2024-01-15,2024-01-17,Price,,SYNTHETIC
+OPP-0011,"Amber Kitchen, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-02,Trade show,2023-11-22,Qualified,Lost,15400.0,0.0,2024-02-26,2023-12-11,Price,,SYNTHETIC
+OPP-0012,"Linden Grill, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-02,Inbound web,2023-11-22,Proposal,Lost,20000.0,0.0,2024-02-06,2024-02-05,Price,,SYNTHETIC
+OPP-0013,"Wren Pantry, Birmingham",Retail Stores,Specialist grocer,Midlands,Birmingham,REP-04,Trade show,2023-11-27,Lead,Lost,7900.0,0.0,2024-03-23,2023-12-20,Price,,SYNTHETIC
+OPP-0014,"Rowan Grill, Manchester",Restaurants,Casual dining,North West,Manchester,REP-05,Trade show,2023-11-29,Negotiation,Won,22800.0,1.0,2024-02-15,2024-02-08,,C0302,SYNTHETIC
+OPP-0015,"Elder Kitchen, Croydon",Restaurants,Fine dining,London & South East,Croydon,REP-01,Referral,2023-11-30,Lead,Lost,43500.0,0.0,2024-02-29,2023-12-20,No decision,,SYNTHETIC
+OPP-0016,"Thistle Pantry, York",Retail Stores,Convenience store,North East & Yorkshire,York,REP-07,Trade show,2023-11-30,Lead,Lost,11700.0,0.0,2024-02-08,2023-12-11,Incumbent contract,,SYNTHETIC
+OPP-0017,"Sorrel Tavern, Manchester",Pubs & Bars,Free house,North West,Manchester,REP-05,Field sales,2023-12-04,Lead,Lost,9400.0,0.0,2024-03-14,2023-12-26,Price,,SYNTHETIC
+OPP-0018,"Wren Taproom, Watford",Pubs & Bars,Free house,London & South East,Watford,REP-02,Referral,2023-12-06,Negotiation,Won,8100.0,1.0,2024-03-06,2024-03-28,,C0310,SYNTHETIC
+OPP-0019,"Brook Mini Market, Birmingham",Retail Stores,Convenience store,Midlands,Birmingham,REP-03,Referral,2023-12-07,Negotiation,Won,23500.0,1.0,2024-04-01,2024-03-10,,C0307,SYNTHETIC
+OPP-0020,"Juniper Taproom, Derby",Pubs & Bars,Gastropub,Midlands,Derby,REP-04,Referral,2023-12-07,Proposal,Lost,30300.0,0.0,2024-04-10,2024-02-13,Price,,SYNTHETIC
+OPP-0021,"Nettle Bistro, Guildford",Restaurants,Fine dining,London & South East,Guildford,REP-02,Field sales,2023-12-09,Negotiation,Won,29700.0,1.0,2024-02-16,2024-02-09,,C0303,SYNTHETIC
+OPP-0022,"Oakfield Inn, Edinburgh",Pubs & Bars,Free house,Scotland & Wales,Edinburgh,REP-08,Trade show,2023-12-09,Qualified,Lost,11700.0,0.0,2024-03-27,2024-02-13,Price,,SYNTHETIC
+OPP-0023,"Willow Taproom, Watford",Pubs & Bars,Gastropub,London & South East,Watford,REP-02,Cold call,2023-12-14,Negotiation,Won,10500.0,1.0,2024-02-12,2024-04-05,,C0312,SYNTHETIC
+OPP-0024,"Oakfield Convenience, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Inbound web,2023-12-15,Negotiation,Won,25800.0,1.0,2024-01-20,2024-03-22,,C0309,SYNTHETIC
+OPP-0025,"Amber Brasserie, Croydon",Restaurants,Fine dining,London & South East,Croydon,REP-01,Referral,2023-12-17,Negotiation,Won,11000.0,1.0,2024-04-09,2024-03-11,,C0308,SYNTHETIC
+OPP-0026,"Saffron Bistro, Exeter",Restaurants,Casual dining,South West,Exeter,REP-09,Inbound web,2023-12-17,Negotiation,Won,6400.0,1.0,2024-03-21,2024-04-02,,C0311,SYNTHETIC
+OPP-0027,"Kestrel Inn, Brighton",Pubs & Bars,Free house,London & South East,Brighton,REP-02,Field sales,2023-12-20,Proposal,Lost,15000.0,0.0,2024-03-28,2024-03-24,No decision,,SYNTHETIC
+OPP-0028,"Clover Food Hall, Sheffield",Retail Stores,Forecourt,North East & Yorkshire,Sheffield,REP-07,Referral,2023-12-22,Negotiation,Won,14000.0,1.0,2024-04-02,2024-02-22,,C0306,SYNTHETIC
+OPP-0029,"Rowan Convenience, Newcastle",Retail Stores,Specialist grocer,North East & Yorkshire,Newcastle,REP-07,Field sales,2023-12-28,Negotiation,Won,9400.0,1.0,2024-04-16,2024-04-08,,C0313,SYNTHETIC
+OPP-0030,"Fallow Inn, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-03,Inbound web,2023-12-28,Lead,Lost,18800.0,0.0,2024-03-16,2024-01-09,Range gap,,SYNTHETIC
+OPP-0031,"Rowan Tavern, Leicester",Pubs & Bars,Gastropub,Midlands,Leicester,REP-04,Trade show,2024-01-06,Proposal,Lost,10000.0,0.0,2024-04-06,2024-03-09,Price,,SYNTHETIC
+OPP-0032,"Meadow Court Hotel, Brighton",Hotels,Independent hotel,London & South East,Brighton,REP-01,Field sales,2024-01-07,Qualified,Lost,14000.0,0.0,2024-03-24,2024-02-22,Price,,SYNTHETIC
+OPP-0033,"Kestrel Taproom, Dundee",Pubs & Bars,Managed pub group,Scotland & Wales,Dundee,REP-08,Field sales,2024-01-07,Negotiation,Won,9900.0,1.0,2024-03-29,2024-04-24,,C0315,SYNTHETIC
+OPP-0034,"Marlow Alehouse, Hull",Pubs & Bars,Managed pub group,North East & Yorkshire,Hull,REP-07,Cold call,2024-01-12,Lead,Lost,21700.0,0.0,2024-04-04,2024-02-01,Incumbent contract,,SYNTHETIC
+OPP-0035,"Elder Grill, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-04,Field sales,2024-01-13,Negotiation,Won,59300.0,1.0,2024-03-28,2024-04-11,,C0314,SYNTHETIC
+OPP-0036,"Cedar Alehouse, Taunton",Pubs & Bars,Gastropub,South West,Taunton,REP-09,Field sales,2024-01-17,Qualified,Lost,11600.0,0.0,2024-04-07,2024-03-03,Price,,SYNTHETIC
+OPP-0037,"Oakfield Taproom, Plymouth",Pubs & Bars,Free house,South West,Plymouth,REP-09,Cold call,2024-01-18,Lead,Lost,36100.0,0.0,2024-03-15,2024-02-02,Range gap,,SYNTHETIC
+OPP-0038,"Bramble Inn, Birmingham",Pubs & Bars,Managed pub group,Midlands,Birmingham,REP-03,Referral,2024-01-21,Negotiation,Lost,14900.0,0.0,2024-04-23,2024-04-14,Incumbent contract,,SYNTHETIC
+OPP-0039,"Tansy Table, Maidstone",Restaurants,Fine dining,London & South East,Maidstone,REP-01,Referral,2024-01-21,Proposal,Lost,15900.0,0.0,2024-05-14,2024-03-08,Price,,SYNTHETIC
+OPP-0040,"Saffron Mini Market, Croydon",Retail Stores,Specialist grocer,London & South East,Croydon,REP-02,Referral,2024-01-21,Negotiation,Won,6000.0,1.0,2024-05-16,2024-05-20,,C0319,SYNTHETIC
+OPP-0041,"Birch Convenience, Newcastle",Retail Stores,Convenience store,North East & Yorkshire,Newcastle,REP-07,Inbound web,2024-01-31,Qualified,Lost,22900.0,0.0,2024-05-23,2024-03-17,Delivery slots,,SYNTHETIC
+OPP-0042,"Pebble Dining Room, Derby",Restaurants,Casual dining,Midlands,Derby,REP-03,Referral,2024-02-05,Proposal,Lost,18300.0,0.0,2024-04-29,2024-04-05,Range gap,,SYNTHETIC
+OPP-0043,"Clover Tavern, Exeter",Pubs & Bars,Managed pub group,South West,Exeter,REP-09,Inbound web,2024-02-06,Proposal,Lost,16600.0,0.0,2024-05-08,2024-04-16,No decision,,SYNTHETIC
+OPP-0044,"Nettle Pantry, Brighton",Retail Stores,Forecourt,London & South East,Brighton,REP-02,Referral,2024-02-07,Negotiation,Won,17000.0,1.0,2024-04-10,2024-05-18,,C0316,SYNTHETIC
+OPP-0045,"Thistle Food Hall, Bath",Retail Stores,Forecourt,South West,Bath,REP-09,Inbound web,2024-02-08,Lead,Lost,13100.0,0.0,2024-05-27,2024-03-01,Range gap,,SYNTHETIC
+OPP-0046,"Meadow Court Hotel, Plymouth",Hotels,Independent hotel,South West,Plymouth,REP-09,Field sales,2024-02-08,Lead,Lost,10400.0,0.0,2024-04-16,2024-02-15,Price,,SYNTHETIC
+OPP-0047,"Rowan Arms, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-04,Field sales,2024-02-09,Lead,Lost,13400.0,0.0,2024-05-19,2024-02-20,No decision,,SYNTHETIC
+OPP-0048,"Rowan Arms, Birmingham",Pubs & Bars,Gastropub,Midlands,Birmingham,REP-04,Cold call,2024-02-19,Qualified,Lost,6300.0,0.0,2024-04-09,2024-04-06,Incumbent contract,,SYNTHETIC
+OPP-0049,"Hazel Mini Market, Bath",Retail Stores,Specialist grocer,South West,Bath,REP-10,Field sales,2024-02-21,Negotiation,Won,15200.0,1.0,2024-05-17,2024-07-05,,C0324,SYNTHETIC
+OPP-0050,"Fallow Grill, Leeds",Restaurants,Casual dining,North East & Yorkshire,Leeds,REP-07,Trade show,2024-02-27,Lead,Lost,3200.0,0.0,2024-05-18,2024-03-13,Credit terms,,SYNTHETIC
+OPP-0051,"Foxglove Inn, Maidstone",Pubs & Bars,Gastropub,London & South East,Maidstone,REP-02,Referral,2024-03-02,Qualified,Lost,3700.0,0.0,2024-06-02,2024-04-16,Price,,SYNTHETIC
+OPP-0052,"Brook Kitchen, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Trade show,2024-03-02,Lead,Lost,14300.0,0.0,2024-06-07,2024-03-27,Price,,SYNTHETIC
+OPP-0053,"Juniper Dining Room, Leicester",Restaurants,Fine dining,Midlands,Leicester,REP-03,Trade show,2024-03-03,Negotiation,Won,16000.0,1.0,2024-04-29,2024-05-19,,C0318,SYNTHETIC
+OPP-0054,"Gorse Dining Room, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-02,Field sales,2024-03-07,Qualified,Lost,20200.0,0.0,2024-05-22,2024-04-14,Delivery slots,,SYNTHETIC
+OPP-0055,"Wren Brasserie, Swansea",Restaurants,Quick service,Scotland & Wales,Swansea,REP-08,Trade show,2024-03-07,Negotiation,Won,59200.0,1.0,2024-06-20,2024-06-01,,C0321,SYNTHETIC
+OPP-0056,"Heron Inn, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-03,Inbound web,2024-03-09,Lead,Lost,22900.0,0.0,2024-07-23,2024-03-15,Credit terms,,SYNTHETIC
+OPP-0057,"Marlow Stores, Coventry",Retail Stores,Convenience store,Midlands,Coventry,REP-04,Field sales,2024-03-10,Negotiation,Won,18700.0,1.0,2024-04-21,2024-05-19,,C0317,SYNTHETIC
+OPP-0058,"Oakfield Court Hotel, Swansea",Hotels,Hotel group,Scotland & Wales,Swansea,REP-08,Inbound web,2024-03-12,Qualified,Lost,17000.0,0.0,2024-05-29,2024-04-20,No decision,,SYNTHETIC
+OPP-0059,"Larch Bistro, Preston",Restaurants,Casual dining,North West,Preston,REP-05,Inbound web,2024-03-15,Proposal,Lost,10300.0,0.0,2024-06-20,2024-06-08,Price,,SYNTHETIC
+OPP-0060,"Wren Grill, Plymouth",Restaurants,Quick service,South West,Plymouth,REP-09,Field sales,2024-03-16,Negotiation,Lost,35700.0,0.0,2024-05-17,2024-07-29,Incumbent contract,,SYNTHETIC
+OPP-0061,"Heron Kitchen, Glasgow",Restaurants,Fine dining,Scotland & Wales,Glasgow,REP-08,Inbound web,2024-03-16,Lead,Lost,24400.0,0.0,2024-05-28,2024-04-12,Incumbent contract,,SYNTHETIC
+OPP-0062,"Vetch Dining Room, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-02,Cold call,2024-03-16,Negotiation,Won,17900.0,1.0,2024-06-19,2024-05-26,,C0320,SYNTHETIC
+OPP-0063,"Bramble House Hotel, Newcastle",Hotels,Independent hotel,North East & Yorkshire,Newcastle,REP-07,Trade show,2024-03-21,Lead,Lost,30000.0,0.0,2024-06-28,2024-04-06,Incumbent contract,,SYNTHETIC
+OPP-0064,"Ashdown Dining Room, Leicester",Restaurants,Fine dining,Midlands,Leicester,REP-03,Cold call,2024-03-22,Lead,Lost,80900.0,0.0,2024-06-03,2024-04-08,No decision,,SYNTHETIC
+OPP-0065,"Nettle Taproom, York",Pubs & Bars,Gastropub,North East & Yorkshire,York,REP-07,Referral,2024-03-23,Lead,Lost,19700.0,0.0,2024-06-09,2024-04-07,Delivery slots,,SYNTHETIC
+OPP-0066,"Birch Grill, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-01,Field sales,2024-03-27,Qualified,Lost,27900.0,0.0,2024-07-26,2024-05-07,Incumbent contract,,SYNTHETIC
+OPP-0067,"Clover Lodge, Bristol",Hotels,Independent hotel,South West,Bristol,REP-09,Inbound web,2024-03-27,Negotiation,Won,33000.0,1.0,2024-06-18,2024-06-18,,C0322,SYNTHETIC
+OPP-0068,"Ashdown Lodge, Coventry",Hotels,Independent hotel,Midlands,Coventry,REP-04,Inbound web,2024-04-01,Lead,Lost,9900.0,0.0,2024-06-30,2024-04-17,Incumbent contract,,SYNTHETIC
+OPP-0069,"Wren Lodge, Maidstone",Hotels,Independent hotel,London & South East,Maidstone,REP-01,Inbound web,2024-04-01,Negotiation,Won,28300.0,1.0,2024-07-12,2024-06-25,,C0323,SYNTHETIC
+OPP-0070,"Millrace Kitchen, Birmingham",Restaurants,Casual dining,Midlands,Birmingham,REP-04,Referral,2024-04-02,Proposal,Lost,23400.0,0.0,2024-07-10,2024-05-17,Range gap,,SYNTHETIC
+OPP-0071,"Ashdown Lodge, Brighton",Hotels,Independent hotel,London & South East,Brighton,REP-02,Field sales,2024-04-03,Negotiation,Won,120000.0,1.0,2024-07-27,2024-08-20,,C0333,SYNTHETIC
+OPP-0072,"Umber Alehouse, Sheffield",Pubs & Bars,Gastropub,North East & Yorkshire,Sheffield,REP-07,Referral,2024-04-03,Lead,Lost,32100.0,0.0,2024-07-22,2024-04-11,Price,,SYNTHETIC
+OPP-0073,"Wren Taproom, Sheffield",Pubs & Bars,Free house,North East & Yorkshire,Sheffield,REP-07,Trade show,2024-04-03,Qualified,Lost,13300.0,0.0,2024-06-28,2024-05-25,Credit terms,,SYNTHETIC
+OPP-0074,"Millrace Taproom, Watford",Pubs & Bars,Gastropub,London & South East,Watford,REP-01,Inbound web,2024-04-04,Lead,Lost,30100.0,0.0,2024-06-04,2024-04-22,Range gap,,SYNTHETIC
+OPP-0075,"Umber Table, Sheffield",Restaurants,Casual dining,North East & Yorkshire,Sheffield,REP-07,Referral,2024-04-04,Lead,Lost,10200.0,0.0,2024-07-24,2024-04-26,Incumbent contract,,SYNTHETIC
+OPP-0076,"Bramble Grill, Leeds",Restaurants,Casual dining,North East & Yorkshire,Leeds,REP-07,Referral,2024-04-08,Lead,Lost,6300.0,0.0,2024-07-04,2024-04-15,Delivery slots,,SYNTHETIC
+OPP-0077,"Tansy Kitchen, Birmingham",Restaurants,Casual dining,Midlands,Birmingham,REP-03,Cold call,2024-04-14,Lead,Lost,5000.0,0.0,2024-07-25,2024-05-08,Delivery slots,,SYNTHETIC
+OPP-0078,"Orchard Pantry, Chester",Retail Stores,Specialist grocer,North West,Chester,REP-05,Field sales,2024-04-16,Qualified,Lost,11100.0,0.0,2024-08-15,2024-05-19,No decision,,SYNTHETIC
+OPP-0079,"Saffron Grill, Cardiff",Restaurants,Casual dining,Scotland & Wales,Cardiff,REP-08,Referral,2024-04-18,Negotiation,Won,10500.0,1.0,2024-05-28,2024-07-19,,C0325,SYNTHETIC
+OPP-0080,"Fennel Dining Room, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-04,Field sales,2024-04-19,Qualified,Lost,23000.0,0.0,2024-07-21,2024-06-05,Price,,SYNTHETIC
+OPP-0081,"Rowan Taproom, Preston",Pubs & Bars,Managed pub group,North West,Preston,REP-06,Trade show,2024-04-19,Negotiation,Lost,15700.0,0.0,2024-08-12,2024-07-29,Price,,SYNTHETIC
+OPP-0082,"Wren Mini Market, Edinburgh",Retail Stores,Specialist grocer,Scotland & Wales,Edinburgh,REP-08,Inbound web,2024-04-20,Negotiation,Won,12800.0,1.0,2024-08-11,2024-07-30,,C0326,SYNTHETIC
+OPP-0083,"Rowan Arms, Nottingham",Pubs & Bars,Managed pub group,Midlands,Nottingham,REP-03,Inbound web,2024-04-20,Lead,Lost,23100.0,0.0,2024-08-02,2024-05-01,No decision,,SYNTHETIC
+OPP-0084,"Barley Grill, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-02,Inbound web,2024-05-05,Qualified,Lost,14300.0,0.0,2024-07-20,2024-06-16,Delivery slots,,SYNTHETIC
+OPP-0085,"Juniper Tavern, Bolton",Pubs & Bars,Gastropub,North West,Bolton,REP-05,Referral,2024-05-05,Negotiation,Won,3000.0,1.0,2024-06-16,2024-08-01,,C0328,SYNTHETIC
+OPP-0086,"Vetch Pantry, Bath",Retail Stores,Forecourt,South West,Bath,REP-09,Field sales,2024-05-05,Negotiation,Won,6500.0,1.0,2024-08-15,2024-08-15,,C0330,SYNTHETIC
+OPP-0087,"Larch Tavern, Leicester",Pubs & Bars,Free house,Midlands,Leicester,REP-04,Field sales,2024-05-06,Lead,Lost,4100.0,0.0,2024-08-23,2024-05-23,Incumbent contract,,SYNTHETIC
+OPP-0088,"Barley Arms, Leicester",Pubs & Bars,Free house,Midlands,Leicester,REP-04,Referral,2024-05-07,Lead,Lost,83900.0,0.0,2024-06-27,2024-05-26,Price,,SYNTHETIC
+OPP-0089,"Fennel Court Hotel, Leeds",Hotels,Independent hotel,North East & Yorkshire,Leeds,REP-07,Field sales,2024-05-09,Qualified,Lost,11600.0,0.0,2024-08-11,2024-06-07,Incumbent contract,,SYNTHETIC
+OPP-0090,"Dovecote Inn, Coventry",Pubs & Bars,Gastropub,Midlands,Coventry,REP-04,Referral,2024-05-10,Lead,Lost,53000.0,0.0,2024-07-02,2024-05-23,No decision,,SYNTHETIC
+OPP-0091,"Sorrel Grill, Derby",Restaurants,Fine dining,Midlands,Derby,REP-03,Cold call,2024-05-13,Negotiation,Won,3000.0,1.0,2024-08-26,2024-08-18,,C0331,SYNTHETIC
+OPP-0092,"Linden Taproom, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-04,Cold call,2024-05-18,Lead,Lost,60600.0,0.0,2024-10-02,2024-06-15,Delivery slots,,SYNTHETIC
+OPP-0093,"Cedar Arms, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-06,Inbound web,2024-05-18,Negotiation,Lost,9200.0,0.0,2024-08-05,2024-07-18,Incumbent contract,,SYNTHETIC
+OPP-0094,"Clover Taproom, Hull",Pubs & Bars,Managed pub group,North East & Yorkshire,Hull,REP-07,Cold call,2024-05-20,Lead,Lost,5400.0,0.0,2024-08-13,2024-05-30,Price,,SYNTHETIC
+OPP-0095,"Dovecote Grill, Bristol",Restaurants,Fine dining,South West,Bristol,REP-09,Inbound web,2024-05-25,Qualified,Lost,8400.0,0.0,2024-09-10,2024-07-03,Price,,SYNTHETIC
+OPP-0096,"Oakfield Arms, Croydon",Pubs & Bars,Free house,London & South East,Croydon,REP-01,Cold call,2024-05-28,Negotiation,Won,12700.0,1.0,2024-07-17,2024-08-19,,C0332,SYNTHETIC
+OPP-0097,"Ashdown House Hotel, Plymouth",Hotels,Independent hotel,South West,Plymouth,REP-09,Field sales,2024-05-30,Qualified,Lost,5200.0,0.0,2024-08-14,2024-06-30,Credit terms,,SYNTHETIC
+OPP-0098,"Larch Food Hall, Derby",Retail Stores,Convenience store,Midlands,Derby,REP-04,Referral,2024-06-01,Qualified,Lost,30800.0,0.0,2024-09-10,2024-06-25,Credit terms,,SYNTHETIC
+OPP-0099,"Ember Taproom, Taunton",Pubs & Bars,Gastropub,South West,Taunton,REP-09,Cold call,2024-06-07,Proposal,Lost,22600.0,0.0,2024-09-20,2024-08-31,Price,,SYNTHETIC
+OPP-0100,"Kestrel Taproom, Derby",Pubs & Bars,Managed pub group,Midlands,Derby,REP-04,Cold call,2024-06-07,Lead,Lost,4800.0,0.0,2024-08-28,2024-06-26,Incumbent contract,,SYNTHETIC
+OPP-0101,"Kestrel Table, Exeter",Restaurants,Casual dining,South West,Exeter,REP-09,Inbound web,2024-06-08,Negotiation,Won,15200.0,1.0,2024-10-03,2024-08-01,,C0327,SYNTHETIC
+OPP-0102,"Ivy Lodge, Chester",Hotels,Independent hotel,North West,Chester,REP-05,Referral,2024-06-08,Negotiation,Won,8000.0,1.0,2024-09-04,2024-08-12,,C0329,SYNTHETIC
+OPP-0103,"Wren House Hotel, Coventry",Hotels,Country house,Midlands,Coventry,REP-03,Referral,2024-06-10,Negotiation,Won,13400.0,1.0,2024-09-20,2024-08-21,,C0334,SYNTHETIC
+OPP-0104,"Meadow Kitchen, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-01,Inbound web,2024-06-13,Negotiation,Lost,33800.0,0.0,2024-08-31,2024-10-11,No decision,,SYNTHETIC
+OPP-0105,"Wren Dining Room, Guildford",Restaurants,Fine dining,London & South East,Guildford,REP-01,Referral,2024-06-20,Negotiation,Won,17200.0,1.0,2024-08-24,2024-09-09,,C0335,SYNTHETIC
+OPP-0106,"Larch Mini Market, Plymouth",Retail Stores,Forecourt,South West,Plymouth,REP-09,Trade show,2024-06-21,Lead,Lost,57100.0,0.0,2024-09-18,2024-07-14,Price,,SYNTHETIC
+OPP-0107,"Brook Arms, Croydon",Pubs & Bars,Gastropub,London & South East,Croydon,REP-01,Inbound web,2024-06-23,Lead,Lost,6200.0,0.0,2024-08-15,2024-07-14,No decision,,SYNTHETIC
+OPP-0108,"Sorrel Alehouse, Chester",Pubs & Bars,Free house,North West,Chester,REP-05,Inbound web,2024-06-25,Lead,Lost,6300.0,0.0,2024-09-10,2024-07-18,Range gap,,SYNTHETIC
+OPP-0109,"Thistle Taproom, Taunton",Pubs & Bars,Free house,South West,Taunton,REP-10,Field sales,2024-06-25,Proposal,Lost,11500.0,0.0,2024-09-25,2024-08-24,Incumbent contract,,SYNTHETIC
+OPP-0110,"Vetch Stores, Leicester",Retail Stores,Forecourt,Midlands,Leicester,REP-04,Inbound web,2024-07-06,Proposal,Lost,11700.0,0.0,2024-10-17,2024-09-18,Price,,SYNTHETIC
+OPP-0111,"Thistle Taproom, Manchester",Pubs & Bars,Free house,North West,Manchester,REP-06,Cold call,2024-07-06,Negotiation,Lost,12600.0,0.0,2024-09-21,2024-10-20,Range gap,,SYNTHETIC
+OPP-0112,"Meadow House Hotel, Maidstone",Hotels,Hotel group,London & South East,Maidstone,REP-01,Inbound web,2024-07-15,Lead,Lost,15100.0,0.0,2024-11-11,2024-07-25,Price,,SYNTHETIC
+OPP-0113,"Juniper Taproom, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-01,Inbound web,2024-07-16,Lead,Lost,58000.0,0.0,2024-10-21,2024-07-30,Incumbent contract,,SYNTHETIC
+OPP-0114,"Millrace Bistro, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Inbound web,2024-07-17,Negotiation,Won,11900.0,1.0,2024-10-06,2024-09-15,,C0336,SYNTHETIC
+OPP-0115,"Copper Bistro, Birmingham",Restaurants,Casual dining,Midlands,Birmingham,REP-04,Cold call,2024-07-17,Qualified,Lost,18300.0,0.0,2024-11-18,2024-09-04,Price,,SYNTHETIC
+OPP-0116,"Clover Stores, Brighton",Retail Stores,Specialist grocer,London & South East,Brighton,REP-01,Referral,2024-07-17,Lead,Lost,53300.0,0.0,2024-09-28,2024-08-03,Price,,SYNTHETIC
+OPP-0117,"Amber Mini Market, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Trade show,2024-07-17,Lead,Lost,4600.0,0.0,2024-11-09,2024-08-02,Price,,SYNTHETIC
+OPP-0118,"Cedar Pantry, Exeter",Retail Stores,Forecourt,South West,Exeter,REP-09,Field sales,2024-07-26,Lead,Lost,16800.0,0.0,2024-10-20,2024-08-08,Price,,SYNTHETIC
+OPP-0119,"Vetch Park Hotel, Glasgow",Hotels,Country house,Scotland & Wales,Glasgow,REP-08,Inbound web,2024-07-27,Qualified,Lost,17600.0,0.0,2024-11-03,2024-09-14,Credit terms,,SYNTHETIC
+OPP-0120,"Fallow Grill, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-03,Cold call,2024-07-29,Negotiation,Lost,20700.0,0.0,2024-10-09,2024-11-26,Incumbent contract,,SYNTHETIC
+OPP-0121,"Saffron Inn, Dundee",Pubs & Bars,Managed pub group,Scotland & Wales,Dundee,REP-08,Field sales,2024-07-30,Lead,Lost,31800.0,0.0,2024-11-05,2024-08-17,Incumbent contract,,SYNTHETIC
+OPP-0122,"Vetch Alehouse, Croydon",Pubs & Bars,Managed pub group,London & South East,Croydon,REP-01,Inbound web,2024-07-30,Qualified,Lost,4600.0,0.0,2024-10-14,2024-09-25,Price,,SYNTHETIC
+OPP-0123,"Wren Dining Room, Reading",Restaurants,Quick service,London & South East,Reading,REP-02,Cold call,2024-07-30,Proposal,Lost,16900.0,0.0,2024-10-27,2024-09-25,Delivery slots,,SYNTHETIC
+OPP-0124,"Cedar Grill, Newcastle",Restaurants,Quick service,North East & Yorkshire,Newcastle,REP-07,Inbound web,2024-08-05,Proposal,Lost,16200.0,0.0,2024-10-28,2024-10-16,Delivery slots,,SYNTHETIC
+OPP-0125,"Larch House Hotel, Taunton",Hotels,Independent hotel,South West,Taunton,REP-09,Field sales,2024-08-05,Lead,Lost,10700.0,0.0,2024-10-13,2024-08-16,Price,,SYNTHETIC
+OPP-0126,"Heron Table, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Trade show,2024-08-07,Lead,Lost,15900.0,0.0,2024-11-05,2024-08-29,Delivery slots,,SYNTHETIC
+OPP-0127,"Amber Dining Room, Bath",Restaurants,Quick service,South West,Bath,REP-09,Field sales,2024-08-08,Negotiation,Won,21400.0,1.0,2024-11-15,2024-11-06,,C0339,SYNTHETIC
+OPP-0128,"Orchard Arms, Manchester",Pubs & Bars,Free house,North West,Manchester,REP-05,Inbound web,2024-08-08,Lead,Lost,13500.0,0.0,2024-10-25,2024-08-29,Delivery slots,,SYNTHETIC
+OPP-0129,"Hazel Tavern, Watford",Pubs & Bars,Free house,London & South East,Watford,REP-01,Inbound web,2024-08-08,Lead,Lost,11900.0,0.0,2024-11-12,2024-08-18,Price,,SYNTHETIC
+OPP-0130,"Brook Table, Hull",Restaurants,Fine dining,North East & Yorkshire,Hull,REP-07,Referral,2024-08-12,Lead,Lost,15000.0,0.0,2024-11-05,2024-08-27,Price,,SYNTHETIC
+OPP-0131,"Kestrel Food Hall, Exeter",Retail Stores,Convenience store,South West,Exeter,REP-10,Field sales,2024-08-12,Negotiation,Won,7200.0,1.0,2024-11-15,2024-11-03,,C0338,SYNTHETIC
+OPP-0132,"Rowan Convenience, Hull",Retail Stores,Forecourt,North East & Yorkshire,Hull,REP-07,Inbound web,2024-08-14,Proposal,Lost,34700.0,0.0,2024-11-19,2024-10-13,Price,,SYNTHETIC
+OPP-0133,"Willow Lodge, Watford",Hotels,Independent hotel,London & South East,Watford,REP-01,Field sales,2024-08-14,Lead,Lost,14400.0,0.0,2024-10-28,2024-09-03,Price,,SYNTHETIC
+OPP-0134,"Juniper Kitchen, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-04,Cold call,2024-08-14,Lead,Lost,5600.0,0.0,2024-11-02,2024-09-03,Price,,SYNTHETIC
+OPP-0135,"Ember Bistro, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-02,Referral,2024-08-19,Negotiation,Won,32600.0,1.0,2024-11-03,2024-10-16,,C0337,SYNTHETIC
+OPP-0136,"Ivy Alehouse, Plymouth",Pubs & Bars,Gastropub,South West,Plymouth,REP-09,Field sales,2024-08-20,Lead,Lost,5700.0,0.0,2024-12-06,2024-08-27,Incumbent contract,,SYNTHETIC
+OPP-0137,"Ivy Alehouse, Nottingham",Pubs & Bars,Free house,Midlands,Nottingham,REP-04,Field sales,2024-08-23,Qualified,Lost,14400.0,0.0,2024-11-20,2024-09-26,Incumbent contract,,SYNTHETIC
+OPP-0138,"Copper Court Hotel, Maidstone",Hotels,Independent hotel,London & South East,Maidstone,REP-01,Inbound web,2024-08-23,Lead,Lost,4600.0,0.0,2024-12-10,2024-09-04,Delivery slots,,SYNTHETIC
+OPP-0139,"Bramble Dining Room, York",Restaurants,Casual dining,North East & Yorkshire,York,REP-07,Field sales,2024-08-26,Lead,Lost,6300.0,0.0,2024-11-17,2024-09-27,Delivery slots,,SYNTHETIC
+OPP-0140,"Gorse Stores, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Inbound web,2024-09-03,Negotiation,Won,16100.0,1.0,2024-12-22,2024-12-14,,C0342,SYNTHETIC
+OPP-0141,"Oakfield Kitchen, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Inbound web,2024-09-07,Qualified,Lost,39000.0,0.0,2024-12-30,2024-11-12,Price,,SYNTHETIC
+OPP-0142,"Barley Court Hotel, Croydon",Hotels,Independent hotel,London & South East,Croydon,REP-01,Field sales,2024-09-12,Qualified,Lost,45900.0,0.0,2024-12-09,2024-10-21,Delivery slots,,SYNTHETIC
+OPP-0143,"Larch Brasserie, Preston",Restaurants,Casual dining,North West,Preston,REP-05,Inbound web,2024-09-15,Proposal,Lost,7700.0,0.0,2024-11-23,2024-12-17,Incumbent contract,,SYNTHETIC
+OPP-0144,"Clover Stores, Croydon",Retail Stores,Specialist grocer,London & South East,Croydon,REP-01,Field sales,2024-09-16,Qualified,Lost,14800.0,0.0,2024-11-25,2024-10-29,No decision,,SYNTHETIC
+OPP-0145,"Hazel Stores, Reading",Retail Stores,Convenience store,London & South East,Reading,REP-02,Cold call,2024-09-23,Negotiation,Won,8300.0,1.0,2024-12-27,2025-01-04,,C0344,SYNTHETIC
+OPP-0146,"Vetch Arms, Watford",Pubs & Bars,Gastropub,London & South East,Watford,REP-01,Referral,2024-09-29,Negotiation,Won,5000.0,1.0,2024-11-08,2024-12-20,,C0343,SYNTHETIC
+OPP-0147,"Saffron Inn, York",Pubs & Bars,Free house,North East & Yorkshire,York,REP-07,Referral,2024-09-29,Proposal,Lost,6900.0,0.0,2025-01-26,2024-12-11,Price,,SYNTHETIC
+OPP-0148,"Oakfield Grill, Taunton",Restaurants,Casual dining,South West,Taunton,REP-10,Referral,2024-10-01,Negotiation,Won,8600.0,1.0,2024-12-05,2024-12-02,,C0340,SYNTHETIC
+OPP-0149,"Cedar Grill, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Inbound web,2024-10-02,Negotiation,Won,18800.0,1.0,2025-01-18,2024-12-09,,C0341,SYNTHETIC
+OPP-0150,"Ashdown Convenience, Watford",Retail Stores,Forecourt,London & South East,Watford,REP-02,Cold call,2024-10-07,Lead,Lost,13800.0,0.0,2025-01-11,2024-10-20,Delivery slots,,SYNTHETIC
+OPP-0151,"Juniper Tavern, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-05,Referral,2024-10-10,Lead,Lost,7400.0,0.0,2025-01-24,2024-10-24,Price,,SYNTHETIC
+OPP-0152,"Dovecote Table, Edinburgh",Restaurants,Quick service,Scotland & Wales,Edinburgh,REP-08,Referral,2024-10-12,Negotiation,Lost,15800.0,0.0,2025-01-12,2025-01-21,No decision,,SYNTHETIC
+OPP-0153,"Bramble Taproom, Hull",Pubs & Bars,Free house,North East & Yorkshire,Hull,REP-07,Cold call,2024-10-13,Qualified,Lost,25700.0,0.0,2025-01-06,2024-11-18,Price,,SYNTHETIC
+OPP-0154,"Hazel Park Hotel, Leicester",Hotels,Independent hotel,Midlands,Leicester,REP-04,Inbound web,2024-10-14,Lead,Lost,7000.0,0.0,2025-01-09,2024-10-29,Price,,SYNTHETIC
+OPP-0155,"Elder Inn, Maidstone",Pubs & Bars,Gastropub,London & South East,Maidstone,REP-01,Referral,2024-10-18,Negotiation,Won,4400.0,1.0,2025-01-25,2025-02-23,,C0352,SYNTHETIC
+OPP-0156,"Millrace Lodge, Watford",Hotels,Independent hotel,London & South East,Watford,REP-01,Trade show,2024-10-19,Proposal,Lost,4300.0,0.0,2025-01-03,2024-12-05,Credit terms,,SYNTHETIC
+OPP-0157,"Bramble Alehouse, Leeds",Pubs & Bars,Free house,North East & Yorkshire,Leeds,REP-07,Cold call,2024-10-20,Lead,Lost,14200.0,0.0,2025-01-18,2024-11-06,No decision,,SYNTHETIC
+OPP-0158,"Gorse Food Hall, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Trade show,2024-10-22,Lead,Lost,8000.0,0.0,2025-02-01,2024-11-27,Price,,SYNTHETIC
+OPP-0159,"Saffron Kitchen, Reading",Restaurants,Casual dining,London & South East,Reading,REP-02,Trade show,2024-10-23,Negotiation,Won,28600.0,1.0,2025-02-13,2025-01-26,,C0347,SYNTHETIC
+OPP-0160,"Barley Grill, Birmingham",Restaurants,Casual dining,Midlands,Birmingham,REP-03,Referral,2024-10-24,Proposal,Lost,26300.0,0.0,2025-02-09,2025-01-23,Price,,SYNTHETIC
+OPP-0161,"Cedar Table, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-01,Field sales,2024-10-27,Negotiation,Won,6500.0,1.0,2025-01-18,2025-02-17,,C0350,SYNTHETIC
+OPP-0162,"Thistle Bistro, Cardiff",Restaurants,Casual dining,Scotland & Wales,Cardiff,REP-08,Inbound web,2024-10-28,Negotiation,Lost,4200.0,0.0,2025-02-15,2025-01-14,No decision,,SYNTHETIC
+OPP-0163,"Millrace Pantry, Nottingham",Retail Stores,Specialist grocer,Midlands,Nottingham,REP-03,Referral,2024-10-28,Negotiation,Won,20500.0,1.0,2025-01-04,2025-02-06,,C0349,SYNTHETIC
+OPP-0164,"Elder Brasserie, Bath",Restaurants,Fine dining,South West,Bath,REP-10,Trade show,2024-10-28,Qualified,Lost,6300.0,0.0,2025-02-28,2024-11-23,Range gap,,SYNTHETIC
+OPP-0165,"Ember Tavern, Derby",Pubs & Bars,Managed pub group,Midlands,Derby,REP-03,Inbound web,2024-10-29,Lead,Lost,16800.0,0.0,2024-12-16,2024-11-09,Incumbent contract,,SYNTHETIC
+OPP-0166,"Elder Grill, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-02,Referral,2024-11-02,Negotiation,Won,10500.0,1.0,2025-02-09,2025-01-16,,C0345,SYNTHETIC
+OPP-0167,"Barley Mini Market, Newcastle",Retail Stores,Convenience store,North East & Yorkshire,Newcastle,REP-07,Referral,2024-11-06,Qualified,Lost,8300.0,0.0,2025-03-04,2024-12-26,Price,,SYNTHETIC
+OPP-0168,"Rowan Tavern, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-03,Field sales,2024-11-07,Negotiation,Won,20300.0,1.0,2025-02-06,2025-03-06,,C0356,SYNTHETIC
+OPP-0169,"Vetch Tavern, Guildford",Pubs & Bars,Free house,London & South East,Guildford,REP-02,Field sales,2024-11-07,Qualified,Lost,6000.0,0.0,2025-01-15,2024-12-22,Incumbent contract,,SYNTHETIC
+OPP-0170,"Heron Grill, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Trade show,2024-11-10,Qualified,Lost,14400.0,0.0,2025-03-30,2025-01-23,Delivery slots,,SYNTHETIC
+OPP-0171,"Fennel Pantry, Preston",Retail Stores,Specialist grocer,North West,Preston,REP-05,Field sales,2024-11-12,Negotiation,Lost,16000.0,0.0,2025-03-02,2025-02-08,Price,,SYNTHETIC
+OPP-0172,"Dovecote Pantry, Guildford",Retail Stores,Convenience store,London & South East,Guildford,REP-01,Cold call,2024-11-13,Negotiation,Won,4500.0,1.0,2025-02-04,2025-01-18,,C0346,SYNTHETIC
+OPP-0173,"Foxglove Convenience, Leicester",Retail Stores,Convenience store,Midlands,Leicester,REP-03,Referral,2024-11-14,Lead,Lost,4600.0,0.0,2025-02-24,2024-11-27,Price,,SYNTHETIC
+OPP-0174,"Pebble Taproom, York",Pubs & Bars,Free house,North East & Yorkshire,York,REP-07,Referral,2024-11-15,Lead,Lost,19300.0,0.0,2025-04-06,2024-11-28,Delivery slots,,SYNTHETIC
+OPP-0175,"Dovecote Grill, Nottingham",Restaurants,Casual dining,Midlands,Nottingham,REP-03,Inbound web,2024-11-15,Negotiation,Won,9300.0,1.0,2025-03-01,2025-02-04,,C0348,SYNTHETIC
+OPP-0176,"Umber Brasserie, Guildford",Restaurants,Quick service,London & South East,Guildford,REP-02,Trade show,2024-11-15,Negotiation,Lost,19700.0,0.0,2025-01-23,2025-02-21,Delivery slots,,SYNTHETIC
+OPP-0177,"Fennel Table, Reading",Restaurants,Fine dining,London & South East,Reading,REP-02,Field sales,2024-11-19,Negotiation,Won,37100.0,1.0,2025-01-25,2025-03-28,,C0359,SYNTHETIC
+OPP-0178,"Hazel Park Hotel, Taunton",Hotels,Country house,South West,Taunton,REP-10,Referral,2024-11-28,Negotiation,Won,3000.0,1.0,2025-02-13,2025-03-05,,C0355,SYNTHETIC
+OPP-0179,"Marlow Alehouse, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-05,Field sales,2024-12-01,Negotiation,Lost,11400.0,0.0,2025-02-19,2025-02-22,Price,,SYNTHETIC
+OPP-0180,"Vetch Bistro, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-04,Field sales,2024-12-02,Negotiation,Won,10600.0,1.0,2025-04-13,2025-02-25,,C0353,SYNTHETIC
+OPP-0181,"Bramble Arms, York",Pubs & Bars,Free house,North East & Yorkshire,York,REP-07,Field sales,2024-12-07,Lead,Lost,20300.0,0.0,2025-03-10,2025-01-01,Delivery slots,,SYNTHETIC
+OPP-0182,"Willow Arms, Taunton",Pubs & Bars,Gastropub,South West,Taunton,REP-09,Cold call,2024-12-08,Lead,Lost,15500.0,0.0,2025-03-11,2024-12-29,Price,,SYNTHETIC
+OPP-0183,"Juniper Dining Room, Manchester",Restaurants,Fine dining,North West,Manchester,REP-05,Inbound web,2024-12-09,Lead,Lost,76200.0,0.0,2025-02-26,2024-12-26,Price,,SYNTHETIC
+OPP-0184,"Dovecote Table, Swansea",Restaurants,Quick service,Scotland & Wales,Swansea,REP-08,Cold call,2024-12-13,Lead,Lost,9300.0,0.0,2025-03-08,2025-01-17,Incumbent contract,,SYNTHETIC
+OPP-0185,"Larch Arms, Bath",Pubs & Bars,Gastropub,South West,Bath,REP-10,Cold call,2024-12-14,Qualified,Lost,24100.0,0.0,2025-03-16,2025-01-14,Incumbent contract,,SYNTHETIC
+OPP-0186,"Vetch Pantry, Nottingham",Retail Stores,Convenience store,Midlands,Nottingham,REP-04,Cold call,2024-12-18,Lead,Lost,10300.0,0.0,2025-04-24,2025-01-15,Price,,SYNTHETIC
+OPP-0187,"Linden Bistro, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Field sales,2024-12-19,Proposal,Lost,18500.0,0.0,2025-03-07,2025-02-23,Credit terms,,SYNTHETIC
+OPP-0188,"Pebble Bistro, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-02,Field sales,2024-12-19,Negotiation,Won,26000.0,1.0,2025-03-08,2025-03-24,,C0358,SYNTHETIC
+OPP-0189,"Umber Table, Birmingham",Restaurants,Quick service,Midlands,Birmingham,REP-03,Inbound web,2024-12-20,Negotiation,Won,10700.0,1.0,2025-04-02,2025-02-23,,C0351,SYNTHETIC
+OPP-0190,"Brook Brasserie, Bolton",Restaurants,Casual dining,North West,Bolton,REP-05,Inbound web,2024-12-20,Negotiation,Won,44900.0,1.0,2025-04-05,2025-03-02,,C0354,SYNTHETIC
+OPP-0191,"Amber Alehouse, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-05,Inbound web,2024-12-20,Negotiation,Won,16500.0,1.0,2025-04-17,2025-03-07,,C0357,SYNTHETIC
+OPP-0192,"Nettle Court Hotel, Nottingham",Hotels,Independent hotel,Midlands,Nottingham,REP-04,Trade show,2024-12-24,Qualified,Lost,4500.0,0.0,2025-03-26,2025-01-18,Range gap,,SYNTHETIC
+OPP-0193,"Marlow Brasserie, Taunton",Restaurants,Casual dining,South West,Taunton,REP-10,Field sales,2024-12-24,Lead,Lost,3600.0,0.0,2025-02-24,2025-01-06,Price,,SYNTHETIC
+OPP-0194,"Birch Court Hotel, Brighton",Hotels,Hotel group,London & South East,Brighton,REP-02,Inbound web,2024-12-24,Negotiation,Lost,14900.0,0.0,2025-03-02,2025-04-06,Price,,SYNTHETIC
+OPP-0195,"Kestrel House Hotel, Edinburgh",Hotels,Independent hotel,Scotland & Wales,Edinburgh,REP-08,Field sales,2024-12-26,Lead,Lost,3000.0,0.0,2025-03-02,2025-01-11,Price,,SYNTHETIC
+OPP-0196,"Ember Arms, Leicester",Pubs & Bars,Managed pub group,Midlands,Leicester,REP-04,Field sales,2025-01-02,Qualified,Lost,19400.0,0.0,2025-03-23,2025-02-27,Price,,SYNTHETIC
+OPP-0197,"Juniper Brasserie, Maidstone",Restaurants,Fine dining,London & South East,Maidstone,REP-02,Cold call,2025-01-10,Negotiation,Lost,12400.0,0.0,2025-04-12,2025-03-21,Price,,SYNTHETIC
+OPP-0198,"Brook Lodge, Bolton",Hotels,Independent hotel,North West,Bolton,REP-06,Inbound web,2025-01-12,Negotiation,Lost,4900.0,0.0,2025-03-25,2025-05-25,Price,,SYNTHETIC
+OPP-0199,"Umber Food Hall, Birmingham",Retail Stores,Forecourt,Midlands,Birmingham,REP-03,Inbound web,2025-01-13,Lead,Lost,52800.0,0.0,2025-04-30,2025-03-04,Range gap,,SYNTHETIC
+OPP-0200,"Cedar Food Hall, Liverpool",Retail Stores,Specialist grocer,North West,Liverpool,REP-06,Trade show,2025-01-19,Proposal,Lost,3900.0,0.0,2025-03-25,2025-03-29,Incumbent contract,,SYNTHETIC
+OPP-0201,"Barley Inn, Maidstone",Pubs & Bars,Gastropub,London & South East,Maidstone,REP-01,Referral,2025-01-20,Proposal,Lost,11800.0,0.0,2025-04-24,2025-03-17,Price,,SYNTHETIC
+OPP-0202,"Pebble Kitchen, Watford",Restaurants,Fine dining,London & South East,Watford,REP-02,Field sales,2025-01-20,Qualified,Lost,19500.0,0.0,2025-04-22,2025-02-25,Incumbent contract,,SYNTHETIC
+OPP-0203,"Ashdown Brasserie, Derby",Restaurants,Fine dining,Midlands,Derby,REP-03,Referral,2025-01-25,Qualified,Lost,12500.0,0.0,2025-05-14,2025-03-12,Incumbent contract,,SYNTHETIC
+OPP-0204,"Saffron Arms, Cardiff",Pubs & Bars,Gastropub,Scotland & Wales,Cardiff,REP-08,Referral,2025-01-25,Negotiation,Won,23000.0,1.0,2025-04-02,2025-04-18,,C0361,SYNTHETIC
+OPP-0205,"Dovecote Brasserie, Preston",Restaurants,Fine dining,North West,Preston,REP-06,Cold call,2025-01-26,Lead,Lost,13100.0,0.0,2025-05-20,2025-02-09,Price,,SYNTHETIC
+OPP-0206,"Kestrel Grill, Plymouth",Restaurants,Fine dining,South West,Plymouth,REP-10,Field sales,2025-01-29,Negotiation,Won,14100.0,1.0,2025-03-26,2025-04-06,,C0360,SYNTHETIC
+OPP-0207,"Meadow Brasserie, Watford",Restaurants,Fine dining,London & South East,Watford,REP-02,Cold call,2025-01-29,Lead,Lost,18100.0,0.0,2025-05-20,2025-02-24,Price,,SYNTHETIC
+OPP-0208,"Larch Dining Room, Derby",Restaurants,Quick service,Midlands,Derby,REP-03,Cold call,2025-02-04,Lead,Lost,21600.0,0.0,2025-03-30,2025-02-14,Delivery slots,,SYNTHETIC
+OPP-0209,"Saffron Lodge, Plymouth",Hotels,Independent hotel,South West,Plymouth,REP-09,Trade show,2025-02-05,Lead,Lost,21000.0,0.0,2025-04-30,2025-02-15,Price,,SYNTHETIC
+OPP-0210,"Ashdown Stores, Nottingham",Retail Stores,Forecourt,Midlands,Nottingham,REP-04,Inbound web,2025-02-06,Lead,Lost,7800.0,0.0,2025-04-21,2025-02-15,Range gap,,SYNTHETIC
+OPP-0211,"Thistle Table, Leicester",Restaurants,Quick service,Midlands,Leicester,REP-04,Inbound web,2025-02-09,Lead,Lost,13900.0,0.0,2025-04-30,2025-02-25,Incumbent contract,,SYNTHETIC
+OPP-0212,"Fallow Taproom, Bolton",Pubs & Bars,Free house,North West,Bolton,REP-05,Trade show,2025-02-09,Qualified,Lost,23800.0,0.0,2025-04-02,2025-04-18,Price,,SYNTHETIC
+OPP-0213,"Kestrel Court Hotel, Hull",Hotels,Country house,North East & Yorkshire,Hull,REP-07,Referral,2025-02-19,Lead,Lost,19700.0,0.0,2025-05-24,2025-03-01,Delivery slots,,SYNTHETIC
+OPP-0214,"Millrace Inn, Glasgow",Pubs & Bars,Managed pub group,Scotland & Wales,Glasgow,REP-08,Cold call,2025-02-21,Lead,Lost,10300.0,0.0,2025-03-21,2025-03-02,No decision,,SYNTHETIC
+OPP-0215,"Vetch Brasserie, Birmingham",Restaurants,Casual dining,Midlands,Birmingham,REP-03,Referral,2025-02-23,Negotiation,Won,20100.0,1.0,2025-06-12,2025-05-03,,C0363,SYNTHETIC
+OPP-0216,"Kestrel Alehouse, Croydon",Pubs & Bars,Free house,London & South East,Croydon,REP-02,Referral,2025-02-23,Lead,Lost,48500.0,0.0,2025-06-11,2025-03-17,No decision,,SYNTHETIC
+OPP-0217,"Millrace Stores, Maidstone",Retail Stores,Convenience store,London & South East,Maidstone,REP-02,Cold call,2025-02-24,Negotiation,Won,10900.0,1.0,2025-05-07,2025-04-25,,C0362,SYNTHETIC
+OPP-0218,"Saffron Grill, Bristol",Restaurants,Casual dining,South West,Bristol,REP-09,Cold call,2025-02-25,Lead,Lost,65500.0,0.0,2025-06-12,2025-03-17,Incumbent contract,,SYNTHETIC
+OPP-0219,"Marlow Lodge, Birmingham",Hotels,Hotel group,Midlands,Birmingham,REP-03,Referral,2025-02-26,Qualified,Lost,8600.0,0.0,2025-05-12,2025-04-14,Incumbent contract,,SYNTHETIC
+OPP-0220,"Fennel Lodge, Bolton",Hotels,Hotel group,North West,Bolton,REP-05,Field sales,2025-02-26,Negotiation,Lost,11700.0,0.0,2025-06-22,2025-06-02,Delivery slots,,SYNTHETIC
+OPP-0221,"Thistle Inn, Bolton",Pubs & Bars,Gastropub,North West,Bolton,REP-05,Field sales,2025-03-01,Qualified,Lost,11000.0,0.0,2025-07-09,2025-04-11,Incumbent contract,,SYNTHETIC
+OPP-0222,"Vetch House Hotel, Maidstone",Hotels,Hotel group,London & South East,Maidstone,REP-02,Field sales,2025-03-02,Lead,Lost,6600.0,0.0,2025-05-25,2025-03-12,Price,,SYNTHETIC
+OPP-0223,"Foxglove Food Hall, Leicester",Retail Stores,Specialist grocer,Midlands,Leicester,REP-04,Inbound web,2025-03-05,Negotiation,Lost,8500.0,0.0,2025-05-29,2025-06-21,Credit terms,,SYNTHETIC
+OPP-0224,"Clover Brasserie, Manchester",Restaurants,Quick service,North West,Manchester,REP-06,Trade show,2025-03-06,Negotiation,Won,15800.0,1.0,2025-06-03,2025-07-12,,C0368,SYNTHETIC
+OPP-0225,"Larch Arms, Taunton",Pubs & Bars,Gastropub,South West,Taunton,REP-09,Trade show,2025-03-07,Qualified,Lost,7400.0,0.0,2025-06-03,2025-05-03,Range gap,,SYNTHETIC
+OPP-0226,"Bramble Convenience, Exeter",Retail Stores,Convenience store,South West,Exeter,REP-10,Referral,2025-03-11,Qualified,Lost,18500.0,0.0,2025-06-28,2025-04-16,Incumbent contract,,SYNTHETIC
+OPP-0227,"Millrace Table, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-02,Trade show,2025-03-12,Proposal,Lost,44900.0,0.0,2025-06-29,2025-05-20,Delivery slots,,SYNTHETIC
+OPP-0228,"Copper Table, Chester",Restaurants,Casual dining,North West,Chester,REP-05,Field sales,2025-03-13,Negotiation,Won,15200.0,1.0,2025-06-04,2025-05-31,,C0364,SYNTHETIC
+OPP-0229,"Meadow Brasserie, Leicester",Restaurants,Fine dining,Midlands,Leicester,REP-04,Field sales,2025-03-15,Qualified,Lost,24700.0,0.0,2025-06-10,2025-04-18,Delivery slots,,SYNTHETIC
+OPP-0230,"Brook Convenience, Brighton",Retail Stores,Forecourt,London & South East,Brighton,REP-02,Cold call,2025-03-16,Qualified,Lost,3000.0,0.0,2025-06-02,2025-04-22,Incumbent contract,,SYNTHETIC
+OPP-0231,"Rowan Dining Room, Leeds",Restaurants,Fine dining,North East & Yorkshire,Leeds,REP-07,Trade show,2025-03-16,Lead,Lost,31400.0,0.0,2025-05-23,2025-04-01,Incumbent contract,,SYNTHETIC
+OPP-0232,"Umber Park Hotel, Hull",Hotels,Independent hotel,North East & Yorkshire,Hull,REP-07,Inbound web,2025-03-19,Qualified,Lost,16400.0,0.0,2025-06-16,2025-04-27,Delivery slots,,SYNTHETIC
+OPP-0233,"Meadow Bistro, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-04,Referral,2025-03-21,Negotiation,Won,12200.0,1.0,2025-07-04,2025-07-06,,C0367,SYNTHETIC
+OPP-0234,"Millrace Kitchen, Plymouth",Restaurants,Casual dining,South West,Plymouth,REP-09,Field sales,2025-03-24,Lead,Lost,20300.0,0.0,2025-06-05,2025-04-05,Incumbent contract,,SYNTHETIC
+OPP-0235,"Cedar Court Hotel, Manchester",Hotels,Independent hotel,North West,Manchester,REP-05,Inbound web,2025-03-27,Negotiation,Lost,23100.0,0.0,2025-07-13,2025-05-28,Price,,SYNTHETIC
+OPP-0236,"Fallow Convenience, Guildford",Retail Stores,Convenience store,London & South East,Guildford,REP-02,Field sales,2025-03-28,Lead,Lost,9000.0,0.0,2025-06-14,2025-04-17,Delivery slots,,SYNTHETIC
+OPP-0237,"Cedar Stores, Hull",Retail Stores,Convenience store,North East & Yorkshire,Hull,REP-07,Cold call,2025-03-29,Lead,Lost,6900.0,0.0,2025-06-06,2025-04-08,Price,,SYNTHETIC
+OPP-0238,"Copper Pantry, Plymouth",Retail Stores,Convenience store,South West,Plymouth,REP-10,Field sales,2025-03-30,Qualified,Lost,7500.0,0.0,2025-06-26,2025-06-16,Range gap,,SYNTHETIC
+OPP-0239,"Sorrel Stores, Brighton",Retail Stores,Forecourt,London & South East,Brighton,REP-02,Field sales,2025-04-01,Negotiation,Won,10200.0,1.0,2025-06-13,2025-07-26,,C0374,SYNTHETIC
+OPP-0240,"Rowan Taproom, Liverpool",Pubs & Bars,Free house,North West,Liverpool,REP-05,Inbound web,2025-04-02,Lead,Lost,51200.0,0.0,2025-06-22,2025-04-21,Incumbent contract,,SYNTHETIC
+OPP-0241,"Barley Taproom, Taunton",Pubs & Bars,Gastropub,South West,Taunton,REP-10,Trade show,2025-04-03,Negotiation,Lost,35600.0,0.0,2025-07-21,2025-06-11,Price,,SYNTHETIC
+OPP-0242,"Quill Mini Market, Manchester",Retail Stores,Convenience store,North West,Manchester,REP-05,Field sales,2025-04-09,Negotiation,Won,52400.0,1.0,2025-06-18,2025-06-20,,C0365,SYNTHETIC
+OPP-0243,"Saffron Food Hall, Leeds",Retail Stores,Convenience store,North East & Yorkshire,Leeds,REP-07,Cold call,2025-04-09,Lead,Lost,17400.0,0.0,2025-07-04,2025-05-08,Incumbent contract,,SYNTHETIC
+OPP-0244,"Linden Arms, Liverpool",Pubs & Bars,Gastropub,North West,Liverpool,REP-06,Field sales,2025-04-11,Qualified,Lost,20000.0,0.0,2025-07-10,2025-05-29,Price,,SYNTHETIC
+OPP-0245,"Fallow Court Hotel, Maidstone",Hotels,Hotel group,London & South East,Maidstone,REP-02,Inbound web,2025-04-14,Negotiation,Won,16400.0,1.0,2025-06-28,2025-06-27,,C0366,SYNTHETIC
+OPP-0246,"Barley Grill, Manchester",Restaurants,Casual dining,North West,Manchester,REP-06,Referral,2025-04-15,Negotiation,Won,6500.0,1.0,2025-07-23,2025-07-19,,C0370,SYNTHETIC
+OPP-0247,"Saffron Bistro, Nottingham",Restaurants,Fine dining,Midlands,Nottingham,REP-03,Inbound web,2025-04-15,Negotiation,Won,25100.0,1.0,2025-06-10,2025-07-15,,C0369,SYNTHETIC
+OPP-0248,"Fennel Bistro, Manchester",Restaurants,Casual dining,North West,Manchester,REP-05,Field sales,2025-04-20,Negotiation,Won,17200.0,1.0,2025-08-28,2025-08-16,,C0378,SYNTHETIC
+OPP-0249,"Heron Alehouse, Swansea",Pubs & Bars,Free house,Scotland & Wales,Swansea,REP-08,Field sales,2025-04-26,Negotiation,Won,13600.0,1.0,2025-07-12,2025-08-06,,C0376,SYNTHETIC
+OPP-0250,"Gorse Grill, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Field sales,2025-04-27,Qualified,Lost,12600.0,0.0,2025-07-23,2025-06-03,Incumbent contract,,SYNTHETIC
+OPP-0251,"Elder Park Hotel, Leicester",Hotels,Country house,Midlands,Leicester,REP-03,Cold call,2025-04-27,Qualified,Lost,10700.0,0.0,2025-07-20,2025-05-25,Incumbent contract,,SYNTHETIC
+OPP-0252,"Clover Bistro, York",Restaurants,Casual dining,North East & Yorkshire,York,REP-07,Field sales,2025-04-28,Proposal,Lost,4000.0,0.0,2025-08-21,2025-07-11,Delivery slots,,SYNTHETIC
+OPP-0253,"Marlow Court Hotel, Edinburgh",Hotels,Independent hotel,Scotland & Wales,Edinburgh,REP-08,Trade show,2025-04-30,Negotiation,Won,7700.0,1.0,2025-06-09,2025-07-27,,C0375,SYNTHETIC
+OPP-0254,"Fallow Inn, Sheffield",Pubs & Bars,Gastropub,North East & Yorkshire,Sheffield,REP-07,Field sales,2025-05-04,Lead,Lost,54400.0,0.0,2025-07-29,2025-06-16,Delivery slots,,SYNTHETIC
+OPP-0255,"Saffron Taproom, Bath",Pubs & Bars,Free house,South West,Bath,REP-09,Referral,2025-05-05,Negotiation,Won,11800.0,1.0,2025-07-06,2025-08-23,,C0379,SYNTHETIC
+OPP-0256,"Elder Pantry, Manchester",Retail Stores,Convenience store,North West,Manchester,REP-05,Field sales,2025-05-08,Qualified,Lost,18100.0,0.0,2025-08-13,2025-06-19,Price,,SYNTHETIC
+OPP-0257,"Rowan Alehouse, Croydon",Pubs & Bars,Gastropub,London & South East,Croydon,REP-01,Trade show,2025-05-08,Qualified,Lost,28800.0,0.0,2025-07-28,2025-06-30,Price,,SYNTHETIC
+OPP-0258,"Tansy Brasserie, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-01,Inbound web,2025-05-14,Negotiation,Won,16100.0,1.0,2025-07-25,2025-07-19,,C0371,SYNTHETIC
+OPP-0259,"Sorrel Food Hall, Croydon",Retail Stores,Specialist grocer,London & South East,Croydon,REP-02,Inbound web,2025-05-16,Lead,Lost,5500.0,0.0,2025-08-18,2025-06-13,Price,,SYNTHETIC
+OPP-0260,"Foxglove Taproom, Liverpool",Pubs & Bars,Free house,North West,Liverpool,REP-05,Field sales,2025-05-19,Negotiation,Won,7100.0,1.0,2025-08-14,2025-07-22,,C0372,SYNTHETIC
+OPP-0261,"Nettle Bistro, Bath",Restaurants,Fine dining,South West,Bath,REP-10,Field sales,2025-05-21,Lead,Lost,48400.0,0.0,2025-09-03,2025-06-19,Price,,SYNTHETIC
+OPP-0262,"Foxglove Taproom, Croydon",Pubs & Bars,Managed pub group,London & South East,Croydon,REP-02,Field sales,2025-05-24,Negotiation,Won,12900.0,1.0,2025-09-16,2025-07-23,,C0373,SYNTHETIC
+OPP-0263,"Gorse Grill, Liverpool",Restaurants,Fine dining,North West,Liverpool,REP-05,Field sales,2025-05-24,Negotiation,Lost,7200.0,0.0,2025-08-30,2025-08-15,Incumbent contract,,SYNTHETIC
+OPP-0264,"Fallow Pantry, Bolton",Retail Stores,Convenience store,North West,Bolton,REP-06,Inbound web,2025-05-27,Lead,Lost,10100.0,0.0,2025-07-08,2025-06-05,Range gap,,SYNTHETIC
+OPP-0265,"Brook Convenience, Leeds",Retail Stores,Specialist grocer,North East & Yorkshire,Leeds,REP-07,Cold call,2025-05-27,Lead,Lost,7400.0,0.0,2025-09-06,2025-06-24,Price,,SYNTHETIC
+OPP-0266,"Ivy Taproom, Coventry",Pubs & Bars,Managed pub group,Midlands,Coventry,REP-04,Inbound web,2025-05-29,Negotiation,Won,40000.0,1.0,2025-08-16,2025-08-15,,C0377,SYNTHETIC
+OPP-0267,"Willow Table, Preston",Restaurants,Quick service,North West,Preston,REP-05,Field sales,2025-05-30,Qualified,Lost,6600.0,0.0,2025-08-30,2025-07-07,Range gap,,SYNTHETIC
+OPP-0268,"Sorrel Kitchen, Taunton",Restaurants,Fine dining,South West,Taunton,REP-10,Inbound web,2025-06-01,Lead,Lost,15200.0,0.0,2025-09-10,2025-06-17,No decision,,SYNTHETIC
+OPP-0269,"Clover Dining Room, Hull",Restaurants,Quick service,North East & Yorkshire,Hull,REP-07,Trade show,2025-06-02,Lead,Lost,44300.0,0.0,2025-09-11,2025-06-15,Price,,SYNTHETIC
+OPP-0270,"Nettle Brasserie, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-01,Field sales,2025-06-11,Negotiation,Won,8000.0,1.0,2025-08-24,2025-09-19,,C0383,SYNTHETIC
+OPP-0271,"Willow Inn, Leeds",Pubs & Bars,Free house,North East & Yorkshire,Leeds,REP-07,Trade show,2025-06-14,Lead,Lost,39900.0,0.0,2025-09-28,2025-07-07,Price,,SYNTHETIC
+OPP-0272,"Vetch Brasserie, Preston",Restaurants,Casual dining,North West,Preston,REP-06,Referral,2025-06-17,Proposal,Lost,4300.0,0.0,2025-08-24,2025-08-24,Price,,SYNTHETIC
+OPP-0273,"Tansy Tavern, Edinburgh",Pubs & Bars,Free house,Scotland & Wales,Edinburgh,REP-08,Trade show,2025-06-18,Lead,Lost,10300.0,0.0,2025-09-16,2025-06-25,Range gap,,SYNTHETIC
+OPP-0274,"Oakfield Food Hall, Coventry",Retail Stores,Convenience store,Midlands,Coventry,REP-04,Inbound web,2025-06-21,Negotiation,Won,5900.0,1.0,2025-10-17,2025-11-08,,C0391,SYNTHETIC
+OPP-0275,"Tansy Kitchen, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-01,Cold call,2025-06-21,Lead,Lost,10200.0,0.0,2025-10-13,2025-07-21,Price,,SYNTHETIC
+OPP-0276,"Foxglove Inn, Chester",Pubs & Bars,Gastropub,North West,Chester,REP-05,Inbound web,2025-06-25,Lead,Lost,25600.0,0.0,2025-10-21,2025-07-14,Incumbent contract,,SYNTHETIC
+OPP-0277,"Heron Taproom, Brighton",Pubs & Bars,Gastropub,London & South East,Brighton,REP-01,Field sales,2025-06-26,Negotiation,Lost,26600.0,0.0,2025-09-28,2025-08-23,Incumbent contract,,SYNTHETIC
+OPP-0278,"Vetch Lodge, Taunton",Hotels,Independent hotel,South West,Taunton,REP-09,Inbound web,2025-06-28,Lead,Lost,5400.0,0.0,2025-09-17,2025-07-10,No decision,,SYNTHETIC
+OPP-0279,"Wren Convenience, Croydon",Retail Stores,Convenience store,London & South East,Croydon,REP-02,Inbound web,2025-06-29,Negotiation,Won,6200.0,1.0,2025-08-31,2025-10-03,,C0386,SYNTHETIC
+OPP-0280,"Ivy Brasserie, Reading",Restaurants,Quick service,London & South East,Reading,REP-01,Referral,2025-06-30,Negotiation,Won,24600.0,1.0,2025-09-29,2025-09-16,,C0382,SYNTHETIC
+OPP-0281,"Juniper Inn, Exeter",Pubs & Bars,Free house,South West,Exeter,REP-09,Field sales,2025-07-02,Lead,Lost,37900.0,0.0,2025-09-30,2025-08-04,Incumbent contract,,SYNTHETIC
+OPP-0282,"Gorse Kitchen, Watford",Restaurants,Fine dining,London & South East,Watford,REP-01,Field sales,2025-07-02,Negotiation,Won,43900.0,1.0,2025-09-26,2025-09-12,,C0381,SYNTHETIC
+OPP-0283,"Elder Kitchen, Chester",Restaurants,Casual dining,North West,Chester,REP-05,Inbound web,2025-07-12,Negotiation,Won,36900.0,1.0,2025-10-16,2025-09-07,,C0380,SYNTHETIC
+OPP-0284,"Thistle House Hotel, Leeds",Hotels,Independent hotel,North East & Yorkshire,Leeds,REP-07,Referral,2025-07-14,Negotiation,Won,51000.0,1.0,2025-11-10,2025-09-28,,C0385,SYNTHETIC
+OPP-0285,"Copper Stores, Leicester",Retail Stores,Convenience store,Midlands,Leicester,REP-04,Inbound web,2025-07-17,Negotiation,Won,27100.0,1.0,2025-10-31,2025-10-08,,C0387,SYNTHETIC
+OPP-0286,"Copper Brasserie, Plymouth",Restaurants,Casual dining,South West,Plymouth,REP-09,Field sales,2025-07-18,Lead,Lost,10200.0,0.0,2025-09-21,2025-07-24,No decision,,SYNTHETIC
+OPP-0287,"Kestrel Grill, Reading",Restaurants,Quick service,London & South East,Reading,REP-02,Trade show,2025-07-21,Negotiation,Won,38800.0,1.0,2025-10-30,2025-10-12,,C0388,SYNTHETIC
+OPP-0288,"Birch Grill, Newcastle",Restaurants,Casual dining,North East & Yorkshire,Newcastle,REP-07,Inbound web,2025-07-23,Lead,Lost,15300.0,0.0,2025-10-07,2025-08-03,Delivery slots,,SYNTHETIC
+OPP-0289,"Clover Tavern, Sheffield",Pubs & Bars,Free house,North East & Yorkshire,Sheffield,REP-07,Cold call,2025-07-25,Qualified,Lost,15300.0,0.0,2025-10-30,2025-09-05,No decision,,SYNTHETIC
+OPP-0290,"Linden Pantry, Nottingham",Retail Stores,Convenience store,Midlands,Nottingham,REP-04,Trade show,2025-07-25,Negotiation,Lost,6400.0,0.0,2025-10-25,2025-10-07,No decision,,SYNTHETIC
+OPP-0291,"Barley Kitchen, Liverpool",Restaurants,Casual dining,North West,Liverpool,REP-05,Cold call,2025-07-26,Proposal,Lost,13100.0,0.0,2025-10-20,2025-10-10,Credit terms,,SYNTHETIC
+OPP-0292,"Elder Dining Room, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-01,Field sales,2025-07-27,Negotiation,Won,19600.0,1.0,2025-09-25,2025-09-24,,C0384,SYNTHETIC
+OPP-0293,"Umber Food Hall, Derby",Retail Stores,Specialist grocer,Midlands,Derby,REP-04,Trade show,2025-07-28,Lead,Lost,7600.0,0.0,2025-11-25,2025-08-13,Incumbent contract,,SYNTHETIC
+OPP-0294,"Amber House Hotel, Leicester",Hotels,Country house,Midlands,Leicester,REP-04,Field sales,2025-07-28,Lead,Lost,16000.0,0.0,2025-10-27,2025-08-19,Incumbent contract,,SYNTHETIC
+OPP-0295,"Juniper Alehouse, Brighton",Pubs & Bars,Managed pub group,London & South East,Brighton,REP-02,Trade show,2025-07-30,Lead,Lost,18800.0,0.0,2025-11-07,2025-08-03,Incumbent contract,,SYNTHETIC
+OPP-0296,"Umber Tavern, Watford",Pubs & Bars,Free house,London & South East,Watford,REP-01,Field sales,2025-07-30,Lead,Lost,6900.0,0.0,2025-10-10,2025-08-16,Price,,SYNTHETIC
+OPP-0297,"Nettle Dining Room, Maidstone",Restaurants,Casual dining,London & South East,Maidstone,REP-02,Trade show,2025-08-01,Negotiation,Won,23000.0,1.0,2025-09-17,2025-11-08,,C0390,SYNTHETIC
+OPP-0298,"Umber Kitchen, Bath",Restaurants,Fine dining,South West,Bath,REP-10,Trade show,2025-08-02,Negotiation,Lost,16400.0,0.0,2025-11-10,2025-10-18,No decision,,SYNTHETIC
+OPP-0299,"Wren Lodge, Leeds",Hotels,Hotel group,North East & Yorkshire,Leeds,REP-07,Inbound web,2025-08-04,Lead,Lost,5900.0,0.0,2025-09-22,2025-08-19,Range gap,,SYNTHETIC
+OPP-0300,"Saffron Table, Glasgow",Restaurants,Casual dining,Scotland & Wales,Glasgow,REP-08,Cold call,2025-08-07,Proposal,Lost,8100.0,0.0,2025-10-23,2025-11-02,Incumbent contract,,SYNTHETIC
+OPP-0301,"Meadow Brasserie, Croydon",Restaurants,Casual dining,London & South East,Croydon,REP-02,Referral,2025-08-09,Negotiation,Won,16300.0,1.0,2025-11-07,2025-11-24,,C0395,SYNTHETIC
+OPP-0302,"Sorrel Food Hall, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Inbound web,2025-08-12,Negotiation,Won,16800.0,1.0,2025-10-31,2025-11-17,,C0394,SYNTHETIC
+OPP-0303,"Tansy Stores, Leicester",Retail Stores,Convenience store,Midlands,Leicester,REP-03,Field sales,2025-08-13,Proposal,Lost,22000.0,0.0,2025-10-12,2025-10-20,Price,,SYNTHETIC
+OPP-0304,"Ivy Kitchen, York",Restaurants,Fine dining,North East & Yorkshire,York,REP-07,Cold call,2025-08-17,Lead,Lost,29700.0,0.0,2025-11-14,2025-09-17,No decision,,SYNTHETIC
+OPP-0305,"Linden Alehouse, Derby",Pubs & Bars,Managed pub group,Midlands,Derby,REP-03,Field sales,2025-08-18,Negotiation,Won,11800.0,1.0,2025-11-18,2025-10-28,,C0389,SYNTHETIC
+OPP-0306,"Kestrel Alehouse, Exeter",Pubs & Bars,Free house,South West,Exeter,REP-09,Cold call,2025-08-18,Lead,Lost,15000.0,0.0,2025-12-17,2025-09-20,Price,,SYNTHETIC
+OPP-0307,"Quill Dining Room, Chester",Restaurants,Quick service,North West,Chester,REP-05,Referral,2025-08-23,Qualified,Lost,19900.0,0.0,2025-11-02,2025-09-20,Price,,SYNTHETIC
+OPP-0308,"Copper Food Hall, Reading",Retail Stores,Forecourt,London & South East,Reading,REP-01,Cold call,2025-08-28,Lead,Lost,17200.0,0.0,2025-12-02,2025-09-03,Incumbent contract,,SYNTHETIC
+OPP-0309,"Umber Bistro, Chester",Restaurants,Fine dining,North West,Chester,REP-06,Referral,2025-08-28,Negotiation,Won,26500.0,1.0,2025-12-10,2025-11-08,,C0392,SYNTHETIC
+OPP-0310,"Brook Stores, Reading",Retail Stores,Convenience store,London & South East,Reading,REP-02,Inbound web,2025-09-01,Lead,Lost,11600.0,0.0,2025-12-04,2025-09-11,Price,,SYNTHETIC
+OPP-0311,"Oakfield Pantry, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Inbound web,2025-09-01,Qualified,Lost,49300.0,0.0,2025-12-23,2025-09-20,Credit terms,,SYNTHETIC
+OPP-0312,"Bramble Inn, Manchester",Pubs & Bars,Free house,North West,Manchester,REP-05,Inbound web,2025-09-04,Proposal,Lost,22700.0,0.0,2025-11-30,2025-11-02,Range gap,,SYNTHETIC
+OPP-0313,"Linden House Hotel, Coventry",Hotels,Independent hotel,Midlands,Coventry,REP-04,Field sales,2025-09-09,Proposal,Lost,3000.0,0.0,2025-12-28,2025-10-31,Price,,SYNTHETIC
+OPP-0314,"Linden Grill, Exeter",Restaurants,Fine dining,South West,Exeter,REP-10,Inbound web,2025-09-11,Negotiation,Won,6700.0,1.0,2025-12-02,2025-12-15,,C0399,SYNTHETIC
+OPP-0315,"Copper Court Hotel, Reading",Hotels,Independent hotel,London & South East,Reading,REP-02,Field sales,2025-09-13,Negotiation,Lost,16300.0,0.0,2025-12-17,2025-12-15,Price,,SYNTHETIC
+OPP-0316,"Umber Grill, Glasgow",Restaurants,Casual dining,Scotland & Wales,Glasgow,REP-08,Inbound web,2025-09-15,Negotiation,Won,11000.0,1.0,2025-10-23,2025-12-08,,C0397,SYNTHETIC
+OPP-0317,"Bramble Alehouse, York",Pubs & Bars,Free house,North East & Yorkshire,York,REP-07,Cold call,2025-09-16,Lead,Lost,17700.0,0.0,2025-10-29,2025-10-11,Price,,SYNTHETIC
+OPP-0318,"Amber Taproom, Taunton",Pubs & Bars,Free house,South West,Taunton,REP-09,Field sales,2025-09-20,Negotiation,Lost,69100.0,0.0,2025-12-15,2025-12-22,Price,,SYNTHETIC
+OPP-0319,"Tansy Lodge, Maidstone",Hotels,Independent hotel,London & South East,Maidstone,REP-02,Referral,2025-09-23,Negotiation,Won,13000.0,1.0,2025-12-03,2025-12-23,,C0400,SYNTHETIC
+OPP-0320,"Pebble Inn, Nottingham",Pubs & Bars,Free house,Midlands,Nottingham,REP-03,Trade show,2025-09-23,Lead,Lost,24600.0,0.0,2025-12-10,2025-10-11,Price,,SYNTHETIC
+OPP-0321,"Ivy Taproom, Reading",Pubs & Bars,Gastropub,London & South East,Reading,REP-02,Referral,2025-09-26,Negotiation,Won,11400.0,1.0,2025-12-22,2025-11-15,,C0393,SYNTHETIC
+OPP-0322,"Fennel Kitchen, Chester",Restaurants,Quick service,North West,Chester,REP-05,Referral,2025-09-26,Lead,Lost,33300.0,0.0,2025-12-14,2025-11-01,Incumbent contract,,SYNTHETIC
+OPP-0323,"Fallow Table, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-04,Trade show,2025-09-27,Negotiation,Won,36300.0,1.0,2026-01-26,2025-12-07,,C0396,SYNTHETIC
+OPP-0324,"Oakfield Stores, Bath",Retail Stores,Convenience store,South West,Bath,REP-09,Inbound web,2025-09-28,Negotiation,Won,20000.0,1.0,2025-11-30,2025-12-15,,C0398,SYNTHETIC
+OPP-0325,"Clover Food Hall, Swansea",Retail Stores,Specialist grocer,Scotland & Wales,Swansea,REP-08,Trade show,2025-10-05,Negotiation,Won,30800.0,1.0,2025-12-04,2026-01-22,,C0407,SYNTHETIC
+OPP-0326,"Thistle Court Hotel, Nottingham",Hotels,Country house,Midlands,Nottingham,REP-03,Field sales,2025-10-07,Qualified,Lost,11000.0,0.0,2026-03-04,2025-10-28,Price,,SYNTHETIC
+OPP-0327,"Nettle Food Hall, Nottingham",Retail Stores,Forecourt,Midlands,Nottingham,REP-03,Inbound web,2025-10-08,Negotiation,Won,37300.0,1.0,2026-01-30,2025-12-25,,C0401,SYNTHETIC
+OPP-0328,"Willow Lodge, Reading",Hotels,Independent hotel,London & South East,Reading,REP-01,Inbound web,2025-10-09,Negotiation,Won,18000.0,1.0,2026-01-25,2026-02-16,,C0413,SYNTHETIC
+OPP-0329,"Tansy Food Hall, Coventry",Retail Stores,Forecourt,Midlands,Coventry,REP-04,Inbound web,2025-10-11,Lead,Lost,7500.0,0.0,2026-01-25,2025-10-26,Price,,SYNTHETIC
+OPP-0330,"Larch Bistro, Birmingham",Restaurants,Quick service,Midlands,Birmingham,REP-04,Cold call,2025-10-11,Negotiation,Won,10000.0,1.0,2026-02-07,2026-01-03,,C0403,SYNTHETIC
+OPP-0331,"Tansy Court Hotel, Edinburgh",Hotels,Independent hotel,Scotland & Wales,Edinburgh,REP-08,Cold call,2025-10-12,Lead,Lost,22800.0,0.0,2025-12-21,2025-10-17,Incumbent contract,,SYNTHETIC
+OPP-0332,"Meadow Pantry, Nottingham",Retail Stores,Convenience store,Midlands,Nottingham,REP-04,Inbound web,2025-10-13,Lead,Lost,6800.0,0.0,2026-01-18,2025-10-21,Price,,SYNTHETIC
+OPP-0333,"Wren Food Hall, Glasgow",Retail Stores,Specialist grocer,Scotland & Wales,Glasgow,REP-08,Inbound web,2025-10-17,Negotiation,Lost,37700.0,0.0,2026-02-04,2025-12-31,Price,,SYNTHETIC
+OPP-0334,"Sorrel Tavern, Bolton",Pubs & Bars,Gastropub,North West,Bolton,REP-05,Cold call,2025-10-18,Negotiation,Won,16700.0,1.0,2025-12-25,2026-01-25,,C0408,SYNTHETIC
+OPP-0335,"Vetch Park Hotel, Croydon",Hotels,Independent hotel,London & South East,Croydon,REP-02,Field sales,2025-10-21,Lead,Lost,13200.0,0.0,2026-01-08,2025-11-03,Price,,SYNTHETIC
+OPP-0336,"Meadow Table, Liverpool",Restaurants,Quick service,North West,Liverpool,REP-05,Field sales,2025-10-22,Qualified,Lost,10000.0,0.0,2026-01-05,2025-11-24,Incumbent contract,,SYNTHETIC
+OPP-0337,"Wren Mini Market, Bath",Retail Stores,Forecourt,South West,Bath,REP-10,Inbound web,2025-10-22,Negotiation,Won,49900.0,1.0,2026-01-31,2026-01-27,,C0409,SYNTHETIC
+OPP-0338,"Wren Grill, Guildford",Restaurants,Casual dining,London & South East,Guildford,REP-02,Field sales,2025-10-23,Negotiation,Won,23600.0,1.0,2026-02-04,2025-12-30,,C0402,SYNTHETIC
+OPP-0339,"Cedar Grill, Chester",Restaurants,Casual dining,North West,Chester,REP-06,Trade show,2025-10-24,Lead,Lost,9700.0,0.0,2025-12-24,2025-10-30,Range gap,,SYNTHETIC
+OPP-0340,"Dovecote Arms, Swansea",Pubs & Bars,Free house,Scotland & Wales,Swansea,REP-08,Inbound web,2025-10-31,Qualified,Lost,10600.0,0.0,2026-02-14,2025-12-02,No decision,,SYNTHETIC
+OPP-0341,"Clover House Hotel, Reading",Hotels,Independent hotel,London & South East,Reading,REP-01,Referral,2025-11-03,Negotiation,Won,26500.0,1.0,2026-02-06,2026-01-16,,C0405,SYNTHETIC
+OPP-0342,"Nettle Park Hotel, Nottingham",Hotels,Independent hotel,Midlands,Nottingham,REP-03,Referral,2025-11-03,Negotiation,Won,13000.0,1.0,2026-01-20,2026-01-17,,C0406,SYNTHETIC
+OPP-0343,"Ivy Convenience, Croydon",Retail Stores,Specialist grocer,London & South East,Croydon,REP-01,Field sales,2025-11-06,Lead,Lost,6400.0,0.0,2026-01-22,2025-11-25,Delivery slots,,SYNTHETIC
+OPP-0344,"Linden Brasserie, Coventry",Restaurants,Fine dining,Midlands,Coventry,REP-03,Referral,2025-11-06,Negotiation,Won,43900.0,1.0,2026-03-09,2026-02-11,,C0412,SYNTHETIC
+OPP-0345,"Umber Inn, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-01,Referral,2025-11-13,Negotiation,Won,11900.0,1.0,2026-01-13,2026-01-05,,C0404,SYNTHETIC
+OPP-0346,"Birch Dining Room, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-02,Referral,2025-11-16,Negotiation,Won,6600.0,1.0,2026-02-23,2026-02-23,,C0414,SYNTHETIC
+OPP-0347,"Copper Tavern, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-03,Cold call,2025-11-19,Lead,Lost,5200.0,0.0,2026-02-06,2025-12-16,Incumbent contract,,SYNTHETIC
+OPP-0348,"Tansy Inn, Hull",Pubs & Bars,Free house,North East & Yorkshire,Hull,REP-07,Referral,2025-11-20,Lead,Lost,8500.0,0.0,2026-03-11,2025-12-12,Incumbent contract,,SYNTHETIC
+OPP-0349,"Birch Brasserie, Reading",Restaurants,Fine dining,London & South East,Reading,REP-01,Inbound web,2025-11-23,Proposal,Lost,14900.0,0.0,2026-03-21,2026-02-13,Range gap,,SYNTHETIC
+OPP-0350,"Elder Kitchen, Maidstone",Restaurants,Casual dining,London & South East,Maidstone,REP-02,Field sales,2025-11-24,Qualified,Lost,14400.0,0.0,2026-03-12,2026-01-20,Price,,SYNTHETIC
+OPP-0351,"Saffron Kitchen, Leicester",Restaurants,Fine dining,Midlands,Leicester,REP-03,Referral,2025-11-26,Lead,Lost,4900.0,0.0,2026-03-16,2025-12-06,Price,,SYNTHETIC
+OPP-0352,"Gorse Convenience, Leicester",Retail Stores,Specialist grocer,Midlands,Leicester,REP-04,Field sales,2025-11-27,Qualified,Lost,3000.0,0.0,2026-03-01,2026-01-10,Delivery slots,,SYNTHETIC
+OPP-0353,"Quill Inn, Guildford",Pubs & Bars,Gastropub,London & South East,Guildford,REP-02,Inbound web,2025-11-28,Negotiation,Won,22600.0,1.0,2026-02-05,2026-03-02,,C0415,SYNTHETIC
+OPP-0354,"Vetch Pantry, Coventry",Retail Stores,Forecourt,Midlands,Coventry,REP-04,Inbound web,2025-12-04,Negotiation,Won,27400.0,1.0,2026-03-10,2026-02-11,,C0411,SYNTHETIC
+OPP-0355,"Brook Bistro, York",Restaurants,Casual dining,North East & Yorkshire,York,REP-07,Inbound web,2025-12-09,Qualified,Lost,7000.0,0.0,2026-03-08,2025-12-31,Credit terms,,SYNTHETIC
+OPP-0356,"Sorrel Mini Market, Maidstone",Retail Stores,Convenience store,London & South East,Maidstone,REP-02,Referral,2025-12-11,Lead,Lost,20700.0,0.0,2026-03-11,2026-01-06,Range gap,,SYNTHETIC
+OPP-0357,"Quill Alehouse, Maidstone",Pubs & Bars,Free house,London & South East,Maidstone,REP-01,Cold call,2025-12-12,Lead,Lost,10800.0,0.0,2026-03-22,2025-12-22,Incumbent contract,,SYNTHETIC
+OPP-0358,"Copper Lodge, Maidstone",Hotels,Hotel group,London & South East,Maidstone,REP-01,Referral,2025-12-20,Proposal,Lost,18300.0,0.0,2026-02-05,2026-02-14,Delivery slots,,SYNTHETIC
+OPP-0359,"Ember Park Hotel, Leicester",Hotels,Independent hotel,Midlands,Leicester,REP-03,Field sales,2025-12-21,Negotiation,Won,19200.0,1.0,2026-05-15,2026-04-21,,C0417,SYNTHETIC
+OPP-0360,"Nettle Alehouse, Birmingham",Pubs & Bars,Managed pub group,Midlands,Birmingham,REP-04,Field sales,2025-12-22,Negotiation,Lost,25600.0,0.0,2026-04-13,2026-04-04,No decision,,SYNTHETIC
+OPP-0361,"Fennel Park Hotel, Birmingham",Hotels,Independent hotel,Midlands,Birmingham,REP-03,Referral,2025-12-24,Negotiation,Lost,7300.0,0.0,2026-03-01,2026-03-28,Price,,SYNTHETIC
+OPP-0362,"Sorrel Convenience, Coventry",Retail Stores,Convenience store,Midlands,Coventry,REP-03,Field sales,2025-12-25,Negotiation,Won,9600.0,1.0,2026-03-20,2026-03-11,,C0416,SYNTHETIC
+OPP-0363,"Meadow Stores, Watford",Retail Stores,Forecourt,London & South East,Watford,REP-02,Trade show,2025-12-25,Negotiation,Won,10400.0,1.0,2026-03-06,2026-02-04,,C0410,SYNTHETIC
+OPP-0364,"Copper Court Hotel, Newcastle",Hotels,Independent hotel,North East & Yorkshire,Newcastle,REP-07,Referral,2025-12-28,Lead,Lost,17800.0,0.0,2026-03-21,2026-01-06,Range gap,,SYNTHETIC
+OPP-0365,"Heron Taproom, Manchester",Pubs & Bars,Free house,North West,Manchester,REP-05,Cold call,2025-12-31,Lead,Lost,28200.0,0.0,2026-04-01,2026-01-23,Price,,SYNTHETIC
+OPP-0366,"Gorse Dining Room, Leeds",Restaurants,Casual dining,North East & Yorkshire,Leeds,REP-07,Cold call,2026-01-09,Lead,Lost,21000.0,0.0,2026-04-19,2026-01-23,Delivery slots,,SYNTHETIC
+OPP-0367,"Tansy Kitchen, Derby",Restaurants,Casual dining,Midlands,Derby,REP-04,Trade show,2026-01-13,Negotiation,Won,27400.0,1.0,2026-04-16,2026-04-23,,C0418,SYNTHETIC
+OPP-0368,"Fallow Taproom, Preston",Pubs & Bars,Free house,North West,Preston,REP-05,Field sales,2026-01-16,Qualified,Lost,8400.0,0.0,2026-04-23,2026-02-24,Range gap,,SYNTHETIC
+OPP-0369,"Elder Brasserie, Reading",Restaurants,Casual dining,London & South East,Reading,REP-02,Inbound web,2026-01-28,Qualified,Lost,91800.0,0.0,2026-03-12,2026-02-23,Price,,SYNTHETIC
+OPP-0370,"Clover Inn, Sheffield",Pubs & Bars,Free house,North East & Yorkshire,Sheffield,REP-07,Inbound web,2026-01-31,Qualified,Lost,5000.0,0.0,2026-04-24,2026-03-07,Delivery slots,,SYNTHETIC
+OPP-0371,"Amber Dining Room, Glasgow",Restaurants,Fine dining,Scotland & Wales,Glasgow,REP-08,Cold call,2026-02-02,Qualified,Lost,13200.0,0.0,2026-04-19,2026-04-06,Price,,SYNTHETIC
+OPP-0372,"Ivy Alehouse, Brighton",Pubs & Bars,Free house,London & South East,Brighton,REP-01,Inbound web,2026-02-12,Qualified,Lost,11000.0,0.0,2026-05-20,2026-02-25,Price,,SYNTHETIC
+OPP-0373,"Gorse Food Hall, Manchester",Retail Stores,Convenience store,North West,Manchester,REP-06,Inbound web,2026-02-12,Lead,Lost,21700.0,0.0,2026-06-11,2026-02-20,Price,,SYNTHETIC
+OPP-0374,"Millrace Park Hotel, Cardiff",Hotels,Independent hotel,Scotland & Wales,Cardiff,REP-08,Inbound web,2026-02-12,Lead,Lost,30000.0,0.0,2026-04-27,2026-03-01,Price,,SYNTHETIC
+OPP-0375,"Willow Grill, Plymouth",Restaurants,Casual dining,South West,Plymouth,REP-09,Inbound web,2026-02-14,Negotiation,Lost,16200.0,0.0,2026-06-15,2026-04-24,No decision,,SYNTHETIC
+OPP-0376,"Quill Taproom, Dundee",Pubs & Bars,Gastropub,Scotland & Wales,Dundee,REP-08,Field sales,2026-02-14,Qualified,Lost,8400.0,0.0,2026-05-18,2026-03-06,Price,,SYNTHETIC
+OPP-0377,"Dovecote Stores, Liverpool",Retail Stores,Specialist grocer,North West,Liverpool,REP-06,Referral,2026-02-21,Negotiation,Won,32000.0,1.0,2026-05-11,2026-05-15,,C0420,SYNTHETIC
+OPP-0378,"Foxglove Tavern, Birmingham",Pubs & Bars,Free house,Midlands,Birmingham,REP-04,Inbound web,2026-02-24,Negotiation,Won,19200.0,1.0,2026-06-23,2026-06-04,,C0421,SYNTHETIC
+OPP-0379,"Fallow Food Hall, Dundee",Retail Stores,Forecourt,Scotland & Wales,Dundee,REP-08,Inbound web,2026-03-05,Lead,Lost,15800.0,0.0,2026-06-27,2026-03-15,Price,,SYNTHETIC
+OPP-0380,"Fennel Inn, Maidstone",Pubs & Bars,Managed pub group,London & South East,Maidstone,REP-01,Field sales,2026-03-05,Lead,Lost,30800.0,0.0,2026-06-06,2026-03-21,Price,,SYNTHETIC
+OPP-0381,"Cedar Food Hall, Guildford",Retail Stores,Convenience store,London & South East,Guildford,REP-02,Inbound web,2026-03-07,Qualified,Lost,8000.0,0.0,2026-07-10,2026-04-11,Price,,SYNTHETIC
+OPP-0382,"Ivy Stores, Preston",Retail Stores,Convenience store,North West,Preston,REP-05,Trade show,2026-03-07,Negotiation,Lost,16600.0,0.0,2026-07-01,2026-05-20,Price,,SYNTHETIC
+OPP-0383,"Amber Arms, Hull",Pubs & Bars,Free house,North East & Yorkshire,Hull,REP-07,Trade show,2026-03-10,Qualified,Lost,45400.0,0.0,2026-07-12,2026-04-22,Price,,SYNTHETIC
+OPP-0384,"Kestrel Alehouse, Reading",Pubs & Bars,Gastropub,London & South East,Reading,REP-02,Referral,2026-03-10,Negotiation,Won,33900.0,1.0,2026-04-27,2026-05-09,,C0419,SYNTHETIC
+OPP-0385,"Clover Kitchen, York",Restaurants,Fine dining,North East & Yorkshire,York,REP-07,Field sales,2026-03-11,Qualified,Lost,12100.0,0.0,2026-05-26,2026-04-17,Delivery slots,,SYNTHETIC
+OPP-0386,"Ember Tavern, Reading",Pubs & Bars,Free house,London & South East,Reading,REP-01,Field sales,2026-03-11,Lead,Lost,46700.0,0.0,2026-06-04,2026-03-20,No decision,,SYNTHETIC
+OPP-0387,"Amber Brasserie, Hull",Restaurants,Fine dining,North East & Yorkshire,Hull,REP-07,Inbound web,2026-03-18,Lead,Lost,22200.0,0.0,2026-06-28,2026-03-29,Incumbent contract,,SYNTHETIC
+OPP-0388,"Thistle Stores, Nottingham",Retail Stores,Convenience store,Midlands,Nottingham,REP-04,Inbound web,2026-03-19,Qualified,Lost,61200.0,0.0,2026-05-28,2026-04-29,No decision,,SYNTHETIC
+OPP-0389,"Clover Taproom, Manchester",Pubs & Bars,Managed pub group,North West,Manchester,REP-06,Field sales,2026-03-26,Lead,Lost,15900.0,0.0,2026-06-16,2026-04-26,Price,,SYNTHETIC
+OPP-0390,"Ivy Mini Market, Birmingham",Retail Stores,Forecourt,Midlands,Birmingham,REP-03,Referral,2026-03-26,Negotiation,Won,8800.0,1.0,2026-06-21,2026-06-30,,C0422,SYNTHETIC
+OPP-0391,"Birch Brasserie, Guildford",Restaurants,Casual dining,London & South East,Guildford,REP-02,Field sales,2026-04-03,Lead,Lost,9000.0,0.0,2026-07-10,2026-05-11,Incumbent contract,,SYNTHETIC
+OPP-0392,"Oakfield Bistro, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-04,Cold call,2026-04-07,Negotiation,Lost,3400.0,0.0,2026-07-12,2026-07-21,No decision,,SYNTHETIC
+OPP-0393,"Fallow Taproom, Bath",Pubs & Bars,Free house,South West,Bath,REP-09,Trade show,2026-04-09,Negotiation,Won,35300.0,1.0,2026-06-18,2026-07-18,,C0426,SYNTHETIC
+OPP-0394,"Heron Brasserie, Exeter",Restaurants,Casual dining,South West,Exeter,REP-10,Inbound web,2026-04-10,Negotiation,Won,23100.0,1.0,2026-07-11,2026-07-14,,C0425,SYNTHETIC
+OPP-0395,"Rowan Brasserie, Manchester",Restaurants,Casual dining,North West,Manchester,REP-05,Field sales,2026-04-11,Negotiation,Won,6700.0,1.0,2026-06-30,2026-07-20,,C0427,SYNTHETIC
+OPP-0396,"Foxglove Kitchen, Brighton",Restaurants,Quick service,London & South East,Brighton,REP-02,Inbound web,2026-04-13,Proposal,Lost,28200.0,0.0,2026-07-31,2026-06-12,Incumbent contract,,SYNTHETIC
+OPP-0397,"Pebble Kitchen, Chester",Restaurants,Fine dining,North West,Chester,REP-06,Field sales,2026-04-14,Qualified,Lost,14800.0,0.0,2026-06-27,2026-05-17,No decision,,SYNTHETIC
+OPP-0398,"Elder Mini Market, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Inbound web,2026-04-16,Lead,Lost,5300.0,0.0,2026-08-31,2026-05-23,Price,,SYNTHETIC
+OPP-0399,"Saffron Grill, Edinburgh",Restaurants,Casual dining,Scotland & Wales,Edinburgh,REP-08,Field sales,2026-04-16,Lead,Lost,17300.0,0.0,2026-06-29,2026-05-10,Credit terms,,SYNTHETIC
+OPP-0400,"Tansy Taproom, Bristol",Pubs & Bars,Gastropub,South West,Bristol,REP-09,Referral,2026-04-18,Negotiation,Won,13400.0,1.0,2026-07-28,2026-07-07,,C0423,SYNTHETIC
+OPP-0401,"Hazel Lodge, Brighton",Hotels,Independent hotel,London & South East,Brighton,REP-02,Field sales,2026-04-19,Negotiation,Won,15300.0,1.0,2026-05-25,2026-07-09,,C0424,SYNTHETIC
+OPP-0402,"Juniper House Hotel, Taunton",Hotels,Hotel group,South West,Taunton,REP-09,Inbound web,2026-04-19,Lead,Lost,12100.0,0.0,2026-07-25,2026-04-26,Incumbent contract,,SYNTHETIC
+OPP-0403,"Fallow Lodge, Plymouth",Hotels,Country house,South West,Plymouth,REP-10,Cold call,2026-04-24,Qualified,Lost,24000.0,0.0,2026-07-03,2026-06-16,Price,,SYNTHETIC
+OPP-0404,"Ember Tavern, Leicester",Pubs & Bars,Gastropub,Midlands,Leicester,REP-03,Referral,2026-04-24,Qualified,Lost,5800.0,0.0,2026-08-21,2026-05-27,Incumbent contract,,SYNTHETIC
+OPP-0405,"Pebble Lodge, Newcastle",Hotels,Independent hotel,North East & Yorkshire,Newcastle,REP-07,Field sales,2026-04-24,Qualified,Lost,4700.0,0.0,2026-07-07,2026-06-09,Price,,SYNTHETIC
+OPP-0406,"Kestrel Alehouse, Preston",Pubs & Bars,Free house,North West,Preston,REP-05,Field sales,2026-04-24,Negotiation,Won,12200.0,1.0,2026-07-25,2026-07-22,,C0428,SYNTHETIC
+OPP-0407,"Ember Alehouse, Liverpool",Pubs & Bars,Free house,North West,Liverpool,REP-05,Referral,2026-04-28,Lead,Lost,25700.0,0.0,2026-07-21,2026-05-14,Range gap,,SYNTHETIC
+OPP-0408,"Meadow Alehouse, Preston",Pubs & Bars,Gastropub,North West,Preston,REP-06,Inbound web,2026-04-29,Negotiation,Lost,40800.0,0.0,2026-08-24,2026-08-25,Delivery slots,,SYNTHETIC
+OPP-0409,"Brook Grill, Derby",Restaurants,Fine dining,Midlands,Derby,REP-03,Field sales,2026-05-01,Negotiation,Lost,13000.0,0.0,2026-08-17,2026-08-03,Incumbent contract,,SYNTHETIC
+OPP-0410,"Pebble House Hotel, Croydon",Hotels,Independent hotel,London & South East,Croydon,REP-02,Field sales,2026-05-02,Lead,Lost,15300.0,0.0,2026-07-06,2026-05-19,Range gap,,SYNTHETIC
+OPP-0411,"Barley Bistro, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Field sales,2026-05-02,Qualified,Lost,10500.0,0.0,2026-07-28,2026-06-01,Delivery slots,,SYNTHETIC
+OPP-0412,"Amber Dining Room, Swansea",Restaurants,Casual dining,Scotland & Wales,Swansea,REP-08,Referral,2026-05-06,Lead,Lost,11000.0,0.0,2026-08-02,2026-06-08,Range gap,,SYNTHETIC
+OPP-0413,"Tansy Grill, York",Restaurants,Casual dining,North East & Yorkshire,York,REP-07,Inbound web,2026-05-07,Negotiation,Lost,34600.0,0.0,2026-09-07,2026-09-19,Delivery slots,,SYNTHETIC
+OPP-0414,"Fallow House Hotel, Reading",Hotels,Independent hotel,London & South East,Reading,REP-02,Field sales,2026-05-10,Negotiation,Won,49700.0,1.0,2026-07-14,2026-07-28,,C0429,SYNTHETIC
+OPP-0415,"Amber Food Hall, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-02,Cold call,2026-05-10,Negotiation,Won,3700.0,1.0,2026-08-26,2026-09-08,,C0432,SYNTHETIC
+OPP-0416,"Foxglove Stores, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-02,Field sales,2026-05-12,Negotiation,Lost,6300.0,0.0,2026-07-10,2026-07-29,Delivery slots,,SYNTHETIC
+OPP-0417,"Thistle Park Hotel, Leicester",Hotels,Independent hotel,Midlands,Leicester,REP-03,Field sales,2026-05-19,Lead,Lost,26500.0,0.0,2026-09-03,2026-05-29,Incumbent contract,,SYNTHETIC
+OPP-0418,"Birch Dining Room, Guildford",Restaurants,Casual dining,London & South East,Guildford,REP-01,Referral,2026-05-21,Lead,Lost,8600.0,0.0,2026-07-11,2026-06-13,Incumbent contract,,SYNTHETIC
+OPP-0419,"Oakfield House Hotel, Edinburgh",Hotels,Country house,Scotland & Wales,Edinburgh,REP-08,Cold call,2026-05-26,Lead,Lost,5300.0,0.0,2026-09-16,2026-06-13,Incumbent contract,,SYNTHETIC
+OPP-0420,"Elder Grill, Bath",Restaurants,Quick service,South West,Bath,REP-10,Inbound web,2026-05-26,Negotiation,Won,38200.0,1.0,2026-08-31,2026-09-12,,C0434,SYNTHETIC
+OPP-0421,"Quill Convenience, Bolton",Retail Stores,Convenience store,North West,Bolton,REP-06,Field sales,2026-05-29,Negotiation,Won,16100.0,1.0,2026-09-03,2026-08-12,,C0430,SYNTHETIC
+OPP-0422,"Heron Bistro, Birmingham",Restaurants,Fine dining,Midlands,Birmingham,REP-03,Inbound web,2026-05-31,Lead,Lost,9300.0,0.0,2026-09-20,2026-06-24,Price,,SYNTHETIC
+OPP-0423,"Ivy Table, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-03,Cold call,2026-06-02,Qualified,Lost,19300.0,0.0,2026-08-28,2026-06-29,Incumbent contract,,SYNTHETIC
+OPP-0424,"Fallow Lodge, Maidstone",Hotels,Country house,London & South East,Maidstone,REP-01,Referral,2026-06-03,Lead,Lost,12300.0,0.0,2026-09-03,2026-06-21,Range gap,,SYNTHETIC
+OPP-0425,"Umber Mini Market, Watford",Retail Stores,Forecourt,London & South East,Watford,REP-01,Inbound web,2026-06-06,Qualified,Lost,3400.0,0.0,2026-09-12,2026-07-06,Price,,SYNTHETIC
+OPP-0426,"Ember Stores, Watford",Retail Stores,Specialist grocer,London & South East,Watford,REP-01,Trade show,2026-06-06,Lead,Lost,20500.0,0.0,2026-09-27,2026-06-20,No decision,,SYNTHETIC
+OPP-0427,"Saffron Arms, Leicester",Pubs & Bars,Free house,Midlands,Leicester,REP-03,Referral,2026-06-06,Qualified,Lost,7500.0,0.0,2026-09-01,2026-07-22,Price,,SYNTHETIC
+OPP-0428,"Quill Dining Room, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-03,Referral,2026-06-11,Qualified,Lost,24000.0,0.0,2026-09-21,2026-07-25,Delivery slots,,SYNTHETIC
+OPP-0429,"Pebble Brasserie, Coventry",Restaurants,Quick service,Midlands,Coventry,REP-04,Referral,2026-06-11,Lead,Lost,30000.0,0.0,2026-08-19,2026-06-28,Range gap,,SYNTHETIC
+OPP-0430,"Bramble Table, Leeds",Restaurants,Casual dining,North East & Yorkshire,Leeds,REP-07,Field sales,2026-06-13,Lead,Lost,9900.0,0.0,2026-10-06,2026-06-20,Incumbent contract,,SYNTHETIC
+OPP-0431,"Ivy Dining Room, Plymouth",Restaurants,Quick service,South West,Plymouth,REP-09,Field sales,2026-06-15,Negotiation,Won,22300.0,1.0,2026-08-28,2026-10-03,,C0438,SYNTHETIC
+OPP-0432,"Fallow Bistro, Brighton",Restaurants,Casual dining,London & South East,Brighton,REP-01,Field sales,2026-06-15,Negotiation,Won,18300.0,1.0,2026-08-29,2026-09-11,,C0433,SYNTHETIC
+OPP-0433,"Foxglove Park Hotel, Croydon",Hotels,Independent hotel,London & South East,Croydon,REP-01,Field sales,2026-06-17,Lead,Lost,3500.0,0.0,2026-09-27,2026-06-28,Incumbent contract,,SYNTHETIC
+OPP-0434,"Umber Taproom, Bristol",Pubs & Bars,Managed pub group,South West,Bristol,REP-10,Inbound web,2026-06-24,Lead,Lost,20400.0,0.0,2026-10-03,2026-07-12,Price,,SYNTHETIC
+OPP-0435,"Dovecote House Hotel, Newcastle",Hotels,Independent hotel,North East & Yorkshire,Newcastle,REP-07,Referral,2026-06-26,Negotiation,Lost,12200.0,0.0,2026-09-22,2026-09-11,Range gap,,SYNTHETIC
+OPP-0436,"Saffron Pantry, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Cold call,2026-06-29,Proposal,Lost,9200.0,0.0,2026-09-18,2026-09-15,Price,,SYNTHETIC
+OPP-0437,"Meadow Inn, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-03,Field sales,2026-07-01,Negotiation,Won,14600.0,1.0,2026-09-02,2026-09-04,,C0431,SYNTHETIC
+OPP-0438,"Amber Lodge, Bolton",Hotels,Independent hotel,North West,Bolton,REP-06,Inbound web,2026-07-03,Proposal,Lost,23000.0,0.0,2026-10-31,2026-09-16,Credit terms,,SYNTHETIC
+OPP-0439,"Cedar Alehouse, Chester",Pubs & Bars,Gastropub,North West,Chester,REP-05,Field sales,2026-07-03,Negotiation,Won,5500.0,1.0,2026-10-09,2026-09-22,,C0435,SYNTHETIC
+OPP-0440,"Bramble Grill, Bristol",Restaurants,Casual dining,South West,Bristol,REP-10,Inbound web,2026-07-04,Proposal,Lost,23700.0,0.0,2026-09-16,2026-10-03,Price,,SYNTHETIC
+OPP-0441,"Sorrel Mini Market, Plymouth",Retail Stores,Forecourt,South West,Plymouth,REP-09,Referral,2026-07-15,Qualified,Lost,4700.0,0.0,2026-09-06,2026-08-30,Credit terms,,SYNTHETIC
+OPP-0442,"Thistle Tavern, Taunton",Pubs & Bars,Gastropub,South West,Taunton,REP-10,Field sales,2026-07-16,Lead,Lost,11600.0,0.0,2026-10-18,2026-08-17,No decision,,SYNTHETIC
+OPP-0443,"Linden Dining Room, Leicester",Restaurants,Casual dining,Midlands,Leicester,REP-04,Trade show,2026-07-18,Negotiation,Lost,6500.0,0.0,2026-10-16,2026-09-25,No decision,,SYNTHETIC
+OPP-0444,"Foxglove Kitchen, Reading",Restaurants,Casual dining,London & South East,Reading,REP-02,Inbound web,2026-07-21,Negotiation,Won,13300.0,1.0,2026-08-07,2026-09-27,,C0436,SYNTHETIC
+OPP-0445,"Rowan Park Hotel, Nottingham",Hotels,Hotel group,Midlands,Nottingham,REP-03,Inbound web,2026-07-26,Lead,Lost,54600.0,0.0,2026-11-07,2026-08-08,Incumbent contract,,SYNTHETIC
+OPP-0446,"Thistle Grill, Derby",Restaurants,Quick service,Midlands,Derby,REP-04,Inbound web,2026-07-26,Negotiation,Won,35900.0,1.0,2026-10-13,2026-11-02,,C0441,SYNTHETIC
+OPP-0447,"Marlow Taproom, Reading",Pubs & Bars,Free house,London & South East,Reading,REP-01,Inbound web,2026-07-26,Negotiation,Lost,31200.0,0.0,2026-10-14,2026-10-15,Price,,SYNTHETIC
+OPP-0448,"Larch Inn, Guildford",Pubs & Bars,Managed pub group,London & South East,Guildford,REP-01,Cold call,2026-07-26,Qualified,Lost,16600.0,0.0,2026-11-10,2026-09-17,Price,,SYNTHETIC
+OPP-0449,"Fallow Inn, Preston",Pubs & Bars,Managed pub group,North West,Preston,REP-06,Field sales,2026-07-27,Lead,Lost,16600.0,0.0,2026-10-05,2026-08-10,Price,,SYNTHETIC
+OPP-0450,"Juniper Grill, Croydon",Restaurants,Quick service,London & South East,Croydon,REP-02,Trade show,2026-07-28,Negotiation,Won,9300.0,1.0,2026-10-03,2026-10-01,,C0437,SYNTHETIC
+OPP-0451,"Meadow House Hotel, Leicester",Hotels,Country house,Midlands,Leicester,REP-03,Cold call,2026-07-31,Lead,Lost,9900.0,0.0,2026-10-17,2026-08-24,No decision,,SYNTHETIC
+OPP-0452,"Cedar Bistro, Dundee",Restaurants,Casual dining,Scotland & Wales,Dundee,REP-08,Cold call,2026-07-31,Lead,Lost,13100.0,0.0,2026-09-20,2026-08-09,Delivery slots,,SYNTHETIC
+OPP-0453,"Foxglove Arms, Coventry",Pubs & Bars,Managed pub group,Midlands,Coventry,REP-03,Field sales,2026-07-31,Negotiation,Lost,31800.0,0.0,2026-11-01,2026-10-19,Price,,SYNTHETIC
+OPP-0454,"Foxglove Alehouse, Bolton",Pubs & Bars,Managed pub group,North West,Bolton,REP-06,Cold call,2026-08-01,Lead,Lost,8800.0,0.0,2026-11-05,2026-08-13,Range gap,,SYNTHETIC
+OPP-0455,"Quill Lodge, Maidstone",Hotels,Country house,London & South East,Maidstone,REP-02,Referral,2026-08-01,Negotiation,Lost,43400.0,0.0,2026-11-03,2026-10-16,No decision,,SYNTHETIC
+OPP-0456,"Elder Brasserie, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-01,Field sales,2026-08-05,Lead,Lost,16900.0,0.0,2026-10-13,2026-08-23,Delivery slots,,SYNTHETIC
+OPP-0457,"Sorrel Taproom, Chester",Pubs & Bars,Managed pub group,North West,Chester,REP-05,Field sales,2026-08-07,Negotiation,Won,5800.0,1.0,2026-11-05,2026-11-07,,C0443,SYNTHETIC
+OPP-0458,"Fallow Bistro, Reading",Restaurants,Casual dining,London & South East,Reading,REP-01,Inbound web,2026-08-09,Negotiation,Won,16800.0,1.0,2026-11-10,2026-10-26,,C0439,SYNTHETIC
+OPP-0459,"Millrace Court Hotel, Derby",Hotels,Hotel group,Midlands,Derby,REP-04,Inbound web,2026-08-10,Qualified,Lost,15100.0,0.0,2026-11-02,2026-09-29,Price,,SYNTHETIC
+OPP-0460,"Rowan Kitchen, Chester",Restaurants,Casual dining,North West,Chester,REP-06,Field sales,2026-08-11,Negotiation,Lost,7600.0,0.0,2026-11-17,2026-10-31,Price,,SYNTHETIC
+OPP-0461,"Brook Stores, Cardiff",Retail Stores,Convenience store,Scotland & Wales,Cardiff,REP-08,Inbound web,2026-08-12,Lead,Lost,9500.0,0.0,2026-11-05,2026-08-23,Price,,SYNTHETIC
+OPP-0462,"Foxglove Bistro, Guildford",Restaurants,Fine dining,London & South East,Guildford,REP-02,Referral,2026-08-12,Lead,Lost,5500.0,0.0,2026-11-03,2026-08-31,No decision,,SYNTHETIC
+OPP-0463,"Ember Bistro, Bolton",Restaurants,Casual dining,North West,Bolton,REP-06,Field sales,2026-08-13,Lead,Lost,28400.0,0.0,2026-11-10,2026-08-24,Incumbent contract,,SYNTHETIC
+OPP-0464,"Vetch Stores, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Referral,2026-08-13,Qualified,Lost,10800.0,0.0,2026-10-29,2026-09-22,Price,,SYNTHETIC
+OPP-0465,"Kestrel Pantry, Derby",Retail Stores,Convenience store,Midlands,Derby,REP-04,Trade show,2026-08-13,Negotiation,Won,5200.0,1.0,2026-11-30,2026-11-29,,,SYNTHETIC
+OPP-0466,"Cedar Tavern, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-04,Field sales,2026-08-14,Lead,Lost,7700.0,0.0,2026-11-13,2026-09-01,No decision,,SYNTHETIC
+OPP-0467,"Quill House Hotel, Dundee",Hotels,Hotel group,Scotland & Wales,Dundee,REP-08,Inbound web,2026-08-14,Negotiation,Won,16100.0,1.0,2026-12-20,2026-10-28,,C0440,SYNTHETIC
+OPP-0468,"Oakfield Dining Room, Leeds",Restaurants,Fine dining,North East & Yorkshire,Leeds,REP-07,Referral,2026-08-18,Lead,Lost,40100.0,0.0,2026-11-26,2026-09-15,Incumbent contract,,SYNTHETIC
+OPP-0469,"Clover Tavern, Taunton",Pubs & Bars,Free house,South West,Taunton,REP-10,Referral,2026-08-20,Negotiation,Won,14600.0,1.0,2026-10-13,2026-11-09,,C0444,SYNTHETIC
+OPP-0470,"Ashdown Alehouse, Exeter",Pubs & Bars,Free house,South West,Exeter,REP-10,Field sales,2026-08-21,Negotiation,Won,28200.0,1.0,2026-12-15,2026-11-06,,C0442,SYNTHETIC
+OPP-0471,"Nettle Arms, Bolton",Pubs & Bars,Managed pub group,North West,Bolton,REP-05,Inbound web,2026-08-21,Negotiation,Won,3000.0,1.0,2026-11-11,2026-12-02,,,SYNTHETIC
+OPP-0472,"Copper Food Hall, Nottingham",Retail Stores,Forecourt,Midlands,Nottingham,REP-03,Inbound web,2026-08-24,Negotiation,Lost,9700.0,0.0,2026-11-17,2026-11-12,Range gap,,SYNTHETIC
+OPP-0473,"Vetch Taproom, Reading",Pubs & Bars,Managed pub group,London & South East,Reading,REP-02,Cold call,2026-08-25,Negotiation,Lost,20200.0,0.0,2026-10-08,2026-12-13,Range gap,,SYNTHETIC
+OPP-0474,"Bramble Park Hotel, Plymouth",Hotels,Independent hotel,South West,Plymouth,REP-10,Field sales,2026-09-04,Negotiation,Won,44200.0,1.0,2026-12-06,2026-11-26,,C0445,SYNTHETIC
+OPP-0475,"Fallow Bistro, Coventry",Restaurants,Casual dining,Midlands,Coventry,REP-03,Inbound web,2026-09-06,Qualified,Lost,3200.0,0.0,2026-12-02,2026-10-14,Price,,SYNTHETIC
+OPP-0476,"Brook Bistro, Bristol",Restaurants,Casual dining,South West,Bristol,REP-09,Field sales,2026-09-08,Proposal,Lost,8200.0,0.0,2026-12-20,2026-12-04,Price,,SYNTHETIC
+OPP-0477,"Dovecote Alehouse, Leeds",Pubs & Bars,Free house,North East & Yorkshire,Leeds,REP-07,Trade show,2026-09-09,Lead,Lost,15700.0,0.0,2026-12-18,2026-09-21,Delivery slots,,SYNTHETIC
+OPP-0478,"Brook Tavern, Sheffield",Pubs & Bars,Managed pub group,North East & Yorkshire,Sheffield,REP-07,Cold call,2026-09-11,Qualified,Lost,7300.0,0.0,2026-12-19,2026-10-12,Price,,SYNTHETIC
+OPP-0479,"Larch Convenience, Edinburgh",Retail Stores,Forecourt,Scotland & Wales,Edinburgh,REP-08,Field sales,2026-09-12,Qualified,Lost,14300.0,0.0,2026-12-14,2026-10-01,Price,,SYNTHETIC
+OPP-0480,"Nettle Pantry, Nottingham",Retail Stores,Convenience store,Midlands,Nottingham,REP-04,Cold call,2026-09-15,Qualified,Lost,21000.0,0.0,2026-12-29,2026-10-23,Price,,SYNTHETIC
+OPP-0481,"Saffron Table, Bolton",Restaurants,Casual dining,North West,Bolton,REP-06,Field sales,2026-09-16,Qualified,Lost,16400.0,0.0,2027-01-03,2026-11-11,Credit terms,,SYNTHETIC
+OPP-0482,"Wren Mini Market, Taunton",Retail Stores,Convenience store,South West,Taunton,REP-10,Referral,2026-09-20,Negotiation,Open,38100.0,0.8,2026-11-29,,,,SYNTHETIC
+OPP-0483,"Quill Convenience, Liverpool",Retail Stores,Convenience store,North West,Liverpool,REP-05,Inbound web,2026-09-20,Negotiation,Lost,4300.0,0.0,2026-11-19,2026-11-15,Incumbent contract,,SYNTHETIC
+OPP-0484,"Fallow Court Hotel, Hull",Hotels,Independent hotel,North East & Yorkshire,Hull,REP-07,Referral,2026-09-24,Negotiation,Open,29700.0,0.8,2026-12-03,,,,SYNTHETIC
+OPP-0485,"Elder Alehouse, Coventry",Pubs & Bars,Gastropub,Midlands,Coventry,REP-03,Inbound web,2026-09-26,Qualified,Lost,42700.0,0.0,2026-12-17,2026-11-02,Delivery slots,,SYNTHETIC
+OPP-0486,"Juniper Dining Room, Watford",Restaurants,Casual dining,London & South East,Watford,REP-01,Field sales,2026-09-28,Proposal,Lost,46900.0,0.0,2027-01-14,2026-11-13,No decision,,SYNTHETIC
+OPP-0487,"Wren Table, Maidstone",Restaurants,Fine dining,London & South East,Maidstone,REP-02,Inbound web,2026-10-02,Proposal,Open,9900.0,0.55,2027-01-08,,,,SYNTHETIC
+OPP-0488,"Willow Food Hall, Birmingham",Retail Stores,Forecourt,Midlands,Birmingham,REP-04,Referral,2026-10-03,Proposal,Open,38000.0,0.55,2027-01-09,,,,SYNTHETIC
+OPP-0489,"Bramble Arms, Coventry",Pubs & Bars,Free house,Midlands,Coventry,REP-03,Referral,2026-10-05,Lead,Lost,18300.0,0.0,2027-02-03,2026-10-26,Price,,SYNTHETIC
+OPP-0490,"Willow Tavern, Watford",Pubs & Bars,Free house,London & South East,Watford,REP-02,Referral,2026-10-10,Proposal,Open,14700.0,0.55,2026-11-24,,,,SYNTHETIC
+OPP-0491,"Birch Stores, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Field sales,2026-10-10,Qualified,Open,15700.0,0.3,2026-12-07,,,,SYNTHETIC
+OPP-0492,"Ashdown Food Hall, Dundee",Retail Stores,Convenience store,Scotland & Wales,Dundee,REP-08,Referral,2026-10-13,Lead,Lost,8300.0,0.0,2027-01-11,2026-11-02,Price,,SYNTHETIC
+OPP-0493,"Nettle House Hotel, Leicester",Hotels,Country house,Midlands,Leicester,REP-04,Referral,2026-10-14,Qualified,Lost,13500.0,0.0,2027-01-08,2026-11-28,Credit terms,,SYNTHETIC
+OPP-0494,"Copper Bistro, Newcastle",Restaurants,Casual dining,North East & Yorkshire,Newcastle,REP-07,Referral,2026-10-16,Qualified,Lost,28600.0,0.0,2027-01-21,2026-12-12,No decision,,SYNTHETIC
+OPP-0495,"Kestrel House Hotel, Croydon",Hotels,Country house,London & South East,Croydon,REP-01,Inbound web,2026-10-20,Negotiation,Open,29300.0,0.8,2026-12-20,,,,SYNTHETIC
+OPP-0496,"Amber Pantry, Croydon",Retail Stores,Specialist grocer,London & South East,Croydon,REP-01,Inbound web,2026-10-20,Proposal,Open,3500.0,0.55,2027-01-19,,,,SYNTHETIC
+OPP-0497,"Wren Dining Room, Preston",Restaurants,Casual dining,North West,Preston,REP-05,Trade show,2026-10-23,Negotiation,Open,20100.0,0.8,2027-01-30,,,,SYNTHETIC
+OPP-0498,"Orchard Park Hotel, Liverpool",Hotels,Independent hotel,North West,Liverpool,REP-06,Cold call,2026-10-24,Qualified,Lost,21000.0,0.0,2026-12-11,2026-12-10,Price,,SYNTHETIC
+OPP-0499,"Sorrel Inn, Coventry",Pubs & Bars,Gastropub,Midlands,Coventry,REP-04,Field sales,2026-10-26,Negotiation,Open,55000.0,0.8,2027-02-14,,,,SYNTHETIC
+OPP-0500,"Sorrel Kitchen, Hull",Restaurants,Casual dining,North East & Yorkshire,Hull,REP-07,Referral,2026-10-28,Proposal,Open,8500.0,0.55,2027-01-21,,,,SYNTHETIC
+OPP-0501,"Fallow Pantry, Hull",Retail Stores,Convenience store,North East & Yorkshire,Hull,REP-07,Field sales,2026-10-30,Lead,Lost,8800.0,0.0,2026-12-06,2026-12-03,Price,,SYNTHETIC
+OPP-0502,"Heron Stores, Coventry",Retail Stores,Specialist grocer,Midlands,Coventry,REP-03,Field sales,2026-11-01,Lead,Lost,16900.0,0.0,2027-02-09,2026-11-16,Range gap,,SYNTHETIC
+OPP-0503,"Pebble House Hotel, Manchester",Hotels,Country house,North West,Manchester,REP-05,Inbound web,2026-11-06,Lead,Lost,10300.0,0.0,2027-02-05,2026-11-14,Incumbent contract,,SYNTHETIC
+OPP-0504,"Heron Food Hall, Preston",Retail Stores,Convenience store,North West,Preston,REP-06,Field sales,2026-11-07,Negotiation,Open,44800.0,0.8,2027-02-13,,,,SYNTHETIC
+OPP-0505,"Barley Arms, Nottingham",Pubs & Bars,Managed pub group,Midlands,Nottingham,REP-03,Trade show,2026-11-22,Lead,Lost,4600.0,0.0,2027-01-30,2026-12-03,Incumbent contract,,SYNTHETIC
+OPP-0506,"Meadow Tavern, Swansea",Pubs & Bars,Managed pub group,Scotland & Wales,Swansea,REP-08,Referral,2026-11-27,Lead,Lost,9000.0,0.0,2027-03-28,2026-12-10,Price,,SYNTHETIC
+OPP-0507,"Linden Alehouse, Bristol",Pubs & Bars,Gastropub,South West,Bristol,REP-10,Cold call,2026-11-28,Lead,Open,11300.0,0.1,2027-02-25,,,,SYNTHETIC
+OPP-0508,"Cedar Bistro, Bristol",Restaurants,Casual dining,South West,Bristol,REP-10,Field sales,2026-11-28,Lead,Open,15600.0,0.1,2027-02-25,,,,SYNTHETIC
+OPP-0509,"Thistle Grill, Liverpool",Restaurants,Fine dining,North West,Liverpool,REP-06,Cold call,2026-12-02,Qualified,Open,6200.0,0.3,2027-02-16,,,,SYNTHETIC
+OPP-0510,"Nettle Court Hotel, Bolton",Hotels,Hotel group,North West,Bolton,REP-05,Inbound web,2026-12-03,Lead,Open,10200.0,0.1,2027-03-01,,,,SYNTHETIC
+OPP-0511,"Ember House Hotel, Reading",Hotels,Country house,London & South East,Reading,REP-02,Cold call,2026-12-05,Lead,Open,4300.0,0.1,2027-03-31,,,,SYNTHETIC
+OPP-0512,"Thistle Mini Market, Edinburgh",Retail Stores,Convenience store,Scotland & Wales,Edinburgh,REP-08,Field sales,2026-12-07,Lead,Lost,23000.0,0.0,2027-03-18,2026-12-15,Incumbent contract,,SYNTHETIC
+OPP-0513,"Birch Mini Market, Watford",Retail Stores,Convenience store,London & South East,Watford,REP-01,Referral,2026-12-07,Qualified,Open,24800.0,0.3,2027-03-05,,,,SYNTHETIC
+OPP-0514,"Nettle Inn, Derby",Pubs & Bars,Free house,Midlands,Derby,REP-04,Trade show,2026-12-09,Lead,Open,18300.0,0.1,2027-03-03,,,,SYNTHETIC
+OPP-0515,"Oakfield Food Hall, Preston",Retail Stores,Convenience store,North West,Preston,REP-05,Field sales,2026-12-11,Lead,Open,28500.0,0.1,2027-03-12,,,,SYNTHETIC
+OPP-0516,"Quill Brasserie, Maidstone",Restaurants,Quick service,London & South East,Maidstone,REP-01,Cold call,2026-12-12,Lead,Open,12400.0,0.1,2027-05-03,,,,SYNTHETIC
+OPP-0517,"Rowan Tavern, Brighton",Pubs & Bars,Free house,London & South East,Brighton,REP-01,Cold call,2026-12-15,Lead,Open,4800.0,0.1,2027-02-27,,,,SYNTHETIC
+OPP-0518,"Ember Tavern, Cardiff",Pubs & Bars,Gastropub,Scotland & Wales,Cardiff,REP-08,Cold call,2026-12-15,Lead,Open,27100.0,0.1,2027-03-23,,,,SYNTHETIC
+OPP-0519,"Sorrel Table, Brighton",Restaurants,Fine dining,London & South East,Brighton,REP-02,Cold call,2026-12-15,Lead,Open,32300.0,0.1,2027-03-05,,,,SYNTHETIC
+OPP-0520,"Larch Grill, Manchester",Restaurants,Fine dining,North West,Manchester,REP-05,Inbound web,2026-12-16,Lead,Open,25400.0,0.1,2027-02-17,,,,SYNTHETIC

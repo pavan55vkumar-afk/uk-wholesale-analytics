@@ -1,13 +1,13 @@
-# Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .venv/
 venv/
 .DS_Store
-
-# IDE
 .vscode/
 .idea/
+~$*
 
-# Local SQLite database (rebuilt cleanly via src/build_db_and_verify_sql.py)
-data/processed/uk_wholesale.db
+# Large files that `python run.py` rebuilds
+data/processed/wholesale.db
+data/processed/clean_sales.csv

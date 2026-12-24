@@ -1,0 +1,36 @@
+lost_reason,region,deals,lost_value
+Credit terms,London & South East,2,53600.0
+Credit terms,Midlands,4,75700.0
+Credit terms,North East & Yorkshire,4,42000.0
+Credit terms,North West,3,52500.0
+Credit terms,Scotland & Wales,2,34900.0
+Credit terms,South West,2,9900.0
+Delivery slots,London & South East,13,237200.0
+Delivery slots,Midlands,8,197500.0
+Delivery slots,North East & Yorkshire,19,334100.0
+Delivery slots,North West,4,76500.0
+Delivery slots,Scotland & Wales,1,13100.0
+Incumbent contract,London & South East,13,237100.0
+Incumbent contract,Midlands,22,302800.0
+Incumbent contract,North East & Yorkshire,11,214700.0
+Incumbent contract,North West,12,202100.0
+Incumbent contract,Scotland & Wales,7,124700.0
+Incumbent contract,South West,9,231300.0
+No decision,London & South East,11,324800.0
+No decision,Midlands,11,291100.0
+No decision,North East & Yorkshire,5,122900.0
+No decision,North West,2,25900.0
+No decision,Scotland & Wales,5,57900.0
+No decision,South West,7,91600.0
+Price,London & South East,33,557500.0
+Price,Midlands,29,464500.0
+Price,North East & Yorkshire,17,349500.0
+Price,North West,24,458700.0
+Price,Scotland & Wales,16,213100.0
+Price,South West,18,422100.0
+Range gap,London & South East,6,113500.0
+Range gap,Midlands,9,182200.0
+Range gap,North East & Yorkshire,3,35900.0
+Range gap,North West,9,110900.0
+Range gap,Scotland & Wales,2,21300.0
+Range gap,South West,5,70400.0

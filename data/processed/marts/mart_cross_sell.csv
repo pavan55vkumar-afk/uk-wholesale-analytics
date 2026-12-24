@@ -1,0 +1,329 @@
+customer_id,customer_name,segment,region,sales_rep_id,category,penetration,revenue,potential_revenue,potential_gross_profit
+C0085,"Pebble Lodge, Brighton",Hotels,London & South East,REP-02,Catering Supplies,0.642857,244132.12,18681.490356,7078.436202
+C0084,"Cedar Grill, Watford",Restaurants,London & South East,REP-02,Frozen Foods,0.798561,140292.9,22202.05425,5867.634547
+C0164,"Saffron Stores, Bristol",Retail Stores,South West,REP-10,Frozen Foods,0.698925,123369.09,19381.670193,5079.770167
+C0296,"Millrace Grill, Maidstone",Restaurants,London & South East,REP-02,Fresh Meat & Poultry,0.884892,85493.72,25704.441844,4608.49131
+C0148,"Ember Stores, Plymouth",Retail Stores,South West,REP-09,Frozen Foods,0.698925,79599.64,12505.352596,3277.546074
+C0087,"Meadow Mini Market, Brighton",Retail Stores,London & South East,REP-02,Frozen Foods,0.698925,77489.94,12173.912123,3190.678358
+C0180,"Willow Arms, Birmingham",Pubs & Bars,Midlands,REP-04,"Beers, Wines & Spirits",0.953704,26506.55,19847.952768,3171.288795
+C0265,"Quill Pantry, Preston",Retail Stores,North West,REP-05,Frozen Foods,0.698925,73331.29,11520.575191,3019.44433
+C0165,"Cedar Food Hall, Nottingham",Retail Stores,Midlands,REP-04,Soft Drinks & Mixers,0.967742,34124.23,9888.276132,2879.053004
+C0141,"Meadow Bistro, Exeter",Restaurants,South West,REP-10,Fresh Meat & Poultry,0.884892,51072.52,15355.404118,2753.035715
+C0039,"Pebble Inn, Coventry",Pubs & Bars,Midlands,REP-03,Frozen Foods,0.712963,58152.16,9659.92552,2484.029507
+C0017,"Amber Tavern, Edinburgh",Pubs & Bars,Scotland & Wales,REP-08,Frozen Foods,0.712963,57942.87,9625.159386,2475.089468
+C0093,"Barley Food Hall, Croydon",Retail Stores,London & South East,REP-02,"Beers, Wines & Spirits",0.903226,43883.55,14207.82064,2323.80398
+C0088,"Dovecote Table, Taunton",Restaurants,South West,REP-10,Frozen Foods,0.798561,55156.39,8728.775034,2306.870408
+C0051,"Tansy Tavern, York",Pubs & Bars,North East & Yorkshire,REP-07,Frozen Foods,0.712963,53713.19,8922.547586,2294.414324
+C0108,"Ivy Food Hall, Liverpool",Retail Stores,North West,REP-05,"Beers, Wines & Spirits",0.903226,43073.39,13945.521715,2280.90287
+C0314,"Elder Grill, Coventry",Restaurants,Midlands,REP-04,Chilled & Dairy,0.920863,65784.82,17330.500094,2170.20353
+C0402,"Wren Grill, Guildford",Restaurants,London & South East,REP-02,Fresh Meat & Poultry,0.884892,40237.38,12097.723601,2168.973535
+C0197,"Birch Kitchen, Dundee",Restaurants,Scotland & Wales,REP-08,Chilled & Dairy,0.920863,64779.43,17065.637904,2137.03629
+C0274,"Umber Tavern, Liverpool",Pubs & Bars,North West,REP-06,Ambient & Dry Goods,0.787037,69875.1,10016.127104,2124.065058
+C0031,"Ashdown Alehouse, Reading",Pubs & Bars,London & South East,REP-02,"Beers, Wines & Spirits",0.953704,17507.89,13109.807719,2094.673783
+C0388,"Kestrel Grill, Reading",Restaurants,London & South East,REP-02,Soft Drinks & Mixers,0.841727,62474.58,7001.910073,2070.97169
+C0143,"Quill Court Hotel, Bolton",Hotels,North West,REP-06,Fresh Meat & Poultry,0.910714,55802.32,11752.945446,2016.860931
+C0057,"Oakfield Alehouse, Liverpool",Pubs & Bars,North West,REP-05,Chilled & Dairy,0.666667,115114.71,15776.293172,1974.775629
+C0206,"Clover Arms, Croydon",Pubs & Bars,London & South East,REP-01,Soft Drinks & Mixers,0.925926,29671.64,6531.076604,1910.019466
+C0171,"Sorrel Grill, Bath",Restaurants,South West,REP-10,"Beers, Wines & Spirits",0.776978,47068.66,11191.997757,1873.558245
+C0123,"Willow Taproom, Manchester",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,60500.7,10275.155875,1801.419695
+C0143,"Quill Court Hotel, Bolton",Hotels,North West,REP-06,Soft Drinks & Mixers,0.875,55802.32,6073.54855,1786.041107
+C0214,"Orchard Alehouse, Maidstone",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,59484.94,10102.643948,1771.17525
+C0039,"Pebble Inn, Coventry",Pubs & Bars,Midlands,REP-03,Ambient & Dry Goods,0.787037,58152.16,8335.722252,1767.710832
+C0039,"Pebble Inn, Coventry",Pubs & Bars,Midlands,REP-03,Fresh Meat & Poultry,0.611111,58152.16,9876.290828,1731.491475
+C0017,"Amber Tavern, Edinburgh",Pubs & Bars,Scotland & Wales,REP-08,Fresh Meat & Poultry,0.611111,57942.87,9840.745993,1725.259826
+C0035,"Saffron Alehouse, Coventry",Pubs & Bars,Midlands,REP-04,Soft Drinks & Mixers,0.925926,26734.93,5884.672227,1720.977901
+C0026,"Umber Mini Market, Reading",Retail Stores,London & South East,REP-02,Frozen Foods,0.698925,40678.38,6390.700824,1674.948086
+C0389,"Linden Alehouse, Derby",Pubs & Bars,Midlands,REP-03,"Beers, Wines & Spirits",0.953704,13649.37,10220.57005,1633.033878
+C0067,"Pebble Dining Room, Brighton",Restaurants,London & South East,REP-01,Frozen Foods,0.798561,38629.57,6113.322975,1615.649826
+C0377,"Ivy Taproom, Coventry",Pubs & Bars,Midlands,REP-04,Frozen Foods,0.712963,37786.97,6276.969176,1614.109406
+C0402,"Wren Grill, Guildford",Restaurants,London & South East,REP-02,"Beers, Wines & Spirits",0.776978,40237.38,9567.654288,1601.640562
+C0051,"Tansy Tavern, York",Pubs & Bars,North East & Yorkshire,REP-07,Fresh Meat & Poultry,0.611111,53713.19,9122.396928,1599.320311
+C0339,"Amber Dining Room, Bath",Restaurants,South West,REP-09,"Beers, Wines & Spirits",0.776978,38609.79,9180.645531,1536.854679
+C0371,"Tansy Brasserie, Brighton",Restaurants,London & South East,REP-01,Fresh Meat & Poultry,0.884892,27462.02,8256.698808,1480.324877
+C0335,"Wren Dining Room, Guildford",Restaurants,London & South East,REP-01,"Beers, Wines & Spirits",0.776978,37161.13,8836.182793,1479.191069
+C0249,"Millrace Inn, Derby",Pubs & Bars,Midlands,REP-04,"Beers, Wines & Spirits",0.953704,12296.87,9207.8258,1471.218474
+C0359,"Fennel Table, Reading",Restaurants,London & South East,REP-02,Soft Drinks & Mixers,0.841727,40914.98,4585.593222,1356.291875
+C0402,"Wren Grill, Guildford",Restaurants,London & South East,REP-02,Chilled & Dairy,0.920863,40237.38,10600.225369,1327.408118
+C0221,"Wren Food Hall, Maidstone",Retail Stores,London & South East,REP-01,Chilled & Dairy,0.870968,44293.25,10107.863726,1321.406352
+C0204,"Marlow Table, Brighton",Restaurants,London & South East,REP-01,Frozen Foods,0.798561,30852.91,4882.627571,1290.397451
+C0131,"Copper Grill, Cardiff",Restaurants,Scotland & Wales,REP-08,"Beers, Wines & Spirits",0.776978,32415.42,7707.746682,1290.289067
+C0215,"Ember Park Hotel, Glasgow",Hotels,Scotland & Wales,REP-08,Frozen Foods,0.785714,37341.39,5267.9539,1285.735848
+C0304,"Millrace Kitchen, Edinburgh",Restaurants,Scotland & Wales,REP-08,Frozen Foods,0.798561,30046.05,4754.937934,1256.651199
+C0281,"Sorrel Food Hall, Leeds",Retail Stores,North East & Yorkshire,REP-07,Ambient & Dry Goods,0.978495,17467.58,5791.598483,1249.483784
+C0177,"Fennel Pantry, Coventry",Retail Stores,Midlands,REP-04,"Beers, Wines & Spirits",0.903226,22685.83,7344.806965,1201.302585
+C0081,"Saffron Taproom, Exeter",Pubs & Bars,South West,REP-10,Frozen Foods,0.712963,28106.85,4668.959461,1200.613094
+C0047,"Larch Bistro, Newcastle",Restaurants,North East & Yorkshire,REP-07,Fresh Meat & Poultry,0.884892,22248.58,6689.232036,1199.2973
+C0303,"Nettle Bistro, Guildford",Restaurants,London & South East,REP-02,Frozen Foods,0.798561,28558.88,4519.585831,1194.451543
+C0398,"Oakfield Stores, Bath",Retail Stores,South West,REP-09,Frozen Foods,0.698925,28875.77,4536.47385,1188.971038
+C0096,"Umber Dining Room, Liverpool",Restaurants,North West,REP-06,"Beers, Wines & Spirits",0.776978,29802.12,7086.355554,1186.267203
+C0074,"Heron Alehouse, Liverpool",Pubs & Bars,North West,REP-05,Frozen Foods,0.712963,27674.96,4597.216206,1182.164467
+C0253,"Rowan Mini Market, Sheffield",Retail Stores,North East & Yorkshire,REP-07,"Beers, Wines & Spirits",0.903226,21979.68,7116.182514,1163.909207
+C0377,"Ivy Taproom, Coventry",Pubs & Bars,Midlands,REP-04,Ambient & Dry Goods,0.787037,37786.97,5416.508805,1148.64927
+C0106,"Quill Tavern, Maidstone",Pubs & Bars,London & South East,REP-02,Frozen Foods,0.712963,26830.2,4456.889197,1146.079672
+C0090,"Rowan Inn, Brighton",Pubs & Bars,London & South East,REP-01,Ambient & Dry Goods,0.787037,37181.91,5329.77751,1130.256641
+C0090,"Rowan Inn, Brighton",Pubs & Bars,London & South East,REP-01,Fresh Meat & Poultry,0.611111,37181.91,6314.801663,1107.098347
+C0153,"Wren Arms, Guildford",Pubs & Bars,London & South East,REP-02,Ambient & Dry Goods,0.787037,36155.46,5182.642785,1099.054588
+C0072,"Nettle Table, Chester",Restaurants,North West,REP-05,Frozen Foods,0.798561,26022.54,4118.19732,1088.37122
+C0318,"Juniper Dining Room, Leicester",Restaurants,Midlands,REP-03,"Beers, Wines & Spirits",0.776978,27295.28,6490.278511,1086.482957
+C0020,"Kestrel Grill, Croydon",Restaurants,London & South East,REP-01,Fresh Meat & Poultry,0.884892,19938.78,5994.77027,1074.788819
+C0293,"Sorrel Dining Room, Bolton",Restaurants,North West,REP-05,Fresh Meat & Poultry,0.884892,19758.8,5940.657694,1065.087098
+C0055,"Marlow Table, Edinburgh",Restaurants,Scotland & Wales,REP-08,Chilled & Dairy,0.920863,31339.72,8256.205921,1033.879411
+C0407,"Clover Food Hall, Swansea",Retail Stores,Scotland & Wales,REP-08,"Beers, Wines & Spirits",0.903226,19382.29,6275.246645,1026.367344
+C0380,"Elder Kitchen, Chester",Restaurants,North West,REP-05,Soft Drinks & Mixers,0.841727,30703.71,3441.153447,1017.798186
+C0017,"Amber Tavern, Edinburgh",Pubs & Bars,Scotland & Wales,REP-08,Chilled & Dairy,0.666667,57942.87,7940.980821,994.001267
+C0304,"Millrace Kitchen, Edinburgh",Restaurants,Scotland & Wales,REP-08,Chilled & Dairy,0.920863,30046.05,7915.398603,991.201979
+C0369,"Saffron Bistro, Nottingham",Restaurants,Midlands,REP-03,"Beers, Wines & Spirits",0.776978,24660.12,5863.689506,981.59096
+C0162,"Oakfield Kitchen, Bolton",Restaurants,North West,REP-06,Frozen Foods,0.798561,23432.9,3708.373817,980.061668
+C0384,"Elder Dining Room, Maidstone",Restaurants,London & South East,REP-01,"Beers, Wines & Spirits",0.776978,24292.29,5776.226797,966.949563
+C0209,"Heron Tavern, Plymouth",Pubs & Bars,South West,REP-10,Frozen Foods,0.712963,22596.63,3753.631212,965.238362
+C0316,"Nettle Pantry, Brighton",Retail Stores,London & South East,REP-02,Frozen Foods,0.698925,23209.05,3646.214401,955.641642
+C0373,"Foxglove Taproom, Croydon",Pubs & Bars,London & South East,REP-02,"Beers, Wines & Spirits",0.953704,7934.72,5941.472873,949.323417
+C0233,"Heron Pantry, Preston",Retail Stores,North West,REP-05,Frozen Foods,0.698925,22992.03,3612.11988,946.70576
+C0270,"Tansy Alehouse, Hull",Pubs & Bars,North East & Yorkshire,REP-07,Frozen Foods,0.712963,21994.18,3653.555443,939.504089
+C0177,"Fennel Pantry, Coventry",Retail Stores,Midlands,REP-04,Frozen Foods,0.698925,22685.83,3564.014901,934.097856
+C0421,"Foxglove Tavern, Birmingham",Pubs & Bars,Midlands,REP-04,Fresh Meat & Poultry,0.611111,31118.17,5284.964427,926.549351
+C0077,"Larch Grill, Guildford",Restaurants,London & South East,REP-01,Frozen Foods,0.798561,21962.55,3475.683563,918.565495
+C0122,"Sorrel Arms, Coventry",Pubs & Bars,Midlands,REP-04,Ambient & Dry Goods,0.787037,29618.56,4245.621997,900.345737
+C0138,"Thistle Brasserie, Liverpool",Restaurants,North West,REP-06,Soft Drinks & Mixers,0.841727,26663.22,2988.310905,883.859864
+C0206,"Clover Arms, Croydon",Pubs & Bars,London & South East,REP-01,Fresh Meat & Poultry,0.611111,29671.64,5039.292538,883.478648
+C0173,"Willow Kitchen, Bath",Restaurants,South West,REP-10,Frozen Foods,0.798561,21105.11,3339.989388,882.703776
+C0245,"Fennel Tavern, Croydon",Pubs & Bars,London & South East,REP-01,Soft Drinks & Mixers,0.925926,13595.48,2992.524894,875.166706
+C0072,"Nettle Table, Chester",Restaurants,North West,REP-05,Soft Drinks & Mixers,0.841727,26022.54,2916.505961,862.621944
+C0278,"Ashdown Bistro, Coventry",Restaurants,Midlands,REP-04,Fresh Meat & Poultry,0.884892,15967.57,4800.790917,860.722958
+C0213,"Orchard Mini Market, Taunton",Retail Stores,South West,REP-10,Frozen Foods,0.698925,20868.09,3278.442258,859.251706
+C0185,"Brook Park Hotel, York",Hotels,North East & Yorkshire,REP-07,Fresh Meat & Poultry,0.910714,23665.19,4984.303288,855.329978
+C0074,"Heron Alehouse, Liverpool",Pubs & Bars,North West,REP-05,Ambient & Dry Goods,0.787037,27674.96,3967.019968,841.264135
+C0173,"Willow Kitchen, Bath",Restaurants,South West,REP-10,"Beers, Wines & Spirits",0.776978,21105.11,5018.378339,840.084524
+C0310,"Wren Taproom, Watford",Pubs & Bars,London & South East,REP-02,Soft Drinks & Mixers,0.925926,13039.69,2870.188985,839.389455
+C0341,"Cedar Grill, Coventry",Restaurants,Midlands,REP-03,Frozen Foods,0.798561,20068.03,3175.866282,839.328762
+C0079,"Dovecote Arms, Coventry",Pubs & Bars,Midlands,REP-04,Fresh Meat & Poultry,0.611111,28024.95,4759.626412,834.448145
+C0020,"Kestrel Grill, Croydon",Restaurants,London & South East,REP-01,Frozen Foods,0.798561,19938.78,3155.411822,833.922988
+C0293,"Sorrel Dining Room, Bolton",Restaurants,North West,REP-05,Frozen Foods,0.798561,19758.8,3126.929086,826.395473
+C0202,"Heron Inn, Swansea",Pubs & Bars,Scotland & Wales,REP-08,Soft Drinks & Mixers,0.925926,12837.69,2825.726411,826.386334
+C0074,"Heron Alehouse, Liverpool",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,27674.96,4700.185747,824.027127
+C0185,"Brook Park Hotel, York",Hotels,North East & Yorkshire,REP-07,Frozen Foods,0.785714,23665.19,3338.577647,814.837989
+C0035,"Saffron Alehouse, Coventry",Pubs & Bars,Midlands,REP-04,Ambient & Dry Goods,0.787037,26734.93,3832.27297,812.689079
+C0234,"Larch Arms, Exeter",Pubs & Bars,South West,REP-10,Frozen Foods,0.712963,18831.12,3128.124848,804.390718
+C0106,"Quill Tavern, Maidstone",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,26830.2,4556.71566,798.874239
+C0347,"Saffron Kitchen, Reading",Restaurants,London & South East,REP-02,"Beers, Wines & Spirits",0.776978,19910.07,4734.221428,792.516205
+C0162,"Oakfield Kitchen, Bolton",Restaurants,North West,REP-06,Soft Drinks & Mixers,0.841727,23432.9,2626.269093,776.777891
+C0183,"Sorrel Food Hall, Reading",Retail Stores,London & South East,REP-01,Frozen Foods,0.698925,18688.23,2935.979428,769.495124
+C0149,"Nettle Mini Market, Brighton",Retail Stores,London & South East,REP-02,Frozen Foods,0.698925,18427.06,2894.948804,758.741348
+C0258,"Umber Court Hotel, Nottingham",Hotels,Midlands,REP-04,Catering Supplies,0.642857,25851.82,1978.234269,749.55503
+C0405,"Clover House Hotel, Reading",Hotels,London & South East,REP-01,Catering Supplies,0.642857,25541.18,1954.46346,740.548246
+C0255,"Kestrel Kitchen, Brighton",Restaurants,London & South East,REP-02,Chilled & Dairy,0.920863,21968.07,5787.317487,724.714046
+C0166,"Linden Taproom, Maidstone",Pubs & Bars,London & South East,REP-01,Ambient & Dry Goods,0.787037,23711.36,3398.864482,720.778521
+C0027,"Gorse Taproom, Liverpool",Pubs & Bars,North West,REP-05,Ambient & Dry Goods,0.787037,23671.46,3393.145084,719.56564
+C0281,"Sorrel Food Hall, Leeds",Retail Stores,North East & Yorkshire,REP-07,Frozen Foods,0.698925,17467.58,2744.211493,719.234387
+C0262,"Umber House Hotel, Cardiff",Hotels,Scotland & Wales,REP-08,Fresh Meat & Poultry,0.910714,19726.1,4154.661978,712.959612
+C0419,"Kestrel Alehouse, Reading",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,41221.82,5649.38675,707.154155
+C0166,"Linden Taproom, Maidstone",Pubs & Bars,London & South East,REP-01,Fresh Meat & Poultry,0.611111,23711.36,4027.026464,706.010193
+C0190,"Gorse Grill, Manchester",Restaurants,North West,REP-06,Soft Drinks & Mixers,0.841727,21112.8,2366.241229,699.868828
+C0173,"Willow Kitchen, Bath",Restaurants,South West,REP-10,Soft Drinks & Mixers,0.841727,21105.11,2365.379364,699.613912
+C0230,"Umber Inn, Manchester",Pubs & Bars,North West,REP-06,Soft Drinks & Mixers,0.925926,10868.15,2392.207515,699.603327
+C0119,"Umber Bistro, Reading",Restaurants,London & South East,REP-02,Chilled & Dairy,0.920863,21104.13,5559.719202,696.21316
+C0054,"Hazel House Hotel, Swansea",Hotels,Scotland & Wales,REP-08,Frozen Foods,0.785714,19893.94,2806.546805,684.986601
+C0209,"Heron Tavern, Plymouth",Pubs & Bars,South West,REP-10,Fresh Meat & Poultry,0.611111,22596.63,3837.705936,672.818898
+C0270,"Tansy Alehouse, Hull",Pubs & Bars,North East & Yorkshire,REP-07,Ambient & Dry Goods,0.787037,21994.18,3152.718242,668.57964
+C0208,"Wren Grill, Maidstone",Restaurants,London & South East,REP-01,Ambient & Dry Goods,0.964029,11264.48,3040.409175,668.444286
+C0098,"Hazel Kitchen, Coventry",Restaurants,Midlands,REP-03,Soft Drinks & Mixers,0.841727,19858.3,2225.641706,658.283371
+C0327,"Kestrel Table, Exeter",Restaurants,South West,REP-09,Fresh Meat & Poultry,0.884892,12201.74,3668.560875,657.727992
+C0224,"Thistle Inn, Newcastle",Pubs & Bars,North East & Yorkshire,REP-07,Frozen Foods,0.712963,15383.0,2555.341612,657.100715
+C0006,"Willow Taproom, Nottingham",Pubs & Bars,Midlands,REP-03,Ambient & Dry Goods,0.787037,21587.96,3094.489328,656.231354
+C0270,"Tansy Alehouse, Hull",Pubs & Bars,North East & Yorkshire,REP-07,Fresh Meat & Poultry,0.611111,21994.18,3735.388646,654.880836
+C0019,"Linden House Hotel, Exeter",Hotels,South West,REP-10,Frozen Foods,0.785714,18713.67,2640.039668,644.347636
+C0033,"Oakfield Brasserie, Edinburgh",Restaurants,Scotland & Wales,REP-08,Fresh Meat & Poultry,0.884892,11942.18,3590.521869,643.736555
+C0068,"Cedar Alehouse, Exeter",Pubs & Bars,South West,REP-10,Chilled & Dairy,0.666667,37433.45,5130.196494,642.165235
+C0418,"Tansy Kitchen, Derby",Restaurants,Midlands,REP-04,Soft Drinks & Mixers,0.841727,19317.22,2164.999545,640.347094
+C0415,"Quill Inn, Guildford",Pubs & Bars,London & South East,REP-02,Ambient & Dry Goods,0.787037,20842.86,2987.684239,633.581786
+C0262,"Umber House Hotel, Cardiff",Hotels,Scotland & Wales,REP-08,Soft Drinks & Mixers,0.875,19726.1,2146.997223,631.364887
+C0301,"Hazel Mini Market, Leicester",Retail Stores,Midlands,REP-04,Frozen Foods,0.698925,15214.18,2390.195299,626.449767
+C0158,"Meadow Court Hotel, Guildford",Hotels,London & South East,REP-01,Catering Supplies,0.642857,21538.8,1648.193136,624.5021
+C0420,"Dovecote Stores, Liverpool",Retail Stores,North West,REP-06,"Beers, Wines & Spirits",0.903226,11779.11,3813.626796,623.749508
+C0216,"Ivy Convenience, Newcastle",Retail Stores,North East & Yorkshire,REP-07,Chilled & Dairy,0.870968,20824.79,4752.284816,621.268699
+C0116,"Bramble Mini Market, Derby",Retail Stores,Midlands,REP-04,Chilled & Dairy,0.870968,20730.28,4730.717327,618.449169
+C0210,"Sorrel Stores, Bristol",Retail Stores,South West,REP-10,"Beers, Wines & Spirits",0.903226,11388.32,3687.103891,603.055663
+C0134,"Sorrel Alehouse, Cardiff",Pubs & Bars,Scotland & Wales,REP-08,Frozen Foods,0.712963,14038.28,2331.963924,599.659613
+C0240,"Meadow Arms, Preston",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,20093.56,3412.596236,598.289519
+C0400,"Tansy Lodge, Maidstone",Hotels,London & South East,REP-02,Catering Supplies,0.642857,20557.44,1573.097457,596.048269
+C0332,"Oakfield Arms, Croydon",Pubs & Bars,London & South East,REP-01,Soft Drinks & Mixers,0.925926,9062.66,1994.797952,583.380528
+C0407,"Clover Food Hall, Swansea",Retail Stores,Scotland & Wales,REP-08,Chilled & Dairy,0.870968,19382.29,4423.101624,578.234406
+C0322,"Clover Lodge, Bristol",Hotels,South West,REP-09,Soft Drinks & Mixers,0.875,17981.54,1957.118561,575.527498
+C0259,"Juniper Bistro, Leicester",Restaurants,Midlands,REP-03,Frozen Foods,0.798561,13472.44,2132.081123,563.473664
+C0360,"Kestrel Grill, Plymouth",Restaurants,South West,REP-10,Soft Drinks & Mixers,0.841727,16944.69,1899.09553,561.700027
+C0367,"Meadow Bistro, Leicester",Restaurants,Midlands,REP-04,Ambient & Dry Goods,0.964029,9405.33,2538.60379,558.120668
+C0353,"Vetch Bistro, Leicester",Restaurants,Midlands,REP-04,Fresh Meat & Poultry,0.884892,10343.35,3109.819511,557.552515
+C0305,"Willow Dining Room, Brighton",Restaurants,London & South East,REP-01,Soft Drinks & Mixers,0.841727,16655.2,1866.650606,552.103715
+C0413,"Willow Lodge, Reading",Hotels,London & South East,REP-01,Catering Supplies,0.642857,19027.14,1455.995763,551.678315
+C0202,"Heron Inn, Swansea",Pubs & Bars,Scotland & Wales,REP-08,Frozen Foods,0.712963,12837.69,2132.52834,548.375172
+C0184,"Millrace Tavern, Bolton",Pubs & Bars,North West,REP-05,Frozen Foods,0.712963,12833.38,2131.812386,548.191066
+C0019,"Linden House Hotel, Exeter",Hotels,South West,REP-10,Catering Supplies,0.642857,18713.67,1432.008396,542.589477
+C0135,"Rowan Arms, Liverpool",Pubs & Bars,North West,REP-05,Chilled & Dairy,0.666667,31628.42,4334.6261,542.580814
+C0262,"Umber House Hotel, Cardiff",Hotels,Scotland & Wales,REP-08,Chilled & Dairy,0.928571,19726.1,4498.68503,539.329308
+C0102,"Larch Inn, Coventry",Pubs & Bars,Midlands,REP-03,Frozen Foods,0.712963,12551.59,2085.00294,536.154116
+C0421,"Foxglove Tavern, Birmingham",Pubs & Bars,Midlands,REP-04,Chilled & Dairy,0.666667,31118.17,4264.697126,533.827551
+C0345,"Elder Grill, Brighton",Restaurants,London & South East,REP-02,Frozen Foods,0.798561,12567.99,1988.947379,525.64579
+C0252,"Birch Bistro, Watford",Restaurants,London & South East,REP-02,"Beers, Wines & Spirits",0.776978,13136.7,3123.647814,522.903618
+C0322,"Clover Lodge, Bristol",Hotels,South West,REP-09,Catering Supplies,0.642857,17981.54,1375.984308,521.361891
+C0059,"Amber Convenience, Hull",Retail Stores,North East & Yorkshire,REP-07,Chilled & Dairy,0.870968,17454.92,3983.269521,520.734924
+C0288,"Barley Alehouse, Guildford",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,17247.62,2929.255099,513.551122
+C0438,"Ivy Dining Room, Plymouth",Restaurants,South West,REP-09,Fresh Meat & Poultry,0.884892,9484.72,2851.66482,511.268543
+C0327,"Kestrel Table, Exeter",Restaurants,South West,REP-09,Frozen Foods,0.798561,12201.74,1930.986482,510.327687
+C0428,"Kestrel Alehouse, Preston",Pubs & Bars,North West,REP-05,Frozen Foods,0.712963,11925.56,1981.010187,509.412598
+C0284,"Millrace Taproom, Liverpool",Pubs & Bars,North West,REP-06,Ambient & Dry Goods,0.787037,16716.57,2396.208232,508.150718
+C0122,"Sorrel Arms, Coventry",Pubs & Bars,Midlands,REP-04,Chilled & Dairy,0.666667,29618.56,4059.177892,508.101966
+C0022,"Saffron Mini Market, Sheffield",Retail Stores,North East & Yorkshire,REP-07,Frozen Foods,0.698925,12286.25,1930.208332,505.891113
+C0041,"Brook Pantry, Edinburgh",Retail Stores,Scotland & Wales,REP-08,Frozen Foods,0.698925,12281.97,1929.53593,505.714882
+C0033,"Oakfield Brasserie, Edinburgh",Restaurants,Scotland & Wales,REP-08,Frozen Foods,0.798561,11942.18,1889.909812,499.471805
+C0425,"Heron Brasserie, Exeter",Restaurants,South West,REP-10,Frozen Foods,0.798561,11777.8,1863.895853,492.596747
+C0383,"Nettle Brasserie, Croydon",Restaurants,London & South East,REP-01,Fresh Meat & Poultry,0.884892,9003.29,2706.918639,485.317328
+C0420,"Dovecote Stores, Liverpool",Retail Stores,North West,REP-06,Frozen Foods,0.698925,11779.11,1850.53505,485.009426
+C0250,"Wren Kitchen, Brighton",Restaurants,London & South East,REP-02,"Beers, Wines & Spirits",0.776978,12092.49,2875.355299,481.339055
+C0425,"Heron Brasserie, Exeter",Restaurants,South West,REP-10,"Beers, Wines & Spirits",0.776978,11777.8,2800.528232,468.812885
+C0110,"Oakfield Arms, Watford",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,15548.2,2640.633556,462.950572
+C0156,"Juniper Arms, Bristol",Pubs & Bars,South West,REP-10,Chilled & Dairy,0.666667,26872.03,3682.770198,460.985655
+C0277,"Juniper Table, Derby",Restaurants,Midlands,REP-03,Ambient & Dry Goods,0.964029,7716.76,2082.839856,457.919418
+C0261,"Amber Stores, Preston",Retail Stores,North West,REP-05,Frozen Foods,0.698925,11097.2,1743.404855,456.931517
+C0044,"Amber Grill, Bristol",Restaurants,South West,REP-09,Frozen Foods,0.798561,10820.09,1712.333448,452.541318
+C0208,"Wren Grill, Maidstone",Restaurants,London & South East,REP-01,"Beers, Wines & Spirits",0.776978,11264.48,2678.470874,448.380289
+C0340,"Oakfield Grill, Taunton",Restaurants,South West,REP-10,Soft Drinks & Mixers,0.841727,13314.21,1492.205328,441.353139
+C0254,"Ashdown Bistro, Chester",Restaurants,North West,REP-06,Soft Drinks & Mixers,0.841727,13107.66,1469.056,434.506207
+C0159,"Vetch Table, Maidstone",Restaurants,London & South East,REP-01,Frozen Foods,0.798561,10266.0,1624.64593,429.366962
+C0132,"Clover Court Hotel, Manchester",Hotels,North West,REP-05,Soft Drinks & Mixers,0.875,13389.14,1457.279766,428.540506
+C0134,"Sorrel Alehouse, Cardiff",Pubs & Bars,Scotland & Wales,REP-08,Ambient & Dry Goods,0.787037,14038.28,2012.293318,426.735991
+C0115,"Linden Arms, Bolton",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,14200.46,2411.739699,422.821361
+C0245,"Fennel Tavern, Croydon",Pubs & Bars,London & South East,REP-01,Ambient & Dry Goods,0.787037,13595.48,1948.820906,413.275745
+C0266,"Elder Brasserie, Sheffield",Restaurants,North East & Yorkshire,REP-07,Soft Drinks & Mixers,0.841727,12331.86,1382.107327,408.78919
+C0308,"Amber Brasserie, Croydon",Restaurants,London & South East,REP-01,Soft Drinks & Mixers,0.841727,12231.46,1370.854882,405.461027
+C0327,"Kestrel Table, Exeter",Restaurants,South West,REP-09,Soft Drinks & Mixers,0.841727,12201.74,1367.523979,404.475838
+C0426,"Fallow Taproom, Bath",Pubs & Bars,South West,REP-09,Chilled & Dairy,0.666667,23352.28,3200.393898,400.60487
+C0136,"Tansy Arms, Coventry",Pubs & Bars,Midlands,REP-03,Fresh Meat & Poultry,0.611111,13441.7,2282.87545,400.22914
+C0243,"Marlow Brasserie, Preston",Restaurants,North West,REP-06,"Beers, Wines & Spirits",0.776978,9979.57,2372.944653,397.234713
+C0312,"Willow Taproom, Watford",Pubs & Bars,London & South East,REP-02,Frozen Foods,0.712963,9267.41,1539.452539,395.866979
+C0033,"Oakfield Brasserie, Edinburgh",Restaurants,Scotland & Wales,REP-08,Chilled & Dairy,0.920863,11942.18,3146.074605,393.965678
+C0425,"Heron Brasserie, Exeter",Restaurants,South West,REP-10,Soft Drinks & Mixers,0.841727,11777.8,1320.010418,390.422639
+C0399,"Linden Grill, Exeter",Restaurants,South West,REP-10,Frozen Foods,0.798561,9324.98,1475.7248,390.009578
+C0332,"Oakfield Arms, Croydon",Pubs & Bars,London & South East,REP-01,Frozen Foods,0.712963,9062.66,1505.440565,387.120871
+C0218,"Brook Park Hotel, Guildford",Hotels,London & South East,REP-02,Frozen Foods,0.785714,11104.2,1566.530161,382.338954
+C0202,"Heron Inn, Swansea",Pubs & Bars,Scotland & Wales,REP-08,Fresh Meat & Poultry,0.611111,12837.69,2180.293217,382.244629
+C0102,"Larch Inn, Coventry",Pubs & Bars,Midlands,REP-03,Ambient & Dry Goods,0.787037,12551.59,1799.186274,381.543551
+C0146,"Willow Tavern, Guildford",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,12654.58,2149.194671,376.792494
+C0249,"Millrace Inn, Derby",Pubs & Bars,Midlands,REP-04,Ambient & Dry Goods,0.787037,12296.87,1762.67387,373.800566
+C0102,"Larch Inn, Coventry",Pubs & Bars,Midlands,REP-03,Fresh Meat & Poultry,0.611111,12551.59,2131.703331,373.725947
+C0249,"Millrace Inn, Derby",Pubs & Bars,Midlands,REP-04,Fresh Meat & Poultry,0.611111,12296.87,2088.442878,366.141612
+C0434,"Elder Grill, Bath",Restaurants,South West,REP-10,"Beers, Wines & Spirits",0.776978,9158.8,2177.781757,364.564134
+C0220,"Ember Table, Sheffield",Restaurants,North East & Yorkshire,REP-07,Ambient & Dry Goods,0.964029,6075.78,1639.920996,360.542202
+C0411,"Vetch Pantry, Coventry",Retail Stores,Midlands,REP-04,Frozen Foods,0.698925,8705.64,1367.683293,358.458106
+C0415,"Quill Inn, Guildford",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,20842.86,2856.481764,357.556145
+C0408,"Sorrel Tavern, Bolton",Pubs & Bars,North West,REP-05,Ambient & Dry Goods,0.787037,11710.91,1678.680432,355.988539
+C0428,"Kestrel Alehouse, Preston",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,11925.56,2025.381324,355.085787
+C0395,"Meadow Brasserie, Croydon",Restaurants,London & South East,REP-02,"Beers, Wines & Spirits",0.776978,8783.83,2088.621296,349.638531
+C0433,"Fallow Bistro, Brighton",Restaurants,London & South East,REP-01,Frozen Foods,0.798561,8336.85,1319.348278,348.681858
+C0007,"Tansy Grill, Leicester",Restaurants,Midlands,REP-04,Fresh Meat & Poultry,0.884892,6423.69,1931.339121,346.265428
+C0248,"Nettle House Hotel, Bath",Hotels,South West,REP-10,Catering Supplies,0.642857,11919.47,912.102282,345.596507
+C0240,"Meadow Arms, Preston",Pubs & Bars,North West,REP-05,Chilled & Dairy,0.666667,20093.56,2753.791357,344.702016
+C0320,"Vetch Dining Room, Croydon",Restaurants,London & South East,REP-02,"Beers, Wines & Spirits",0.776978,8518.52,2025.535818,339.077921
+C0431,"Meadow Inn, Derby",Pubs & Bars,Midlands,REP-03,Frozen Foods,0.712963,7935.22,1318.156268,338.961109
+C0334,"Wren House Hotel, Coventry",Hotels,Midlands,REP-03,Fresh Meat & Poultry,0.910714,9204.79,1938.68991,332.688342
+C0230,"Umber Inn, Manchester",Pubs & Bars,North West,REP-06,Fresh Meat & Poultry,0.611111,10868.15,1845.795756,323.601206
+C0234,"Larch Arms, Exeter",Pubs & Bars,South West,REP-10,Chilled & Dairy,0.666667,18831.12,2580.775905,323.045047
+C0218,"Brook Park Hotel, Guildford",Hotels,London & South East,REP-02,Catering Supplies,0.642857,11104.2,849.71615,321.958337
+C0334,"Wren House Hotel, Coventry",Hotels,Midlands,REP-03,Frozen Foods,0.785714,9204.79,1298.570015,316.938616
+C0048,"Foxglove Arms, Brighton",Pubs & Bars,London & South East,REP-02,Frozen Foods,0.712963,7409.21,1230.778302,316.492049
+C0434,"Elder Grill, Bath",Restaurants,South West,REP-10,Soft Drinks & Mixers,0.841727,9158.8,1026.482995,303.605331
+C0313,"Rowan Convenience, Newcastle",Retail Stores,North East & Yorkshire,REP-07,"Beers, Wines & Spirits",0.903226,5630.86,1823.057818,298.175851
+C0288,"Barley Alehouse, Guildford",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,17247.62,2363.759676,295.880341
+C0298,"Brook Pantry, Liverpool",Retail Stores,North West,REP-05,Frozen Foods,0.698925,7167.14,1125.980128,295.109771
+C0194,"Umber Brasserie, Glasgow",Restaurants,Scotland & Wales,REP-08,Fresh Meat & Poultry,0.884892,5413.34,1627.568472,291.803075
+C0133,"Orchard Inn, Preston",Pubs & Bars,North West,REP-05,Frozen Foods,0.712963,6823.47,1133.478309,291.47156
+C0018,"Ember Alehouse, Birmingham",Pubs & Bars,Midlands,REP-04,Fresh Meat & Poultry,0.611111,9521.11,1617.020784,283.492837
+C0217,"Thistle Mini Market, Glasgow",Retail Stores,Scotland & Wales,REP-08,"Beers, Wines & Spirits",0.903226,5311.08,1719.525244,281.242261
+C0300,"Saffron Bistro, Edinburgh",Restaurants,Scotland & Wales,REP-08,"Beers, Wines & Spirits",0.776978,7054.61,1677.446932,280.807287
+C0312,"Willow Taproom, Watford",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,9267.41,1573.933563,275.938872
+C0332,"Oakfield Arms, Croydon",Pubs & Bars,London & South East,REP-01,Fresh Meat & Poultry,0.611111,9062.66,1539.159781,269.842402
+C0417,"Ember Park Hotel, Leicester",Hotels,Midlands,REP-03,Soft Drinks & Mixers,0.875,8373.77,911.404734,268.015693
+C0076,"Ashdown Tavern, Croydon",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,15460.86,2118.886978,265.22874
+C0397,"Umber Grill, Glasgow",Restaurants,Scotland & Wales,REP-08,Chilled & Dairy,0.920863,7971.34,2099.987636,262.969941
+C0379,"Saffron Taproom, Bath",Pubs & Bars,South West,REP-09,Ambient & Dry Goods,0.787037,8535.44,1223.498098,259.460521
+C0368,"Clover Brasserie, Manchester",Restaurants,North West,REP-06,Frozen Foods,0.798561,6157.38,974.436232,257.527328
+C0086,"Meadow Pantry, Bristol",Retail Stores,South West,REP-10,Chilled & Dairy,0.870968,8617.38,1966.514146,257.083431
+C0124,"Clover Inn, York",Pubs & Bars,North East & Yorkshire,REP-07,Ambient & Dry Goods,0.787037,8374.21,1200.386858,254.559448
+C0311,"Saffron Bistro, Exeter",Restaurants,South West,REP-09,Frozen Foods,0.798561,5833.54,923.186929,243.982987
+C0356,"Rowan Tavern, Derby",Pubs & Bars,Midlands,REP-03,Frozen Foods,0.712963,5692.61,945.6259,243.165709
+C0155,"Ember Taproom, Coventry",Pubs & Bars,Midlands,REP-04,Chilled & Dairy,0.666667,14061.85,1927.154819,241.228933
+C0245,"Fennel Tavern, Croydon",Pubs & Bars,London & South East,REP-01,Chilled & Dairy,0.666667,13595.48,1863.239531,233.228426
+C0311,"Saffron Bistro, Exeter",Restaurants,South West,REP-09,"Beers, Wines & Spirits",0.776978,5833.54,1387.100601,232.202849
+C0168,"Willow Lodge, Croydon",Hotels,London & South East,REP-02,Catering Supplies,0.642857,7988.13,611.268085,231.610116
+C0136,"Tansy Arms, Coventry",Pubs & Bars,Midlands,REP-03,Chilled & Dairy,0.666667,13441.7,1842.16422,230.590353
+C0263,"Ashdown Inn, Maidstone",Pubs & Bars,London & South East,REP-01,Frozen Foods,0.712963,5312.65,882.508978,226.935326
+C0194,"Umber Brasserie, Glasgow",Restaurants,Scotland & Wales,REP-08,Frozen Foods,0.798561,5413.34,856.688174,226.40847
+C0375,"Marlow Court Hotel, Edinburgh",Hotels,Scotland & Wales,REP-08,Chilled & Dairy,0.928571,8084.95,1843.833476,221.049802
+C0184,"Millrace Tavern, Bolton",Pubs & Bars,North West,REP-05,Chilled & Dairy,0.666667,12833.38,1758.794903,220.154714
+C0038,"Ashdown House Hotel, Leeds",Hotels,North East & Yorkshire,REP-07,Frozen Foods,0.785714,6384.58,900.707582,219.833364
+C0146,"Willow Tavern, Guildford",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,12654.58,1734.29064,217.087427
+C0194,"Umber Brasserie, Glasgow",Restaurants,Scotland & Wales,REP-08,"Beers, Wines & Spirits",0.776978,5413.34,1287.18534,215.476875
+C0015,"Linden Table, Hull",Restaurants,North East & Yorkshire,REP-07,"Beers, Wines & Spirits",0.776978,5411.04,1286.638446,215.385324
+C0102,"Larch Inn, Coventry",Pubs & Bars,Midlands,REP-03,Chilled & Dairy,0.666667,12551.59,1720.176019,215.320649
+C0016,"Dovecote Arms, Hull",Pubs & Bars,North East & Yorkshire,REP-07,Fresh Meat & Poultry,0.611111,6458.31,1096.849159,192.297392
+C0034,"Juniper Taproom, Croydon",Pubs & Bars,London & South East,REP-02,Soft Drinks & Mixers,0.925926,2984.23,656.864088,192.100517
+C0025,"Marlow Brasserie, Glasgow",Restaurants,Scotland & Wales,REP-08,"Beers, Wines & Spirits",0.776978,4725.16,1123.549728,188.084013
+C0230,"Umber Inn, Manchester",Pubs & Bars,North West,REP-06,Chilled & Dairy,0.666667,10868.15,1489.463168,186.441487
+C0060,"Meadow Park Hotel, Hull",Hotels,North East & Yorkshire,REP-07,Frozen Foods,0.785714,5367.1,757.16612,184.799571
+C0276,"Rowan Taproom, Watford",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,6132.13,1041.452274,182.585321
+C0352,"Elder Inn, Maidstone",Pubs & Bars,London & South East,REP-01,Frozen Foods,0.712963,4073.25,676.626485,173.993076
+C0356,"Rowan Tavern, Derby",Pubs & Bars,Midlands,REP-03,Ambient & Dry Goods,0.787037,5692.61,815.997477,173.044103
+C0290,"Fennel Table, Exeter",Restaurants,South West,REP-09,Frozen Foods,0.798561,4099.21,648.720518,171.446069
+C0071,"Foxglove Lodge, Exeter",Hotels,South West,REP-10,Frozen Foods,0.785714,4948.45,698.104877,170.384647
+C0356,"Rowan Tavern, Derby",Pubs & Bars,Midlands,REP-03,Fresh Meat & Poultry,0.611111,5692.61,966.806253,169.498531
+C0268,"Birch Park Hotel, Taunton",Hotels,South West,REP-09,Frozen Foods,0.785714,4778.38,674.112173,164.52881
+C0361,"Saffron Arms, Cardiff",Pubs & Bars,Scotland & Wales,REP-08,Chilled & Dairy,0.666667,9567.98,1311.276878,164.137266
+C0260,"Amber Inn, Maidstone",Pubs & Bars,London & South East,REP-02,Fresh Meat & Poultry,0.611111,5504.88,934.923068,163.908835
+C0217,"Thistle Mini Market, Glasgow",Retail Stores,Scotland & Wales,REP-08,Chilled & Dairy,0.870968,5311.08,1212.005732,158.446148
+C0071,"Foxglove Lodge, Exeter",Hotels,South West,REP-10,Soft Drinks & Mixers,0.875,4948.45,538.59143,158.382933
+C0263,"Ashdown Inn, Maidstone",Pubs & Bars,London & South East,REP-01,Fresh Meat & Poultry,0.611111,5312.65,902.275624,158.185151
+C0092,"Pebble Court Hotel, Plymouth",Hotels,South West,REP-10,"Beers, Wines & Spirits",0.946429,3228.81,926.084125,151.723806
+C0292,"Thistle Arms, Maidstone",Pubs & Bars,London & South East,REP-01,Chilled & Dairy,0.666667,8805.24,1206.744539,151.052575
+C0062,"Rowan Bistro, Croydon",Restaurants,London & South East,REP-01,"Beers, Wines & Spirits",0.776978,3735.15,888.144902,148.676871
+C0198,"Ember House Hotel, York",Hotels,North East & Yorkshire,REP-07,Frozen Foods,0.785714,4228.72,596.568634,145.602959
+C0042,"Copper Court Hotel, Exeter",Hotels,South West,REP-10,Catering Supplies,0.642857,4984.07,381.391255,144.509545
+C0150,"Ember Arms, Newcastle",Pubs & Bars,North East & Yorkshire,REP-07,Frozen Foods,0.712963,3378.24,561.175144,144.305007
+C0124,"Clover Inn, York",Pubs & Bars,North East & Yorkshire,REP-07,Chilled & Dairy,0.666667,8374.21,1147.672544,143.65832
+C0071,"Foxglove Lodge, Exeter",Hotels,South West,REP-10,Catering Supplies,0.642857,4948.45,378.66554,143.476768
+C0032,"Brook Stores, York",Retail Stores,North East & Yorkshire,REP-07,Ambient & Dry Goods,0.978495,1887.43,625.80144,135.01087
+C0043,"Amber Brasserie, Watford",Restaurants,London & South East,REP-02,"Beers, Wines & Spirits",0.776978,3385.4,804.981259,134.755145
+C0442,"Ashdown Alehouse, Exeter",Pubs & Bars,South West,REP-10,Frozen Foods,0.712963,3055.97,507.641377,130.538911
+C0034,"Juniper Taproom, Croydon",Pubs & Bars,London & South East,REP-02,Frozen Foods,0.712963,2984.23,495.724312,127.474463
+C0048,"Foxglove Arms, Brighton",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,7409.21,1015.420784,127.103889
+C0207,"Pebble Taproom, Bolton",Pubs & Bars,North West,REP-06,Frozen Foods,0.712963,2940.62,488.480053,125.611617
+C0023,"Clover Court Hotel, Edinburgh",Hotels,Scotland & Wales,REP-08,Catering Supplies,0.642857,4305.6,329.47334,124.837792
+C0198,"Ember House Hotel, York",Hotels,North East & Yorkshire,REP-07,Catering Supplies,0.642857,4228.72,323.590324,122.608712
+C0391,"Oakfield Food Hall, Coventry",Retail Stores,Midlands,REP-04,Chilled & Dairy,0.870968,4012.41,915.645013,119.702755
+C0430,"Quill Convenience, Bolton",Retail Stores,North West,REP-06,Frozen Foods,0.698925,2902.28,455.957272,119.502506
+C0064,"Clover Lodge, Nottingham",Hotels,Midlands,REP-03,Fresh Meat & Poultry,0.910714,3268.34,688.369618,118.127477
+C0276,"Rowan Taproom, Watford",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,6132.13,840.398943,105.195773
+C0150,"Ember Arms, Newcastle",Pubs & Bars,North East & Yorkshire,REP-07,Fresh Meat & Poultry,0.611111,3378.24,573.744479,100.58773
+C0356,"Rowan Tavern, Derby",Pubs & Bars,Midlands,REP-03,Chilled & Dairy,0.666667,5692.61,780.163406,97.655873
+C0260,"Amber Inn, Maidstone",Pubs & Bars,London & South East,REP-02,Chilled & Dairy,0.666667,5504.88,754.4353,94.435393
+C0092,"Pebble Court Hotel, Plymouth",Hotels,South West,REP-10,Catering Supplies,0.642857,3228.81,247.075161,93.617037
+C0263,"Ashdown Inn, Maidstone",Pubs & Bars,London & South East,REP-01,Chilled & Dairy,0.666667,5312.65,728.090475,91.137716
+C0442,"Ashdown Alehouse, Exeter",Pubs & Bars,South West,REP-10,Fresh Meat & Poultry,0.611111,3055.97,519.011649,90.99208
+C0207,"Pebble Taproom, Bolton",Pubs & Bars,North West,REP-06,Fresh Meat & Poultry,0.611111,2940.62,499.421145,87.557512
+C0053,"Thistle Food Hall, Edinburgh",Retail Stores,Scotland & Wales,REP-08,Chilled & Dairy,0.870968,2652.86,605.391281,79.143121
+C0152,"Meadow Pantry, Manchester",Retail Stores,North West,REP-06,Chilled & Dairy,0.870968,2636.54,601.667004,78.656245
+C0032,"Brook Stores, York",Retail Stores,North East & Yorkshire,REP-07,Frozen Foods,0.698925,1887.43,296.521161,77.715663
+C0422,"Ivy Mini Market, Birmingham",Retail Stores,Midlands,REP-03,Frozen Foods,0.698925,1809.78,284.322103,74.518394
+C0200,"Sorrel Dining Room, Plymouth",Restaurants,South West,REP-09,"Beers, Wines & Spirits",0.776978,1838.91,437.25648,73.197431
+C0372,"Foxglove Taproom, Liverpool",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,2202.69,374.094566,65.585508
+C0444,"Clover Tavern, Taunton",Pubs & Bars,South West,REP-10,Ambient & Dry Goods,0.787037,2057.05,294.864326,62.530258
+C0328,"Juniper Tavern, Bolton",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,2022.5,343.491939,60.220317
+C0442,"Ashdown Alehouse, Exeter",Pubs & Bars,South West,REP-10,Chilled & Dairy,0.666667,3055.97,418.815968,52.424708
+C0445,"Bramble Park Hotel, Plymouth",Hotels,South West,REP-10,"Beers, Wines & Spirits",0.946429,1110.97,318.647328,52.205177
+C0444,"Clover Tavern, Taunton",Pubs & Bars,South West,REP-10,Chilled & Dairy,0.666667,2057.05,281.915525,35.288385
+C0328,"Juniper Tavern, Bolton",Pubs & Bars,North West,REP-05,Chilled & Dairy,0.666667,2022.5,277.180501,34.695685
+C0440,"Quill House Hotel, Dundee",Hotels,Scotland & Wales,REP-08,Soft Drinks & Mixers,0.875,1044.05,113.634852,33.416464
+C0445,"Bramble Park Hotel, Plymouth",Hotels,South West,REP-10,Catering Supplies,0.642857,1110.97,85.013702,32.211781
+C0445,"Bramble Park Hotel, Plymouth",Hotels,South West,REP-10,Chilled & Dairy,0.928571,1110.97,253.36504,30.374919
+C0440,"Quill House Hotel, Dundee",Hotels,Scotland & Wales,REP-08,Catering Supplies,0.642857,1044.05,79.892847,30.271483
+C0443,"Sorrel Taproom, Chester",Pubs & Bars,North West,REP-05,Frozen Foods,0.712963,322.33,53.543734,13.768658
+C0443,"Sorrel Taproom, Chester",Pubs & Bars,North West,REP-05,Fresh Meat & Poultry,0.611111,322.33,54.743019,9.597436
+C0443,"Sorrel Taproom, Chester",Pubs & Bars,North West,REP-05,Chilled & Dairy,0.666667,322.33,44.174829,5.529523

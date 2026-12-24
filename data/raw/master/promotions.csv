@@ -1,0 +1,15 @@
+promo_code,promo_name,start_date,end_date,category,promo_discount_pct,mechanic,data_source
+P24-01,Spring Menu Refresh,2024-03-18,2024-04-14,Ambient & Dry Goods,0.07,Price off,SYNTHETIC
+P24-02,Summer Beer Festival,2024-06-10,2024-07-14,"Beers, Wines & Spirits",0.08,Volume rebate,SYNTHETIC
+P24-03,Back to Business Hygiene,2024-09-09,2024-10-06,Catering Supplies,0.1,Cross-sell,SYNTHETIC
+P24-04,Festive Drinks,2024-11-18,2024-12-22,"Beers, Wines & Spirits",0.08,Volume rebate,SYNTHETIC
+P25-01,New Year Staples,2025-01-13,2025-02-09,Ambient & Dry Goods,0.07,Price off,SYNTHETIC
+P25-02,BBQ Season,2025-06-30,2025-08-10,Fresh Meat & Poultry,0.06,Bundle,SYNTHETIC
+P25-03,Back to Business Hygiene,2025-09-08,2025-10-05,Catering Supplies,0.1,Cross-sell,SYNTHETIC
+P25-04,Festive Drinks,2025-11-17,2025-12-21,"Beers, Wines & Spirits",0.09,Volume rebate,SYNTHETIC
+P26-01,New Year Staples,2026-01-12,2026-02-08,Ambient & Dry Goods,0.07,Price off,SYNTHETIC
+P26-02,Easter Desserts,2026-03-16,2026-04-05,Frozen Foods,0.07,Bundle,SYNTHETIC
+P26-03,Summer Football Drinks,2026-06-08,2026-07-19,"Beers, Wines & Spirits",0.12,Volume rebate,SYNTHETIC
+P26-04,Mixers for Summer,2026-07-20,2026-08-16,Soft Drinks & Mixers,0.08,Multi-buy,SYNTHETIC
+P26-05,Back to Business Hygiene,2026-09-07,2026-10-04,Catering Supplies,0.1,Cross-sell,SYNTHETIC
+P26-06,Festive Drinks,2026-11-16,2026-12-20,"Beers, Wines & Spirits",0.1,Volume rebate,SYNTHETIC

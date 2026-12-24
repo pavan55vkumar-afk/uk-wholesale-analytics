@@ -1,0 +1,29 @@
+segment,category,buyers,penetration,revenue
+Hotels,Ambient & Dry Goods,56,1.0,281568.29
+Hotels,"Beers, Wines & Spirits",53,0.946429,345299.92
+Hotels,Catering Supplies,36,0.642857,78494.69
+Hotels,Chilled & Dairy,52,0.928571,282992.45
+Hotels,Fresh Meat & Poultry,51,0.910714,250904.46
+Hotels,Frozen Foods,44,0.785714,173973.25
+Hotels,Soft Drinks & Mixers,49,0.875,140618.32
+Pubs & Bars,Ambient & Dry Goods,85,0.787037,212984.58
+Pubs & Bars,"Beers, Wines & Spirits",103,0.953704,925497.73
+Pubs & Bars,Catering Supplies,47,0.435185,68989.54
+Pubs & Bars,Chilled & Dairy,72,0.666667,191085.0
+Pubs & Bars,Fresh Meat & Poultry,66,0.611111,211863.88
+Pubs & Bars,Frozen Foods,77,0.712963,246397.04
+Pubs & Bars,Soft Drinks & Mixers,100,0.925926,382559.35
+Restaurants,Ambient & Dry Goods,134,0.964029,632689.7
+Restaurants,"Beers, Wines & Spirits",108,0.776978,485219.22
+Restaurants,Catering Supplies,81,0.582734,130833.02
+Restaurants,Chilled & Dairy,128,0.920863,564274.16
+Restaurants,Fresh Meat & Poultry,123,0.884892,615859.62
+Restaurants,Frozen Foods,111,0.798561,328909.79
+Restaurants,Soft Drinks & Mixers,117,0.841727,258395.99
+Retail Stores,Ambient & Dry Goods,91,0.978495,512982.0
+Retail Stores,"Beers, Wines & Spirits",84,0.903226,463323.77
+Retail Stores,Catering Supplies,23,0.247312,12853.39
+Retail Stores,Chilled & Dairy,81,0.870968,358057.38
+Retail Stores,Fresh Meat & Poultry,44,0.473118,86976.0
+Retail Stores,Frozen Foods,65,0.698925,191207.53
+Retail Stores,Soft Drinks & Mixers,90,0.967742,454101.19

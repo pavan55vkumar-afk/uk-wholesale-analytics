@@ -1,13 +1,32 @@
-step,metric,count,notes,data_source
-1. Raw Ingestion,Total rows imported,32230,From 103 weekly CSV batches,SYNTHETIC_ETL_AUDIT
-2. Standardization,Casing/whitespace values normalised,126,Normalized region & customer_segment,SYNTHETIC_ETL_AUDIT
-3. Deduplication,Duplicate invoice lines removed,270,"Exact=259, invoice_line_id=11",SYNTHETIC_ETL_AUDIT
-4. Missing Values,Missing cells detected (pre-imputation),217,"region=58, sales_rep_id=37, unit_cost=51, discount_pct=71",SYNTHETIC_ETL_AUDIT
-4b. Imputation,Missing cells remaining post-fix,0,Backfilled from dim_customers & fact_price_history; null discount -> 0.0,SYNTHETIC_ETL_AUDIT
-5. Revenue Validation,Line revenue mismatches corrected,221,"Total raw over/understatement corrected: £6,543.21",SYNTHETIC_ETL_AUDIT
-6. Anomaly Detection,Credit notes / negative qty,48,quantity < 0,SYNTHETIC_ETL_AUDIT
-6. Anomaly Detection,Extreme discount (>25%),47,Unapproved discount override review,SYNTHETIC_ETL_AUDIT
-6. Anomaly Detection,Low/negative margin (<2%),1580,Positive qty sales below 2% GM,SYNTHETIC_ETL_AUDIT
-6. Anomaly Detection,Quantity IQR outliers,430,qty > Q3 + 3.5*IQR within category,SYNTHETIC_ETL_AUDIT
-6. Anomaly Detection,High-value spikes (>99.5th pct),160,"|line_revenue| > £1,377.13",SYNTHETIC_ETL_AUDIT
-7. Clean Output,Final validated invoice lines,31960,"Unique orders: 9,132",SYNTHETIC_ETL_AUDIT
+step,check,rows
+Import,Weekly files read,155
+Import,Rows imported,214797
+Standardise,Region spellings standardised,900
+De-duplicate,Rows repeated in the same file,1300
+De-duplicate,Rows repeated in a later file,516
+De-duplicate,Rows replaced by a corrected version,60
+Missing values,Blank order_date,120
+Missing values,Blank customer_id,120
+Missing values,Blank region,520
+Missing values,Blank sales_rep_id,380
+Missing values,Blank quantity,174
+Missing values,Blank unit_cost,540
+Missing values,Blank discount_pct,460
+Missing values,Blank line_revenue,194
+Repair,customer_id: other lines on the same order,120
+Repair,discount_pct: solved from invoiced revenue,460
+Repair,line_revenue: quantity x price x (1 - discount),180
+Repair,order_date: other lines on the same order,120
+Repair,quantity: solved from invoiced revenue,160
+Repair,region: customer master,520
+Repair,sales_rep_id: customer master,380
+Repair,unit_cost: price master on the order date,540
+Quarantine,SKU not in product master,18
+Quarantine,quantity or value cannot be recovered,14
+Validate,Revenue calculations corrected,420
+Flag for review,Discount above authority,1700
+Flag for review,Quantity far above this customer's normal,86
+Flag for review,Price does not match price list,45
+Flag for review,Cost does not match supplier cost,35
+Flag for review,Large credit note,28
+Output,Clean invoice lines,212889

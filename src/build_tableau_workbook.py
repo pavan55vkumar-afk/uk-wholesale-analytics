@@ -75,7 +75,7 @@ def _csv_connection(ds_id: str, csv_dir: str, filename: str, table_alias: str, c
       <aliases enabled='yes' />
 {chr(10).join(col_defs)}
 __CALC_PLACEHOLDER__
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>"""
 
 
@@ -445,28 +445,53 @@ def build_twb() -> str:
         dashboard_block("5. Sales Forecast", ["Weekly Sales Forecast"]),
     ])
 
-    windows_xml = "\n".join(
-        [
-            f"""    <window class='worksheet' name={quoteattr(w)} />"""
-            for w in [
-                "Monthly Revenue Trend", "Regional Revenue", "Category Revenue & GM",
-                "Segment Performance", "Customer Profit Scatter", "Customer Margin by Segment",
-                "Pipeline by Stage", "Sales Rep Pipeline", "Pricing Recommendations",
-                "SKU Margin Erosion", "Weekly Sales Forecast",
-            ]
-        ]
-        + [
-            f"""    <window class='dashboard' maximized='true' name={quoteattr(d)} />""" if i == 0 else
-            f"""    <window class='dashboard' name={quoteattr(d)} />"""
-            for i, d in enumerate([
-                "1. Executive Sales Performance",
-                "2. Customer Profitability",
-                "3. Sales Pipeline",
-                "4. Pricing & Margin Analysis",
-                "5. Sales Forecast",
-            ])
-        ]
-    )
+    ws_names = [
+        "Monthly Revenue Trend", "Regional Revenue", "Category Revenue & GM",
+        "Segment Performance", "Customer Profit Scatter", "Customer Margin by Segment",
+        "Pipeline by Stage", "Sales Rep Pipeline", "Pricing Recommendations",
+        "SKU Margin Erosion", "Weekly Sales Forecast",
+    ]
+    dash_names = [
+        "1. Executive Sales Performance",
+        "2. Customer Profitability",
+        "3. Sales Pipeline",
+        "4. Pricing & Margin Analysis",
+        "5. Sales Forecast",
+    ]
+    ws_windows = [
+        f"""    <window class='worksheet' name={quoteattr(w)}>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>"""
+        for w in ws_names
+    ]
+    dash_windows = [
+        f"""    <window class='dashboard' {'maximized=\'true\' ' if i == 0 else ''}name={quoteattr(d)}>
+      <viewpoints />
+      <active id='-1' />
+      <device-preview />
+    </window>"""
+        for i, d in enumerate(dash_names)
+    ]
+    windows_xml = "\n".join(ws_windows + dash_windows)
 
     xml = f"""<?xml version='1.0' encoding='utf-8' ?>
 <workbook original-version='18.1' source-build='2025.2.4 (20252.25.0000.0000)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>

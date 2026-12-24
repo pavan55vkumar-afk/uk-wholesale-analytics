@@ -356,7 +356,7 @@
       <column caption='Avg Discount %' datatype='real' default-format='p0.0%' name='[Calculation_AvgDisc]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='AVG([discount_pct])' />
       </column>
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption="fact_pipeline (Synthetic)" inline='true' name="federated.5e1399675da859c78a1d54b136" version='18.1'>
       <connection class='federated'>
@@ -519,7 +519,7 @@
       <column caption='Win Conversion Rate' datatype='real' default-format='p0.0%' name='[Calculation_WinRate]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='SUM(IIF([status]=&quot;Closed Won&quot;,1,0)) / SUM(IIF([status]=&quot;Closed Won&quot; OR [status]=&quot;Closed Lost&quot;,1,0))' />
       </column>
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption="fact_pricing_recs (Synthetic)" inline='true' name="federated.ff656b9346c4577a8edde0631f" version='18.1'>
       <connection class='federated'>
@@ -668,7 +668,7 @@
       <column datatype="string" name="[recommendation]" role="dimension" type="nominal" />
       <column datatype="real" name="[est_annual_gp_uplift_gbp]" role="measure" type="quantitative" />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption="fact_forecast (Synthetic)" inline='true' name="federated.6182422544815e8d952c0ea8c5" version='18.1'>
       <connection class='federated'>
@@ -771,7 +771,7 @@
       <column caption='Revenue (Actual + Forecast)' datatype='real' default-format='c&quot;£&quot;#,##0' name='[Calculation_RevAF]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='ZN([actual_revenue_gbp]) + ZN([forecast_revenue_gbp])' />
       </column>
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
   </datasources>
   <worksheets>
@@ -1273,21 +1273,272 @@
     </dashboard>
   </dashboards>
   <windows source-height='30'>
-    <window class='worksheet' name="Monthly Revenue Trend" />
-    <window class='worksheet' name="Regional Revenue" />
-    <window class='worksheet' name="Category Revenue &amp; GM" />
-    <window class='worksheet' name="Segment Performance" />
-    <window class='worksheet' name="Customer Profit Scatter" />
-    <window class='worksheet' name="Customer Margin by Segment" />
-    <window class='worksheet' name="Pipeline by Stage" />
-    <window class='worksheet' name="Sales Rep Pipeline" />
-    <window class='worksheet' name="Pricing Recommendations" />
-    <window class='worksheet' name="SKU Margin Erosion" />
-    <window class='worksheet' name="Weekly Sales Forecast" />
-    <window class='dashboard' maximized='true' name="1. Executive Sales Performance" />
-    <window class='dashboard' name="2. Customer Profitability" />
-    <window class='dashboard' name="3. Sales Pipeline" />
-    <window class='dashboard' name="4. Pricing &amp; Margin Analysis" />
-    <window class='dashboard' name="5. Sales Forecast" />
+    <window class='worksheet' name="Monthly Revenue Trend">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Regional Revenue">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Category Revenue &amp; GM">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Segment Performance">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Customer Profit Scatter">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Customer Margin by Segment">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Pipeline by Stage">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Sales Rep Pipeline">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Pricing Recommendations">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="SKU Margin Erosion">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name="Weekly Sales Forecast">
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='dashboard' maximized='true' name="1. Executive Sales Performance">
+      <viewpoints />
+      <active id='-1' />
+      <device-preview />
+    </window>
+    <window class='dashboard' name="2. Customer Profitability">
+      <viewpoints />
+      <active id='-1' />
+      <device-preview />
+    </window>
+    <window class='dashboard' name="3. Sales Pipeline">
+      <viewpoints />
+      <active id='-1' />
+      <device-preview />
+    </window>
+    <window class='dashboard' name="4. Pricing &amp; Margin Analysis">
+      <viewpoints />
+      <active id='-1' />
+      <device-preview />
+    </window>
+    <window class='dashboard' name="5. Sales Forecast">
+      <viewpoints />
+      <active id='-1' />
+      <device-preview />
+    </window>
   </windows>
 </workbook>
